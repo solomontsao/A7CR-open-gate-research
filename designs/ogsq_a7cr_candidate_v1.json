@@ -8244,8 +8244,8 @@
    }
   },
   "file": "tools/offline/data/record_variants_ntsc_pal.json",
-  "sha256": "175dbb79a262ab3a291bc22f7c2fd0d5d20c61116f9ee800386ba9a943fae379",
-  "bytes": 90718,
+  "sha256": "f07ee6ad2707029c85ccbc2cd6ac76dfce2e60a9791de3f24c0e3751c1b6909c",
+  "bytes": 91185,
   "as_of": "the publication tree of 2026-12-10"
  },
  "variant_guards": [
@@ -8316,9 +8316,10 @@
  ],
  "stored_record_variants_source": {
   "file": "tools/offline/data/record_variants_ntsc_pal.json",
-  "sha256": "c1edf07459c3e7d8e2cbc19495ea7c2b5567e1b999166b64ad59a50730aa0fa5",
-  "note": "NTSC/PAL variants computed by the A7CR drive-parameter calculator with timing table A (NTSC 60Hz) / B (PAL 50Hz); selector = drive-param object byte +0xC. Per-variant bytes must be confirmed by G0 read-back before any write.",
-  "evidence": "B+ (offline emulation, validated on the read side by the G0 read-only session, docs/12)"
+  "sha256": "f07ee6ad2707029c85ccbc2cd6ac76dfce2e60a9791de3f24c0e3751c1b6909c",
+  "note": "NTSC/PAL variants computed by the A7CR drive-parameter calculator with timing table A (NTSC 60Hz) / B (PAL 50Hz); selector = drive-param object byte +0xC. Per-variant bytes must be confirmed on the write side before any write.",
+  "evidence": "B+ (offline emulation, validated on the read side by the G0 read-only session, docs/12)",
+  "bytes": 91185
  },
  "published_as": "offline research candidate; read docs/10_open_gate_port_status.md section 7 for the write-plan gates and the rollback rule (RAM-only: a cold boot / battery pull discards it) before any camera write"
 }

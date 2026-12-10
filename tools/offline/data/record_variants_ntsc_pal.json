@@ -14,21 +14,21 @@
   },
   "fhband_a7cr_candidate_v2": {
    "path": "designs/fhband_a7cr_candidate_v2.json",
-   "bytes": 17952,
    "as_of": "2026-12-10 publication",
-   "sha256_note": "hash not embedded: the design JSON changes whenever its publication metadata changes; the published tree records the exact bytes (see the publication commit)"
+   "sha256_note": "hash not embedded: the design JSON changes whenever its publication metadata changes; the published tree records the exact bytes (see the publication commit)",
+   "note": "byte counts and hashes are not embedded here: the design metadata changes independently of this file; the publication tree records the exact bytes of both files"
   },
   "ogbb_a7cr_candidate_v1": {
    "path": "designs/ogbb_a7cr_candidate_v1.json",
-   "bytes": 40297,
    "as_of": "2026-12-10 publication",
-   "sha256_note": "hash not embedded: the design JSON changes whenever its publication metadata changes; the published tree records the exact bytes (see the publication commit)"
+   "sha256_note": "hash not embedded: the design JSON changes whenever its publication metadata changes; the published tree records the exact bytes (see the publication commit)",
+   "note": "byte counts and hashes are not embedded here: the design metadata changes independently of this file; the publication tree records the exact bytes of both files"
   },
   "ogsq_a7cr_candidate_v1": {
    "path": "designs/ogsq_a7cr_candidate_v1.json",
-   "bytes": 186348,
    "as_of": "2026-12-10 publication",
-   "sha256_note": "hash not embedded: the design JSON changes whenever its publication metadata changes; the published tree records the exact bytes (see the publication commit)"
+   "sha256_note": "hash not embedded: the design JSON changes whenever its publication metadata changes; the published tree records the exact bytes (see the publication commit)",
+   "note": "byte counts and hashes are not embedded here: the design metadata changes independently of this file; the publication tree records the exact bytes of both files"
   }
  },
  "selector": {

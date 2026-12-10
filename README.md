@@ -6,7 +6,6 @@ This repository contains **analysis, method and evidence** — it does not conta
 
 ---
 
-
 ## Update 2026-12-10: port status, corrections, candidate records and live read-only results
 
 The A7CR port work of 2026-12-10 added four things to the study:

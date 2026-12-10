@@ -4,7 +4,6 @@
 # (GPL-3.0-only, Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>).
 # Changes: local image paths; added the a7cr_201 constants derived in this session (2026-12-10).
 # Derived work: GPL-3.0-only + NOTICE; credit Arcane Lantern, the NOTICE contributors and Sony-PMCA-RE (ma1co).
-# SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>
 """Run a build's imager drive-parameter calculator alone and return the stored record of each drive mode.
 
