@@ -1,0 +1,205 @@
+{
+ "schema": "open-gate/a7cr-g0-variants-expected/v1",
+ "generated": "2026-12-10T19:07:47+0800",
+ "generator": "open-gate/work/live-g0/variants/scripts/build_patch_suggestions.py",
+ "camera": "Sony A7CR (ILCE-7CR) 2.01",
+ "what": "Expected 0x170-byte stored drive-parameter records for G0 (read-only) at CP VA 0x25DDF3C (idx23, mode 0x880) and 0x25DE0AC (idx24, mode 0x8c0). The addresses are static values from the constructor caller; the host must read the records base through the chain and add index*0x170.",
+ "record_size": 368,
+ "chain": {
+  "imager": "0x18AD93C",
+  "drvp_object": "control+0x684",
+  "records_base_field": "object+0x10"
+ },
+ "addresses": {
+  "0x880": {
+   "static_base": "0x25dbe2c",
+   "index": 23,
+   "static_address": "0x25ddf3c"
+  },
+  "0x8c0": {
+   "static_base": "0x25dbe2c",
+   "index": 24,
+   "static_address": "0x25de0ac"
+  }
+ },
+ "stock_records": {
+  "ntsc": {
+   "0x880": "0000000002010201000000000000000002000b010100000002000000060000000001010080080000ec01000088090000013d1200ec01000088090000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080068000000ec1104006000000000001a00040000000000370000004d0000000000000000000000020000000200000000000100000001000000000031300000ad0d0000000000001d13050000000300010088098809050b00100010ab5682000000650e0100e8030000010002000300010200009e5d4700880900005e215701451257014512020232003e02ffff0000040000000a00f8000000000000000000310005000000000031300000ad0d00000000000020cd000000000100010088098809050b00100010ab5682000000650e0100e8037105010002000100010200000f780100880900005e213f0060003f0060000101e2007202ffff0000",
+   "0x8c0": "0000000002010201000000000000000002000b0101000000020000000600000000010100c0080000ec010000ea0b0000013d1200ec010000ea0b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080068000000ec1104006000000000001a00040000000000370000004d0000000000000000000000020000000200000000000100000001000000000031300000ad0d0000000000001d130500000003000100ea0bea0b050b0010001056eca2000000650e0100e8030000010002000300010200009e5d4700ea0b0000b5295701451257014512020232003e02ffff0000040000000a00f8000000000000000000310005000000000031300000ad0d00000000000020cd0000000001000100ea0bea0b050b0010001056eca2000000650e0100e8037105010002000100010200000f780100ea0b0000b5293f0060003f0060000101e2007202ffff0000"
+  },
+  "pal": {
+   "0x880": "0000000002010201000000000000000002000b010100000002000000060000000001010080080000ed010000680b000001490b00ed010000680b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080068000000ec1104006000000000001a00040000000000370000004d0000000000000000000000020000000200000000000100000001000000000044300000b30d0000000000005f150500000003000100680b680b050b0010001000409c000000650e0100e8030000010002000300010200005f7d4700680b0000002858014d1258014d12020232003e02ffff0000040000000a00f8000000000000000000310005000000000044300000b30d0000000000007bcd0000000001000100680b680b050b0010001000409c000000650e0100e803710501000200010001020000b6780100680b000000283f0060003f0060000101e2007202ffff0000",
+   "0x8c0": "0000000002010201000000000000000002000b0101000000020000000600000000010100c0080000ed010000680b000001490b00ed010000680b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080068000000ec1104006000000000001a00040000000000370000004d0000000000000000000000020000000200000000000100000001000000000044300000b30d0000000000005f150500000003000100680b680b050b0010001000409c000000650e0100e8030000010002000300010200005f7d4700680b0000002858014d1258014d12020232003e02ffff0000040000000a00f8000000000000000000310005000000000044300000b30d0000000000007bcd0000000001000100680b680b050b0010001000409c000000650e0100e803710501000200010001020000b6780100680b000000283f0060003f0060000101e2007202ffff0000"
+  }
+ },
+ "stock_record_sha256": {
+  "ntsc": {
+   "0x880": "b70acca2daf0e59da4fdd7aa45a89d8a9a60ee31eb653a372ed422a540a2ee98",
+   "0x8c0": "eba379386821f9b8806aa45864421be85e22e14ba0424244f1e09ef65faa4307"
+  },
+  "pal": {
+   "0x880": "a8aceb7bf499a0c4c3b71daaa1e5a98a8d529467a982c3456c6de3128333d64d",
+   "0x8c0": "20f9a6ca8a13aa9e4a57db51c22509d7ae408104e3b73b5cca1435a2e048687d"
+  }
+ },
+ "variant_guards": [
+  {
+   "offset": "0x028",
+   "address": {
+    "0x880": "0x25ddf64",
+    "0x8c0": "0x25de0d4"
+   },
+   "ntsc_stock": {
+    "0x880": "ec",
+    "0x8c0": "ec"
+   },
+   "pal_stock": {
+    "0x880": "ed",
+    "0x8c0": "ed"
+   },
+   "note": "read and write back unchanged; the bytes tell NTSC (60 Hz) from PAL (50 Hz)"
+  },
+  {
+   "offset": "0x02c",
+   "address": {
+    "0x880": "0x25ddf68",
+    "0x8c0": "0x25de0d8"
+   },
+   "ntsc_stock": {
+    "0x880": "88",
+    "0x8c0": "ea"
+   },
+   "pal_stock": {
+    "0x880": "68",
+    "0x8c0": "68"
+   },
+   "note": "read and write back unchanged; the bytes tell NTSC (60 Hz) from PAL (50 Hz)"
+  },
+  {
+   "offset": "0x0b0",
+   "address": {
+    "0x880": "0x25ddfec",
+    "0x8c0": "0x25de15c"
+   },
+   "ntsc_stock": {
+    "0x880": "31",
+    "0x8c0": "31"
+   },
+   "pal_stock": {
+    "0x880": "44",
+    "0x8c0": "44"
+   },
+   "note": "read and write back unchanged; the bytes tell NTSC (60 Hz) from PAL (50 Hz)"
+  },
+  {
+   "offset": "0x120",
+   "address": {
+    "0x880": "0x25de05c",
+    "0x8c0": "0x25de1cc"
+   },
+   "ntsc_stock": {
+    "0x880": "ad",
+    "0x8c0": "ad"
+   },
+   "pal_stock": {
+    "0x880": "b3",
+    "0x8c0": "b3"
+   },
+   "note": "read and write back unchanged; the bytes tell NTSC (60 Hz) from PAL (50 Hz)"
+  }
+ ],
+ "variant_guards_minimal": [
+  {
+   "offset": "0x028"
+  }
+ ],
+ "classification": {
+  "stock_ntsc": "both records equal stock_records.ntsc (whole 0x170 bytes)",
+  "stock_pal": "both records equal stock_records.pal",
+  "design_applied": "the records equal a design's design_record for one variant and the guards still match that variant",
+  "unknown": "anything else -> do not write; record the raw bytes and report"
+ },
+ "designs": {
+  "fhband_a7cr_candidate_v2": {
+   "0x880": {
+    "ntsc": {
+     "stock_record_sha256": "b70acca2daf0e59da4fdd7aa45a89d8a9a60ee31eb653a372ed422a540a2ee98",
+     "design_record_sha256": "8cecb1eaf4408fbd11ca8809eafb34c9f7e06dac19f5224a06632011d866b297"
+    },
+    "pal": {
+     "stock_record_sha256": "a8aceb7bf499a0c4c3b71daaa1e5a98a8d529467a982c3456c6de3128333d64d",
+     "design_record_sha256": "351bce086af86cf42634f63539526f83b937d621fb56baddfa348831c56105a3"
+    }
+   },
+   "0x8c0": {
+    "ntsc": {
+     "stock_record_sha256": "eba379386821f9b8806aa45864421be85e22e14ba0424244f1e09ef65faa4307",
+     "design_record_sha256": "f6d298e546fd961fe5fae60aaf372cd0da9789eee40ed0fec30c8bb710c9d0bc"
+    },
+    "pal": {
+     "stock_record_sha256": "20f9a6ca8a13aa9e4a57db51c22509d7ae408104e3b73b5cca1435a2e048687d",
+     "design_record_sha256": "b43bb31c33406440b9518992b11766abde7bdfa912f4f1056701338634853e27"
+    }
+   }
+  },
+  "ogbb_a7cr_candidate_v1": {
+   "0x880": {
+    "ntsc": {
+     "stock_record_sha256": "b70acca2daf0e59da4fdd7aa45a89d8a9a60ee31eb653a372ed422a540a2ee98",
+     "design_record_sha256": "7ad753c31fcb36dbf9e2d4565d1aff4ddd8693881c8a57ad6274b68fc5c38513"
+    },
+    "pal": {
+     "stock_record_sha256": "a8aceb7bf499a0c4c3b71daaa1e5a98a8d529467a982c3456c6de3128333d64d",
+     "design_record_sha256": "9ba66f37d182e85d17608dce35084af8c2496d32f01a4b1591eb4b281e168147"
+    }
+   },
+   "0x8c0": {
+    "ntsc": {
+     "stock_record_sha256": "eba379386821f9b8806aa45864421be85e22e14ba0424244f1e09ef65faa4307",
+     "design_record_sha256": "5f9dbb35de8851263ae0ea538690084494c0404b25a98e7d2deff1ac0a197a31"
+    },
+    "pal": {
+     "stock_record_sha256": "20f9a6ca8a13aa9e4a57db51c22509d7ae408104e3b73b5cca1435a2e048687d",
+     "design_record_sha256": "ea285f8220f7d6eda5263538cddb954b4c6e7d5dc81a5a25893cdc8793caf1af"
+    }
+   }
+  },
+  "ogsq_a7cr_candidate_v1": {
+   "0x880": {
+    "ntsc": {
+     "stock_record_sha256": "b70acca2daf0e59da4fdd7aa45a89d8a9a60ee31eb653a372ed422a540a2ee98",
+     "design_record_sha256": "7ad753c31fcb36dbf9e2d4565d1aff4ddd8693881c8a57ad6274b68fc5c38513"
+    },
+    "pal": {
+     "stock_record_sha256": "a8aceb7bf499a0c4c3b71daaa1e5a98a8d529467a982c3456c6de3128333d64d",
+     "design_record_sha256": "9ba66f37d182e85d17608dce35084af8c2496d32f01a4b1591eb4b281e168147"
+    }
+   },
+   "0x8c0": {
+    "ntsc": {
+     "stock_record_sha256": "eba379386821f9b8806aa45864421be85e22e14ba0424244f1e09ef65faa4307",
+     "design_record_sha256": "5f9dbb35de8851263ae0ea538690084494c0404b25a98e7d2deff1ac0a197a31"
+    },
+    "pal": {
+     "stock_record_sha256": "20f9a6ca8a13aa9e4a57db51c22509d7ae408104e3b73b5cca1435a2e048687d",
+     "design_record_sha256": "ea285f8220f7d6eda5263538cddb954b4c6e7d5dc81a5a25893cdc8793caf1af"
+    }
+   }
+  }
+ },
+ "how_to_run": "python3 open-gate/work/live-g0/variants/scripts/match_g0_records.py --parsed <G0 parsed.json> [--selftest to check the matcher offline]",
+ "evidence": {
+  "variant model": "A-/B (see variants/README.md); whole record bytes are B until the G0 read-back"
+ },
+ "licence": "SPDX-License-Identifier: GPL-3.0-only; derived from Arcane Lantern's work (Copyright (C) 2026 Arcane Lantern, https://github.com/ArcaneLantern), NOTICE applies",
+ "camera_filled": {
+  "provenance": "live G0 2026-12-10T11:19:10Z (evidence 20261210T111910965562Z-run): mode 0x8c0 equals NTSC-stock byte-for-byte; mode 0x880 differs only at +0xc5/+0x131 (camera 0x10 vs model 0x00). Both offsets are outside every design changed offset and the NTSC guards still select NTSC.",
+  "offsets": {
+   "0x880": [
+    "0xc5",
+    "0x131"
+   ],
+   "0x8c0": []
+  }
+ }
+}

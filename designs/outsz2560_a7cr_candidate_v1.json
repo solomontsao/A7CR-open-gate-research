@@ -1,0 +1,67 @@
+{
+ "design": "outsz2560_a7cr_candidate_v1",
+ "build": "a7cr_201",
+ "camera": "Sony A7CR (ILCE-7CR), firmware 2.01",
+ "title": "Output size of the stock 4K size class: 3840x2160 to 3840x2560, in the coprocessor's movie size table (RAM) (A7CR 2.01 candidate)",
+ "kind": "ram_words",
+ "artifact": "cpapp-b.bin, RAM only: these bytes are not in the file",
+ "spdx": "GPL-3.0-only",
+ "credit": "Design structure and site semantics ported from ArcaneLantern/a7cii-open-gate-test outsz2560_c2_v1 (GPL-3.0-only, Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>); A7CR addresses and values independently derived here (static disassembly of 0x4D44B4 + controlled emulation of 0x4B7570).",
+ "generated_by": "open-gate/tools/gen_outsz2560_a7cr.py (this repo's work)",
+ "ported_from": {
+  "design": "outsz2560_c2_v1",
+  "build": "a7c2_201",
+  "also_same_shape": "outsz2560_a7r5_v1 (a7r5_400)"
+ },
+ "status": "OFFLINE-DERIVED ONLY. Reader/constructor evidence is static + controlled emulation (Unicorn); never read or written on a camera. Not a deliverable for camera use before the gates in A7CR-OPEN-GATE-PORT-PLAN.md pass.",
+ "table": "A7CR movie size struct 0x01A51EE0 (Thumb constructor 0x4B7570, callers 0x4B6EAC/0x4B6EBA; reader 0x4D44B4, tbh 0x4D4588, size class from [r6+0x94], case 3 loads struct+0x98)",
+ "summary": {
+  "sites": 1,
+  "bytes": 4,
+  "output_size": [
+   3840,
+   2560
+  ],
+  "picture_bytes_at_format_code_2": 12288000,
+  "stock_output_unit_bytes": 13271040,
+  "goes_with": [
+   "A7CR sensor-side design (not derived yet)",
+   "A7CR encoder-side design (A7C II ogfile2560_hs_s_c2_v1 sites hit 105/105 on A7CR modules; live write model unproven)",
+   "no raw-write-buffer change: stock id 0x2d9 unit is 9 x 13,271,040 bytes; 3840x2560 at format code 2 = 12,288,000 bytes < one unit"
+  ]
+ },
+ "sites": [
+  {
+   "ram_address": "0x01A51F78",
+   "old": "000f7008",
+   "new": "000f000a",
+   "note": "size class 3, second (output) entry: 3840x2160 -> 3840x2560; w u16 at 0x01A51F78 = 0x0F00 unchanged, h u16 at 0x01A51F7A 0x0870 -> 0x0A00"
+  }
+ ],
+ "guards": [
+  {
+   "ram_address": "0x01A51F70",
+   "bytes": "000f70083e040000",
+   "note": "class 3 first entry: 3840, 2160, memory id 0x43e"
+  },
+  {
+   "ram_address": "0x01A51F7C",
+   "bytes": "d9020000",
+   "note": "this entry's memory id 0x2d9"
+  }
+ ],
+ "precondition": "a movie mode has run the size set-up (the constructor fills 0x01A51EE0+0x60..+0x130 at boot/mode change); guards refuse a zero table. Upstream writes the word with the camera in stills after that; the A7CR ordering has NOT been tested on a camera.",
+ "restore": "write the old word back, or cold boot (the set-up fills the table again)",
+ "checked_against": [
+  "static disassembly of the A7CR reader 0x004D44B4: tbh at 0x004D4588, 13 entries; class 3 -> 0x004D45CC -> ldr.w r0,[r0,#0x98] (movw #0x1ee0 + movt #0x1a5)",
+  "controlled emulation of the A7CR constructor 0x004B7570 (Unicorn 2.1.4, calls out of the function skipped): struct+0x90 = 3840x2160/0x43e, struct+0x98 = 3840x2160/0x2d9, struct+0x9c = 0x2d9; 26 entries +0x50..+0x130",
+  "controlled call of the A7CR reader with size class 3: pc=0x004D45D4 read [0x01A51F78] = 0x08700F00 -> (w,h)=(3840,2160) (emulator/verifier independent runs)",
+  "A7C II 2.01 cross-body check: same function shape (constructor 0x4B7354, reader 0x4D4298); C2 reader class 3 reads 0x1A531C8 = C2 struct+0x98, matching upstream outsz2560_c2_v1 site and its guards byte for byte",
+  "upstream outsz2560_c2_v1 / outsz2560_a7r5_v1: same semantic slot (class 3, second entry, guard = previous 0x43e entry + this entry's 0x2d9 id)"
+ ],
+ "corrections_to_research_repo": [
+  "The A7CR research repo (docs/01_full_report.md section 22.9) states the target as 0x01A51F72. That address is struct+0x92, the height of the +0x90 (memory id 0x43e, first/scaler) entry; the stock 4K reader path does not load it. Patching it would not change the 4K output size. The correct site is 0x01A51F78 (w) / 0x01A51F7A (h).",
+  "The same section's reading of reader 0x4D44B4 as 'reads +0x58 only, so not the encoder consumer' is incomplete: +0x58 is one branch ([r6+0x1c] in {1,2}); the tbh switch below it selects the movie size class entry."
+ ],
+ "published_as": "offline research candidate; NOT to be applied to a camera before the gates in docs/12"
+}

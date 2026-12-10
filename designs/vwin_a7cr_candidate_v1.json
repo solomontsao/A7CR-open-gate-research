@@ -1,0 +1,89 @@
+{
+ "design": "vwin_a7cr_candidate_v1",
+ "build": "a7cr_201",
+ "camera": "Sony A7CR (ILCE-7CR), firmware 2.01",
+ "title": "A7CR C16 candidate: column 11 fine window on, start 73, size 1595 — applied on top of an A7CR L5/L6 sensor design that does not exist yet",
+ "kind": "ram_words",
+ "artifact": "cpapp-b.bin, RAM only",
+ "spdx": "GPL-3.0-only",
+ "credit": "Ported from ArcaneLantern/a7rv-open-gate-test vwin_a7r5_v2 (GPL-3.0-only, Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>); A7CR addresses derived here.",
+ "status": "BLOCKED ON CAMERA VALIDATION: its dependency (an A7CR L5 candidate) now exists as designs/ogsq_a7cr_candidate_v1.json, and the vwin old values are the POST-L5 state (upstream: the from-state is L5's, not stock). Do not apply to a stock A7CR; the L5 state must be established first and verified on the camera.",
+ "on_top_of": "L5/L6 (A7CR, not derived)",
+ "sites": [
+  {
+   "ram_address": "0x10fcbd0",
+   "file_off": "0xff4bd0",
+   "old": "05050500",
+   "new": "05050505",
+   "r5_site": "0x11024f0",
+   "va": "0x10fcbd0"
+  },
+  {
+   "ram_address": "0x10fcbe8",
+   "file_off": "0xff4be8",
+   "old": "dddb4547",
+   "new": "dddb4549",
+   "r5_site": "0x1102508",
+   "va": "0x10fcbe8"
+  },
+  {
+   "ram_address": "0x10fcc18",
+   "file_off": "0xff4c18",
+   "old": "4b613d7a",
+   "new": "4b613d3b",
+   "r5_site": "0x1102538",
+   "va": "0x10fcc18"
+  },
+  {
+   "ram_address": "0x10fcc30",
+   "file_off": "0xff4c30",
+   "old": "0201040c",
+   "new": "02010406",
+   "r5_site": "0x1102550",
+   "va": "0x10fcc30"
+  },
+  {
+   "ram_address": "0x10fcc60",
+   "file_off": "0xff4c60",
+   "old": "12121600",
+   "new": "12121621",
+   "r5_site": "0x1102580",
+   "va": "0x10fcc60"
+  }
+ ],
+ "guards": "must be recomputed from the A7CR post-L5 state (the R5 guard list cannot be reused as-is)",
+ "notes": [
+  "address mapping: A7CR file offset = R5 file offset - 0x5920 for this matrix region; RAM = file_off + 0x108000 (cpapp load base 0x00108000, verified for three bodies)",
+  "cells_col11_from/to from vwin_a7r5_v2: reg05 0->5, reg06 71->73, reg07 0->0, reg08 122->59, reg09 12->6, reg0e 0->0, reg10 0->33",
+  "steps apply=C16, putback=C17 in the upstream kit numbering"
+ ],
+ "guards_guidance": {
+  "note": "The 5 value guards may be reused from R5 at A7CR coordinates ONLY on top of an A7CR L5 whose post-state equals R5's L5 post-state (inference level); the matrix row-pointer guards must be regenerated from A7CR's own row pointers.",
+  "value_guards_a7cr": [
+   {
+    "bytes": "474b4545",
+    "file_off": "0xff4ba0",
+    "note": "matrix header tail"
+   },
+   {
+    "bytes": "0b0000000b000000",
+    "file_off": "0xff54a8",
+    "note": "row-pointer pair"
+   },
+   {
+    "bytes": "05050400",
+    "file_off": "0xff4c00",
+    "note": "post-L5 state"
+   },
+   {
+    "bytes": "0f0f0b00",
+    "file_off": "0xff4c48",
+    "note": "post-L5 state"
+   }
+  ],
+  "row_pointer_guards": "A7CR matrix row pointers observed 0x011F6E4E..0x011F711A (vs R5 0x01184BA4..); regenerate per R5 vwin guard rows 0x11024e4..0x1102574",
+  "readout_guards": "R5 guards 0xea5574 / 0xea5586 map to A7CR read-out rows at file 0xdd7d28 / 0xdd7d3a, VA 0xEDFD28 / 0xEDFD3A (VA = file_off + 0x108000); expected bytes after L5 are 69066906 (verifier/emulator)",
+  "evidence": "ArcaneLantern a7rv-open-gate-test vwin_a7r5_v2.json (on_top_of L5), tests/test_vwin_a7rv.py (from-state is L5's, not stock; C16 on stock refused); verifier re-check 2026-12-10"
+ },
+ "published_as": "offline research candidate; NOT to be applied to a camera before the gates in docs/12"
+}

@@ -1,0 +1,1503 @@
+{
+ "design": "ogbb_a7cr_candidate_v1",
+ "build": "a7cr_201",
+ "camera": "Sony A7CR (ILCE-7CR), firmware 2.01",
+ "title": "A7CR diagnostic test5: full-height sensor and tables with the stock 2692-row first stage taken from active row 496",
+ "kind": "file+ram_bytes",
+ "artifact": "cpapp-b.bin (in-image data) + coprocessor RAM records",
+ "spdx": "GPL-3.0-only",
+ "credit": "Ported from ArcaneLantern/a7rv-open-gate-test design ogsq_a7r5_v1 / ogbb_a7r5_v1 / fhband_a7r5_v1 (GPL-3.0-only, Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>); A7CR addresses, bytes and drive-parameter records derived in this session (2026-12-10).",
+ "generated_by": "open-gate/work/root/build_record_layer.py (this session)",
+ "ported_from": {
+  "sensor": "ogbb_a7cr_candidate_v1",
+  "upstream": [
+   "ogsq_a7r5_v1",
+   "ogbb_a7r5_v1",
+   "fhband_a7r5_v1"
+  ]
+ },
+ "status": "OFFLINE-DERIVED CANDIDATE. Never written to a camera. Needs G0 read-back and G1 diagnostic before any write.",
+ "drive_parameter_chain": {
+  "IMAGER": "0x18AD93C",
+  "CTRL_DRVPARAM": "0x684",
+  "REC": "0x170",
+  "records_array_base": "0x25DBE2C",
+  "chain": "p = *(u32*)IMAGER; ctrl = *(u32*)p; obj = *(u32*)(ctrl + 0x684); count = *(u32*)(obj+4); ids = *(u32*)(obj+8); base = *(u32*)(obj+0x10); record(index) = base + index*0x170",
+  "note": "constants from the A7CR's own code: getter 0x989F0A returns 0x18AD93C; constructor 0x98CD72 (vtable 0xDED3EC); caller 0x98BE9E (33 modes, ids 0xDEBFA4, base 0x25DBE2C); init block 0x98BF34-0x98C074 stores the drive-parameter pointer at control+0x684; accessor 0x98CE12: mla r0, r1, #0x170, r0"
+ },
+ "patches": [
+  {
+   "kind": "S",
+   "file_off": "0xc93b4c",
+   "va": "0xd9bb4c",
+   "old": "8008000001010300f901fa00c008000001010300f901fa00",
+   "new": "8008000001010300f9010200c008000001010300f9010200",
+   "where": "file"
+  },
+  {
+   "kind": "S",
+   "file_off": "0xce41f4",
+   "va": "0xdec1f4",
+   "old": "040000000a00f800000000000000000031000500040000000a00f800000000000000000031000500",
+   "new": "040000000a000000000000000000000031000400040000000a000000000000000000000031000400",
+   "where": "file"
+  },
+  {
+   "kind": "S",
+   "file_off": "0xdd734c",
+   "va": "0xedf34c",
+   "old": "0000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080010000600901206000c000000000006000a0002000a00700a0a000000000000000000",
+   "new": "0000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080010000600901206000c000000000006000a0002000a00600c0a000000000000000000",
+   "where": "file"
+  },
+  {
+   "kind": "S",
+   "file_off": "0xdd7832",
+   "va": "0xedf832",
+   "old": "0000080068000000ec1104006000000000001a00040000000000370000004d000000000000000000080068000000ec1104006000000000001a00040000000000370000004d00000000000000",
+   "new": "0000080068000000ec1104006000000000001a00040000000000390000004b000000000000000000080068000000ec1104006000000000001a00040000000000390000004b00000000000000",
+   "where": "file"
+  },
+  {
+   "kind": "S",
+   "file_off": "0xdd7af0",
+   "va": "0xedfaf0",
+   "old": "08000202ffff32003e02e200720208000202ffff32003e02e2007202",
+   "new": "08000202ffff32004e00e200180208000202ffff32004e00e2001802",
+   "where": "file"
+  },
+  {
+   "kind": "S",
+   "file_off": "0xdd7d1a",
+   "va": "0xedfd1a",
+   "old": "08000a0042000c00e803000000007105710508000a0042000c00e8030000000071057105",
+   "new": "08000a0042000c00e803000000006906690608000a0042000c00e8030000000069066906",
+   "where": "file"
+  },
+  {
+   "kind": "S",
+   "file_off": "0xff4bd3",
+   "va": "0x10fcbd3",
+   "old": "04",
+   "new": "00",
+   "where": "file"
+  },
+  {
+   "kind": "S",
+   "file_off": "0xff4c4b",
+   "va": "0x10fcc4b",
+   "old": "05",
+   "new": "00",
+   "where": "file"
+  },
+  {
+   "kind": "S",
+   "file_off": "0xff4c63",
+   "va": "0x10fcc63",
+   "old": "1c",
+   "new": "00",
+   "where": "file"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fc2a",
+   "va": "0xd57c2a",
+   "old": "16",
+   "new": "06",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fc2b",
+   "va": "0xd57c2b",
+   "old": "00",
+   "new": "02",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fcae",
+   "va": "0xd57cae",
+   "old": "16",
+   "new": "06",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fcaf",
+   "va": "0xd57caf",
+   "old": "00",
+   "new": "02",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fdf6",
+   "va": "0xd57df6",
+   "old": "3b",
+   "new": "3d",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fdfe",
+   "va": "0xd57dfe",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fe06",
+   "va": "0xd57e06",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fe20",
+   "va": "0xd57e20",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fe28",
+   "va": "0xd57e28",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc4fe30",
+   "va": "0xd57e30",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc50576",
+   "va": "0xd58576",
+   "old": "fa",
+   "new": "f2",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "L",
+   "file_off": "0xc50577",
+   "va": "0xd58577",
+   "old": "00",
+   "new": "01",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc507e2",
+   "va": "0xd587e2",
+   "old": "16",
+   "new": "06",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc507e3",
+   "va": "0xd587e3",
+   "old": "00",
+   "new": "02",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc50866",
+   "va": "0xd58866",
+   "old": "16",
+   "new": "06",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc50867",
+   "va": "0xd58867",
+   "old": "00",
+   "new": "02",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc509ae",
+   "va": "0xd589ae",
+   "old": "3b",
+   "new": "3d",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc509b6",
+   "va": "0xd589b6",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc509be",
+   "va": "0xd589be",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc509d8",
+   "va": "0xd589d8",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc509e0",
+   "va": "0xd589e0",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc509e8",
+   "va": "0xd589e8",
+   "old": "37",
+   "new": "39",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc5112e",
+   "va": "0xd5912e",
+   "old": "fa",
+   "new": "f2",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  },
+  {
+   "kind": "R",
+   "record": "R",
+   "file_off": "0xc5112f",
+   "va": "0xd5912f",
+   "old": "00",
+   "new": "01",
+   "where": "file",
+   "note": "picture record byte (first-stage window / stage geometry)"
+  }
+ ],
+ "stored_records": {
+  "0x880": {
+   "index": 23,
+   "record_address": "0x25ddf3c",
+   "offsets_that_differ": [
+    "0x066",
+    "0x067",
+    "0x08c",
+    "0x090",
+    "0x0e8",
+    "0x0e9",
+    "0x0ea",
+    "0x0f4",
+    "0x0f5",
+    "0x0f8",
+    "0x0f9",
+    "0x0fe",
+    "0x0ff",
+    "0x10a",
+    "0x116",
+    "0x148",
+    "0x149",
+    "0x154",
+    "0x155",
+    "0x160",
+    "0x164",
+    "0x16a"
+   ],
+   "changed_bytes": [
+    {
+     "offset": "0x066",
+     "address": "0x25ddfa2",
+     "old": "70",
+     "new": "60"
+    },
+    {
+     "offset": "0x067",
+     "address": "0x25ddfa3",
+     "old": "0a",
+     "new": "0c"
+    },
+    {
+     "offset": "0x08c",
+     "address": "0x25ddfc8",
+     "old": "37",
+     "new": "39"
+    },
+    {
+     "offset": "0x090",
+     "address": "0x25ddfcc",
+     "old": "4d",
+     "new": "4b"
+    },
+    {
+     "offset": "0x0e8",
+     "address": "0x25de024",
+     "old": "9e",
+     "new": "fc"
+    },
+    {
+     "offset": "0x0e9",
+     "address": "0x25de025",
+     "old": "5d",
+     "new": "9c"
+    },
+    {
+     "offset": "0x0ea",
+     "address": "0x25de026",
+     "old": "47",
+     "new": "54"
+    },
+    {
+     "offset": "0x0f4",
+     "address": "0x25de030",
+     "old": "45",
+     "new": "a9"
+    },
+    {
+     "offset": "0x0f5",
+     "address": "0x25de031",
+     "old": "12",
+     "new": "15"
+    },
+    {
+     "offset": "0x0f8",
+     "address": "0x25de034",
+     "old": "45",
+     "new": "a9"
+    },
+    {
+     "offset": "0x0f9",
+     "address": "0x25de035",
+     "old": "12",
+     "new": "15"
+    },
+    {
+     "offset": "0x0fe",
+     "address": "0x25de03a",
+     "old": "3e",
+     "new": "4e"
+    },
+    {
+     "offset": "0x0ff",
+     "address": "0x25de03b",
+     "old": "02",
+     "new": "00"
+    },
+    {
+     "offset": "0x10a",
+     "address": "0x25de046",
+     "old": "f8",
+     "new": "00"
+    },
+    {
+     "offset": "0x116",
+     "address": "0x25de052",
+     "old": "05",
+     "new": "04"
+    },
+    {
+     "offset": "0x148",
+     "address": "0x25de084",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "offset": "0x149",
+     "address": "0x25de085",
+     "old": "05",
+     "new": "06"
+    },
+    {
+     "offset": "0x154",
+     "address": "0x25de090",
+     "old": "0f",
+     "new": "bc"
+    },
+    {
+     "offset": "0x155",
+     "address": "0x25de091",
+     "old": "78",
+     "new": "85"
+    },
+    {
+     "offset": "0x160",
+     "address": "0x25de09c",
+     "old": "60",
+     "new": "64"
+    },
+    {
+     "offset": "0x164",
+     "address": "0x25de0a0",
+     "old": "60",
+     "new": "64"
+    },
+    {
+     "offset": "0x16a",
+     "address": "0x25de0a6",
+     "old": "72",
+     "new": "18"
+    }
+   ],
+   "stock_record_sha256_note": "full stock/design record hex is in open-gate/work/root/record_deltas.json"
+  },
+  "0x8c0": {
+   "index": 24,
+   "record_address": "0x25de0ac",
+   "offsets_that_differ": [
+    "0x066",
+    "0x067",
+    "0x08c",
+    "0x090",
+    "0x0e8",
+    "0x0e9",
+    "0x0ea",
+    "0x0f4",
+    "0x0f5",
+    "0x0f8",
+    "0x0f9",
+    "0x0fe",
+    "0x0ff",
+    "0x10a",
+    "0x116",
+    "0x148",
+    "0x149",
+    "0x154",
+    "0x155",
+    "0x160",
+    "0x164",
+    "0x16a"
+   ],
+   "changed_bytes": [
+    {
+     "offset": "0x066",
+     "address": "0x25de112",
+     "old": "70",
+     "new": "60"
+    },
+    {
+     "offset": "0x067",
+     "address": "0x25de113",
+     "old": "0a",
+     "new": "0c"
+    },
+    {
+     "offset": "0x08c",
+     "address": "0x25de138",
+     "old": "37",
+     "new": "39"
+    },
+    {
+     "offset": "0x090",
+     "address": "0x25de13c",
+     "old": "4d",
+     "new": "4b"
+    },
+    {
+     "offset": "0x0e8",
+     "address": "0x25de194",
+     "old": "9e",
+     "new": "fc"
+    },
+    {
+     "offset": "0x0e9",
+     "address": "0x25de195",
+     "old": "5d",
+     "new": "9c"
+    },
+    {
+     "offset": "0x0ea",
+     "address": "0x25de196",
+     "old": "47",
+     "new": "54"
+    },
+    {
+     "offset": "0x0f4",
+     "address": "0x25de1a0",
+     "old": "45",
+     "new": "a9"
+    },
+    {
+     "offset": "0x0f5",
+     "address": "0x25de1a1",
+     "old": "12",
+     "new": "15"
+    },
+    {
+     "offset": "0x0f8",
+     "address": "0x25de1a4",
+     "old": "45",
+     "new": "a9"
+    },
+    {
+     "offset": "0x0f9",
+     "address": "0x25de1a5",
+     "old": "12",
+     "new": "15"
+    },
+    {
+     "offset": "0x0fe",
+     "address": "0x25de1aa",
+     "old": "3e",
+     "new": "4e"
+    },
+    {
+     "offset": "0x0ff",
+     "address": "0x25de1ab",
+     "old": "02",
+     "new": "00"
+    },
+    {
+     "offset": "0x10a",
+     "address": "0x25de1b6",
+     "old": "f8",
+     "new": "00"
+    },
+    {
+     "offset": "0x116",
+     "address": "0x25de1c2",
+     "old": "05",
+     "new": "04"
+    },
+    {
+     "offset": "0x148",
+     "address": "0x25de1f4",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "offset": "0x149",
+     "address": "0x25de1f5",
+     "old": "05",
+     "new": "06"
+    },
+    {
+     "offset": "0x154",
+     "address": "0x25de200",
+     "old": "0f",
+     "new": "bc"
+    },
+    {
+     "offset": "0x155",
+     "address": "0x25de201",
+     "old": "78",
+     "new": "85"
+    },
+    {
+     "offset": "0x160",
+     "address": "0x25de20c",
+     "old": "60",
+     "new": "64"
+    },
+    {
+     "offset": "0x164",
+     "address": "0x25de210",
+     "old": "60",
+     "new": "64"
+    },
+    {
+     "offset": "0x16a",
+     "address": "0x25de216",
+     "old": "72",
+     "new": "18"
+    }
+   ],
+   "stock_record_sha256_note": "full stock/design record hex is in open-gate/work/root/record_deltas.json"
+  }
+ },
+ "stored_record_extra": null,
+ "notes": [
+  "File patches are in-image bytes (VA = file_off + 0x108000); how the live write library reaches them is the live-path task.",
+  "Stored-record bytes are RAM (records array 0x25DBE2C + index*0x170); the camera fills these records at start-up, so they must be written after a cold boot / in the same session.",
+  "The stored-record values were computed by running the A7CR's own drive-parameter calculator in Unicorn (adapted Arcane Lantern emu_drvparam). Method self-check on the A7C II 2.01 build reproduces 29 of the 31 published C2 ogsq record offsets (the missing two are the vertical-sampling-ratio bytes that the upstream emulator also does not model).",
+  "The emulator does not model the NTSC/PAL timing-variant fields; per-variant record bytes must be read from the camera in G0 before writing."
+ ],
+ "record_size": 368,
+ "stored_record_variants": {
+  "0x880": {
+   "index": 23,
+   "record_address_static": "0x25ddf3c",
+   "record_address_note": "static value from the constructor caller; on a camera read the records base through the chain (IMAGER -> +0x684 -> object -> +0x10) and use base + index*0x170",
+   "record_bytes": 368,
+   "variant_guard_offsets": [
+    "0x028",
+    "0x02c",
+    "0x066",
+    "0x067",
+    "0x08c",
+    "0x090",
+    "0x0b0",
+    "0x0e8",
+    "0x0e9",
+    "0x0ea",
+    "0x0f4",
+    "0x0f5",
+    "0x0f8",
+    "0x0f9",
+    "0x0fe",
+    "0x0ff",
+    "0x10a",
+    "0x116",
+    "0x120",
+    "0x148",
+    "0x149",
+    "0x154",
+    "0x155",
+    "0x160",
+    "0x164",
+    "0x16a"
+   ],
+   "variants": {
+    "ntsc": {
+     "stock_record": "0000000002010201000000000000000002000b010100000002000000060000000001010080080000ec01000088090000013d1200ec01000088090000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080068000000ec1104006000000000001a00040000000000370000004d0000000000000000000000020000000200000000000100000001000000000031300000ad0d0000000000001d13050000000300010088098809050b00100010ab5682000000650e0100e8030000010002000300010200009e5d4700880900005e215701451257014512020232003e02ffff0000040000000a00f8000000000000000000310005000000000031300000ad0d00000000000020cd000000000100010088098809050b00100010ab5682000000650e0100e8037105010002000100010200000f780100880900005e213f0060003f0060000101e2007202ffff0000",
+     "design_record": "0000000002010201000000000000000002000b010100000002000000060000000001010080080000ec01000088090000013d1200ec01000088090000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080068000000ec1104006000000000001a00040000000000390000004b0000000000000000000000020000000200000000000100000001000000000031300000ad0d0000000000001d13050000000300010088098809050b00100010ab5682000000650e0100e803000001000200030001020000fc9c5400880900005e215701a9155701a915020232004e00ffff0000040000000a0000000000000000000000310004000000000031300000ad0d00000000000020cd000000000100010088098809050b00100010ab5682000000650e0100e803690601000200010001020000bc850100880900005e213f0064003f0064000101e2001802ffff0000",
+     "offsets_that_differ": [
+      "0x066",
+      "0x067",
+      "0x08c",
+      "0x090",
+      "0x0e8",
+      "0x0e9",
+      "0x0ea",
+      "0x0f4",
+      "0x0f5",
+      "0x0f8",
+      "0x0f9",
+      "0x0fe",
+      "0x0ff",
+      "0x10a",
+      "0x116",
+      "0x148",
+      "0x149",
+      "0x154",
+      "0x155",
+      "0x160",
+      "0x164",
+      "0x16a"
+     ],
+     "changed_bytes": [
+      {
+       "offset": "0x066",
+       "address": "0x25ddfa2",
+       "old": "70",
+       "new": "60"
+      },
+      {
+       "offset": "0x067",
+       "address": "0x25ddfa3",
+       "old": "0a",
+       "new": "0c"
+      },
+      {
+       "offset": "0x08c",
+       "address": "0x25ddfc8",
+       "old": "37",
+       "new": "39"
+      },
+      {
+       "offset": "0x090",
+       "address": "0x25ddfcc",
+       "old": "4d",
+       "new": "4b"
+      },
+      {
+       "offset": "0x0e8",
+       "address": "0x25de024",
+       "old": "9e",
+       "new": "fc"
+      },
+      {
+       "offset": "0x0e9",
+       "address": "0x25de025",
+       "old": "5d",
+       "new": "9c"
+      },
+      {
+       "offset": "0x0ea",
+       "address": "0x25de026",
+       "old": "47",
+       "new": "54"
+      },
+      {
+       "offset": "0x0f4",
+       "address": "0x25de030",
+       "old": "45",
+       "new": "a9"
+      },
+      {
+       "offset": "0x0f5",
+       "address": "0x25de031",
+       "old": "12",
+       "new": "15"
+      },
+      {
+       "offset": "0x0f8",
+       "address": "0x25de034",
+       "old": "45",
+       "new": "a9"
+      },
+      {
+       "offset": "0x0f9",
+       "address": "0x25de035",
+       "old": "12",
+       "new": "15"
+      },
+      {
+       "offset": "0x0fe",
+       "address": "0x25de03a",
+       "old": "3e",
+       "new": "4e"
+      },
+      {
+       "offset": "0x0ff",
+       "address": "0x25de03b",
+       "old": "02",
+       "new": "00"
+      },
+      {
+       "offset": "0x10a",
+       "address": "0x25de046",
+       "old": "f8",
+       "new": "00"
+      },
+      {
+       "offset": "0x116",
+       "address": "0x25de052",
+       "old": "05",
+       "new": "04"
+      },
+      {
+       "offset": "0x148",
+       "address": "0x25de084",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "offset": "0x149",
+       "address": "0x25de085",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "offset": "0x154",
+       "address": "0x25de090",
+       "old": "0f",
+       "new": "bc"
+      },
+      {
+       "offset": "0x155",
+       "address": "0x25de091",
+       "old": "78",
+       "new": "85"
+      },
+      {
+       "offset": "0x160",
+       "address": "0x25de09c",
+       "old": "60",
+       "new": "64"
+      },
+      {
+       "offset": "0x164",
+       "address": "0x25de0a0",
+       "old": "60",
+       "new": "64"
+      },
+      {
+       "offset": "0x16a",
+       "address": "0x25de0a6",
+       "old": "72",
+       "new": "18"
+      }
+     ]
+    },
+    "pal": {
+     "stock_record": "0000000002010201000000000000000002000b010100000002000000060000000001010080080000ed010000680b000001490b00ed010000680b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080068000000ec1104006000000000001a00040000000000370000004d0000000000000000000000020000000200000000000100000001000000000044300000b30d0000000000005f150500000003000100680b680b050b0010001000409c000000650e0100e8030000010002000300010200005f7d4700680b0000002858014d1258014d12020232003e02ffff0000040000000a00f8000000000000000000310005000000000044300000b30d0000000000007bcd0000000001000100680b680b050b0010001000409c000000650e0100e803710501000200010001020000b6780100680b000000283f0060003f0060000101e2007202ffff0000",
+     "design_record": "0000000002010201000000000000000002000b010100000002000000060000000001010080080000ed010000680b000001490b00ed010000680b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080068000000ec1104006000000000001a00040000000000390000004b0000000000000000000000020000000200000000000100000001000000000044300000b30d0000000000005f150500000003000100680b680b050b0010001000409c000000650e0100e803000001000200030001020000a1c25400680b000000285801b3155801b315020232004e00ffff0000040000000a0000000000000000000000310004000000000044300000b30d0000000000007bcd0000000001000100680b680b050b0010001000409c000000650e0100e80369060100020001000102000069860100680b000000283f0064003f0064000101e2001802ffff0000",
+     "offsets_that_differ": [
+      "0x066",
+      "0x067",
+      "0x08c",
+      "0x090",
+      "0x0e8",
+      "0x0e9",
+      "0x0ea",
+      "0x0f4",
+      "0x0f5",
+      "0x0f8",
+      "0x0f9",
+      "0x0fe",
+      "0x0ff",
+      "0x10a",
+      "0x116",
+      "0x148",
+      "0x149",
+      "0x154",
+      "0x155",
+      "0x160",
+      "0x164",
+      "0x16a"
+     ],
+     "changed_bytes": [
+      {
+       "offset": "0x066",
+       "address": "0x25ddfa2",
+       "old": "70",
+       "new": "60"
+      },
+      {
+       "offset": "0x067",
+       "address": "0x25ddfa3",
+       "old": "0a",
+       "new": "0c"
+      },
+      {
+       "offset": "0x08c",
+       "address": "0x25ddfc8",
+       "old": "37",
+       "new": "39"
+      },
+      {
+       "offset": "0x090",
+       "address": "0x25ddfcc",
+       "old": "4d",
+       "new": "4b"
+      },
+      {
+       "offset": "0x0e8",
+       "address": "0x25de024",
+       "old": "5f",
+       "new": "a1"
+      },
+      {
+       "offset": "0x0e9",
+       "address": "0x25de025",
+       "old": "7d",
+       "new": "c2"
+      },
+      {
+       "offset": "0x0ea",
+       "address": "0x25de026",
+       "old": "47",
+       "new": "54"
+      },
+      {
+       "offset": "0x0f4",
+       "address": "0x25de030",
+       "old": "4d",
+       "new": "b3"
+      },
+      {
+       "offset": "0x0f5",
+       "address": "0x25de031",
+       "old": "12",
+       "new": "15"
+      },
+      {
+       "offset": "0x0f8",
+       "address": "0x25de034",
+       "old": "4d",
+       "new": "b3"
+      },
+      {
+       "offset": "0x0f9",
+       "address": "0x25de035",
+       "old": "12",
+       "new": "15"
+      },
+      {
+       "offset": "0x0fe",
+       "address": "0x25de03a",
+       "old": "3e",
+       "new": "4e"
+      },
+      {
+       "offset": "0x0ff",
+       "address": "0x25de03b",
+       "old": "02",
+       "new": "00"
+      },
+      {
+       "offset": "0x10a",
+       "address": "0x25de046",
+       "old": "f8",
+       "new": "00"
+      },
+      {
+       "offset": "0x116",
+       "address": "0x25de052",
+       "old": "05",
+       "new": "04"
+      },
+      {
+       "offset": "0x148",
+       "address": "0x25de084",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "offset": "0x149",
+       "address": "0x25de085",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "offset": "0x154",
+       "address": "0x25de090",
+       "old": "b6",
+       "new": "69"
+      },
+      {
+       "offset": "0x155",
+       "address": "0x25de091",
+       "old": "78",
+       "new": "86"
+      },
+      {
+       "offset": "0x160",
+       "address": "0x25de09c",
+       "old": "60",
+       "new": "64"
+      },
+      {
+       "offset": "0x164",
+       "address": "0x25de0a0",
+       "old": "60",
+       "new": "64"
+      },
+      {
+       "offset": "0x16a",
+       "address": "0x25de0a6",
+       "old": "72",
+       "new": "18"
+      }
+     ]
+    }
+   },
+   "stored_record_extra": [],
+   "design_record_with_extra": {
+    "ntsc": "0000000002010201000000000000000002000b010100000002000000060000000001010080080000ec01000088090000013d1200ec01000088090000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080068000000ec1104006000000000001a00040000000000390000004b0000000000000000000000020000000200000000000100000001000000000031300000ad0d0000000000001d13050000000300010088098809050b00100010ab5682000000650e0100e803000001000200030001020000fc9c5400880900005e215701a9155701a915020232004e00ffff0000040000000a0000000000000000000000310004000000000031300000ad0d00000000000020cd000000000100010088098809050b00100010ab5682000000650e0100e803690601000200010001020000bc850100880900005e213f0064003f0064000101e2001802ffff0000",
+    "pal": "0000000002010201000000000000000002000b010100000002000000060000000001010080080000ed010000680b000001490b00ed010000680b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080068000000ec1104006000000000001a00040000000000390000004b0000000000000000000000020000000200000000000100000001000000000044300000b30d0000000000005f150500000003000100680b680b050b0010001000409c000000650e0100e803000001000200030001020000a1c25400680b000000285801b3155801b315020232004e00ffff0000040000000a0000000000000000000000310004000000000044300000b30d0000000000007bcd0000000001000100680b680b050b0010001000409c000000650e0100e80369060100020001000102000069860100680b000000283f0064003f0064000101e2001802ffff0000"
+   },
+   "variant_discriminator": {
+    "ntsc": {
+     "stock": "ec88700a374d319e5d47451245123e02f805ad71050f78606072",
+     "design": "ec88600c394b31fc9c54a915a9154e000004ad6906bc85646418"
+    },
+    "pal": {
+     "stock": "ed68700a374d445f7d474d124d123e02f805b37105b678606072",
+     "design": "ed68600c394b44a1c254b315b3154e000004b369066986646418"
+    }
+   }
+  },
+  "0x8c0": {
+   "index": 24,
+   "record_address_static": "0x25de0ac",
+   "record_address_note": "static value from the constructor caller; on a camera read the records base through the chain (IMAGER -> +0x684 -> object -> +0x10) and use base + index*0x170",
+   "record_bytes": 368,
+   "variant_guard_offsets": [
+    "0x028",
+    "0x02c",
+    "0x066",
+    "0x067",
+    "0x08c",
+    "0x090",
+    "0x0b0",
+    "0x0e8",
+    "0x0e9",
+    "0x0ea",
+    "0x0f4",
+    "0x0f5",
+    "0x0f8",
+    "0x0f9",
+    "0x0fe",
+    "0x0ff",
+    "0x10a",
+    "0x116",
+    "0x120",
+    "0x148",
+    "0x149",
+    "0x154",
+    "0x155",
+    "0x160",
+    "0x164",
+    "0x16a"
+   ],
+   "variants": {
+    "ntsc": {
+     "stock_record": "0000000002010201000000000000000002000b0101000000020000000600000000010100c0080000ec010000ea0b0000013d1200ec010000ea0b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080068000000ec1104006000000000001a00040000000000370000004d0000000000000000000000020000000200000000000100000001000000000031300000ad0d0000000000001d130500000003000100ea0bea0b050b0010001056eca2000000650e0100e8030000010002000300010200009e5d4700ea0b0000b5295701451257014512020232003e02ffff0000040000000a00f8000000000000000000310005000000000031300000ad0d00000000000020cd0000000001000100ea0bea0b050b0010001056eca2000000650e0100e8037105010002000100010200000f780100ea0b0000b5293f0060003f0060000101e2007202ffff0000",
+     "design_record": "0000000002010201000000000000000002000b0101000000020000000600000000010100c0080000ec010000ea0b0000013d1200ec010000ea0b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080068000000ec1104006000000000001a00040000000000390000004b0000000000000000000000020000000200000000000100000001000000000031300000ad0d0000000000001d130500000003000100ea0bea0b050b0010001056eca2000000650e0100e803000001000200030001020000fc9c5400ea0b0000b5295701a9155701a915020232004e00ffff0000040000000a0000000000000000000000310004000000000031300000ad0d00000000000020cd0000000001000100ea0bea0b050b0010001056eca2000000650e0100e803690601000200010001020000bc850100ea0b0000b5293f0064003f0064000101e2001802ffff0000",
+     "offsets_that_differ": [
+      "0x066",
+      "0x067",
+      "0x08c",
+      "0x090",
+      "0x0e8",
+      "0x0e9",
+      "0x0ea",
+      "0x0f4",
+      "0x0f5",
+      "0x0f8",
+      "0x0f9",
+      "0x0fe",
+      "0x0ff",
+      "0x10a",
+      "0x116",
+      "0x148",
+      "0x149",
+      "0x154",
+      "0x155",
+      "0x160",
+      "0x164",
+      "0x16a"
+     ],
+     "changed_bytes": [
+      {
+       "offset": "0x066",
+       "address": "0x25de112",
+       "old": "70",
+       "new": "60"
+      },
+      {
+       "offset": "0x067",
+       "address": "0x25de113",
+       "old": "0a",
+       "new": "0c"
+      },
+      {
+       "offset": "0x08c",
+       "address": "0x25de138",
+       "old": "37",
+       "new": "39"
+      },
+      {
+       "offset": "0x090",
+       "address": "0x25de13c",
+       "old": "4d",
+       "new": "4b"
+      },
+      {
+       "offset": "0x0e8",
+       "address": "0x25de194",
+       "old": "9e",
+       "new": "fc"
+      },
+      {
+       "offset": "0x0e9",
+       "address": "0x25de195",
+       "old": "5d",
+       "new": "9c"
+      },
+      {
+       "offset": "0x0ea",
+       "address": "0x25de196",
+       "old": "47",
+       "new": "54"
+      },
+      {
+       "offset": "0x0f4",
+       "address": "0x25de1a0",
+       "old": "45",
+       "new": "a9"
+      },
+      {
+       "offset": "0x0f5",
+       "address": "0x25de1a1",
+       "old": "12",
+       "new": "15"
+      },
+      {
+       "offset": "0x0f8",
+       "address": "0x25de1a4",
+       "old": "45",
+       "new": "a9"
+      },
+      {
+       "offset": "0x0f9",
+       "address": "0x25de1a5",
+       "old": "12",
+       "new": "15"
+      },
+      {
+       "offset": "0x0fe",
+       "address": "0x25de1aa",
+       "old": "3e",
+       "new": "4e"
+      },
+      {
+       "offset": "0x0ff",
+       "address": "0x25de1ab",
+       "old": "02",
+       "new": "00"
+      },
+      {
+       "offset": "0x10a",
+       "address": "0x25de1b6",
+       "old": "f8",
+       "new": "00"
+      },
+      {
+       "offset": "0x116",
+       "address": "0x25de1c2",
+       "old": "05",
+       "new": "04"
+      },
+      {
+       "offset": "0x148",
+       "address": "0x25de1f4",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "offset": "0x149",
+       "address": "0x25de1f5",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "offset": "0x154",
+       "address": "0x25de200",
+       "old": "0f",
+       "new": "bc"
+      },
+      {
+       "offset": "0x155",
+       "address": "0x25de201",
+       "old": "78",
+       "new": "85"
+      },
+      {
+       "offset": "0x160",
+       "address": "0x25de20c",
+       "old": "60",
+       "new": "64"
+      },
+      {
+       "offset": "0x164",
+       "address": "0x25de210",
+       "old": "60",
+       "new": "64"
+      },
+      {
+       "offset": "0x16a",
+       "address": "0x25de216",
+       "old": "72",
+       "new": "18"
+      }
+     ]
+    },
+    "pal": {
+     "stock_record": "0000000002010201000000000000000002000b0101000000020000000600000000010100c0080000ed010000680b000001490b00ed010000680b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080068000000ec1104006000000000001a00040000000000370000004d0000000000000000000000020000000200000000000100000001000000000044300000b30d0000000000005f150500000003000100680b680b050b0010001000409c000000650e0100e8030000010002000300010200005f7d4700680b0000002858014d1258014d12020232003e02ffff0000040000000a00f8000000000000000000310005000000000044300000b30d0000000000007bcd0000000001000100680b680b050b0010001000409c000000650e0100e803710501000200010001020000b6780100680b000000283f0060003f0060000101e2007202ffff0000",
+     "design_record": "0000000002010201000000000000000002000b0101000000020000000600000000010100c0080000ed010000680b000001490b00ed010000680b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080068000000ec1104006000000000001a00040000000000390000004b0000000000000000000000020000000200000000000100000001000000000044300000b30d0000000000005f150500000003000100680b680b050b0010001000409c000000650e0100e803000001000200030001020000a1c25400680b000000285801b3155801b315020232004e00ffff0000040000000a0000000000000000000000310004000000000044300000b30d0000000000007bcd0000000001000100680b680b050b0010001000409c000000650e0100e80369060100020001000102000069860100680b000000283f0064003f0064000101e2001802ffff0000",
+     "offsets_that_differ": [
+      "0x066",
+      "0x067",
+      "0x08c",
+      "0x090",
+      "0x0e8",
+      "0x0e9",
+      "0x0ea",
+      "0x0f4",
+      "0x0f5",
+      "0x0f8",
+      "0x0f9",
+      "0x0fe",
+      "0x0ff",
+      "0x10a",
+      "0x116",
+      "0x148",
+      "0x149",
+      "0x154",
+      "0x155",
+      "0x160",
+      "0x164",
+      "0x16a"
+     ],
+     "changed_bytes": [
+      {
+       "offset": "0x066",
+       "address": "0x25de112",
+       "old": "70",
+       "new": "60"
+      },
+      {
+       "offset": "0x067",
+       "address": "0x25de113",
+       "old": "0a",
+       "new": "0c"
+      },
+      {
+       "offset": "0x08c",
+       "address": "0x25de138",
+       "old": "37",
+       "new": "39"
+      },
+      {
+       "offset": "0x090",
+       "address": "0x25de13c",
+       "old": "4d",
+       "new": "4b"
+      },
+      {
+       "offset": "0x0e8",
+       "address": "0x25de194",
+       "old": "5f",
+       "new": "a1"
+      },
+      {
+       "offset": "0x0e9",
+       "address": "0x25de195",
+       "old": "7d",
+       "new": "c2"
+      },
+      {
+       "offset": "0x0ea",
+       "address": "0x25de196",
+       "old": "47",
+       "new": "54"
+      },
+      {
+       "offset": "0x0f4",
+       "address": "0x25de1a0",
+       "old": "4d",
+       "new": "b3"
+      },
+      {
+       "offset": "0x0f5",
+       "address": "0x25de1a1",
+       "old": "12",
+       "new": "15"
+      },
+      {
+       "offset": "0x0f8",
+       "address": "0x25de1a4",
+       "old": "4d",
+       "new": "b3"
+      },
+      {
+       "offset": "0x0f9",
+       "address": "0x25de1a5",
+       "old": "12",
+       "new": "15"
+      },
+      {
+       "offset": "0x0fe",
+       "address": "0x25de1aa",
+       "old": "3e",
+       "new": "4e"
+      },
+      {
+       "offset": "0x0ff",
+       "address": "0x25de1ab",
+       "old": "02",
+       "new": "00"
+      },
+      {
+       "offset": "0x10a",
+       "address": "0x25de1b6",
+       "old": "f8",
+       "new": "00"
+      },
+      {
+       "offset": "0x116",
+       "address": "0x25de1c2",
+       "old": "05",
+       "new": "04"
+      },
+      {
+       "offset": "0x148",
+       "address": "0x25de1f4",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "offset": "0x149",
+       "address": "0x25de1f5",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "offset": "0x154",
+       "address": "0x25de200",
+       "old": "b6",
+       "new": "69"
+      },
+      {
+       "offset": "0x155",
+       "address": "0x25de201",
+       "old": "78",
+       "new": "86"
+      },
+      {
+       "offset": "0x160",
+       "address": "0x25de20c",
+       "old": "60",
+       "new": "64"
+      },
+      {
+       "offset": "0x164",
+       "address": "0x25de210",
+       "old": "60",
+       "new": "64"
+      },
+      {
+       "offset": "0x16a",
+       "address": "0x25de216",
+       "old": "72",
+       "new": "18"
+      }
+     ]
+    }
+   },
+   "stored_record_extra": [],
+   "design_record_with_extra": {
+    "ntsc": "0000000002010201000000000000000002000b0101000000020000000600000000010100c0080000ec010000ea0b0000013d1200ec010000ea0b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080068000000ec1104006000000000001a00040000000000390000004b0000000000000000000000020000000200000000000100000001000000000031300000ad0d0000000000001d130500000003000100ea0bea0b050b0010001056eca2000000650e0100e803000001000200030001020000fc9c5400ea0b0000b5295701a9155701a915020232004e00ffff0000040000000a0000000000000000000000310004000000000031300000ad0d00000000000020cd0000000001000100ea0bea0b050b0010001056eca2000000650e0100e803690601000200010001020000bc850100ea0b0000b5293f0064003f0064000101e2001802ffff0000",
+    "pal": "0000000002010201000000000000000002000b0101000000020000000600000000010100c0080000ed010000680b000001490b00ed010000680b0000000000000000000002000000000000000000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080068000000ec1104006000000000001a00040000000000390000004b0000000000000000000000020000000200000000000100000001000000000044300000b30d0000000000005f150500000003000100680b680b050b0010001000409c000000650e0100e803000001000200030001020000a1c25400680b000000285801b3155801b315020232004e00ffff0000040000000a0000000000000000000000310004000000000044300000b30d0000000000007bcd0000000001000100680b680b050b0010001000409c000000650e0100e80369060100020001000102000069860100680b000000283f0064003f0064000101e2001802ffff0000"
+   },
+   "variant_discriminator": {
+    "ntsc": {
+     "stock": "ecea700a374d319e5d47451245123e02f805ad71050f78606072",
+     "design": "ecea600c394b31fc9c54a915a9154e000004ad6906bc85646418"
+    },
+    "pal": {
+     "stock": "ed68700a374d445f7d474d124d123e02f805b37105b678606072",
+     "design": "ed68600c394b44a1c254b315b3154e000004b369066986646418"
+    }
+   }
+  }
+ },
+ "variant_guards": [
+  {
+   "offset": "0x028",
+   "address": {
+    "0x880": "0x25ddf64",
+    "0x8c0": "0x25de0d4"
+   },
+   "ntsc_stock": {
+    "0x880": "ec",
+    "0x8c0": "ec"
+   },
+   "pal_stock": {
+    "0x880": "ed",
+    "0x8c0": "ed"
+   },
+   "note": "read and write back unchanged; the bytes tell NTSC (60 Hz) from PAL (50 Hz)"
+  },
+  {
+   "offset": "0x02c",
+   "address": {
+    "0x880": "0x25ddf68",
+    "0x8c0": "0x25de0d8"
+   },
+   "ntsc_stock": {
+    "0x880": "88",
+    "0x8c0": "ea"
+   },
+   "pal_stock": {
+    "0x880": "68",
+    "0x8c0": "68"
+   },
+   "note": "read and write back unchanged; the bytes tell NTSC (60 Hz) from PAL (50 Hz)"
+  },
+  {
+   "offset": "0x0b0",
+   "address": {
+    "0x880": "0x25ddfec",
+    "0x8c0": "0x25de15c"
+   },
+   "ntsc_stock": {
+    "0x880": "31",
+    "0x8c0": "31"
+   },
+   "pal_stock": {
+    "0x880": "44",
+    "0x8c0": "44"
+   },
+   "note": "read and write back unchanged; the bytes tell NTSC (60 Hz) from PAL (50 Hz)"
+  },
+  {
+   "offset": "0x120",
+   "address": {
+    "0x880": "0x25de05c",
+    "0x8c0": "0x25de1cc"
+   },
+   "ntsc_stock": {
+    "0x880": "ad",
+    "0x8c0": "ad"
+   },
+   "pal_stock": {
+    "0x880": "b3",
+    "0x8c0": "b3"
+   },
+   "note": "read and write back unchanged; the bytes tell NTSC (60 Hz) from PAL (50 Hz)"
+  }
+ ],
+ "stored_record_variants_source": {
+  "file": "open-gate/work/live-g0/variants/variants.json",
+  "sha256": "c1edf07459c3e7d8e2cbc19495ea7c2b5567e1b999166b64ad59a50730aa0fa5",
+  "note": "NTSC/PAL variants computed by the A7CR drive-parameter calculator with timing table A (NTSC 60Hz) / B (PAL 50Hz); selector = drive-param object byte +0xC. Per-variant bytes must be confirmed by G0 read-back before any write.",
+  "evidence": "B (offline emulation; G0 read-back pending)"
+ },
+ "published_as": "offline research candidate; NOT to be applied to a camera before the gates in docs/12"
+}
