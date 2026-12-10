@@ -1,0 +1,52 @@
+A7CR open-gate research
+Copyright (C) 2026 the repository owner (docs 01-09 and the original analysis)
+
+Licence
+-------
+This repository is released under the GNU General Public License, version 3
+only (SPDX: GPL-3.0-only). The full licence text is in LICENSE. Part of the
+material is derived from Arcane Lantern's work and keeps the additional terms
+required by that work (see below).
+
+Derived material and required credit
+------------------------------------
+docs/10_open_gate_port_status.md, docs/11_corrections.md,
+docs/12_live_g0_readonly_results.md, designs/ and tools/offline/ are based on
+the work of Arcane Lantern:
+
+  Arcane Lantern, https://github.com/ArcaneLantern
+  A7C II open gate test kit and A7R V open gate test kit
+  Copyright (C) 2026 Arcane Lantern, GPL-3.0-only with additional terms
+  under section 7 of the licence (the upstream NOTICE terms 1-4).
+
+They are derived works: they stay GPL-3.0-only, keep this credit, mark what
+changed (A7CR port, independent analysis, new candidate designs, read-only
+live results), and do not present the derived parts as original work.
+
+The upstream terms also require credit to the upstream contributors and
+third-party projects:
+
+  gsaintmartin   Linux port and field runs (upstream A7C II kit)
+  Maximapple     dead/hot-pixel fix, IBIS roll lock, macOS takeover checks
+  leogenot       macOS launchers and macOS USB takeover
+  Sony-PMCA-RE   MIT, Copyright (c) 2015 ma1co
+  pyusb (BSD-3-Clause), pycryptodomex (BSD-2-Clause/public domain),
+  libusb-package/libusb (Apache-2.0 / LGPL-2.1-or-later), Nixpkgs (MIT),
+  PyInstaller (GPL-2.0-or-later with bootloader exception),
+  Python/Tk (PSF/Tcl-Tk), Chaquopy (MIT), as listed in the upstream NOTICE.
+
+No endorsement
+--------------
+This repository is not made, endorsed or supported by Arcane Lantern, its
+contributors or Sony. The name "Arcane Lantern" is used only to state the
+origin of the derived material, which the licence requires. Sony, Alpha and
+the camera model names are trademarks of Sony Group Corporation or its
+affiliates, used only to say which camera this research is about. Sony keeps
+every right in its own firmware and data.
+
+Scope
+-----
+No Sony firmware, decryption key material or extracted Sony binaries are
+included. No camera I/O code is included. The live results in docs/12 were
+obtained with read-only methods; no camera memory was written during this
+research.

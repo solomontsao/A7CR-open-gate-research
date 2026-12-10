@@ -13,3 +13,9 @@ ledger_*.json
 emu/__pycache__/
 __pycache__/
 *.pyc
+
+# live read-only evidence and probe output (not published)
+*.raw
+evidence/
+g0_evidence/
+*.command

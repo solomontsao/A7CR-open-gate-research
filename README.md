@@ -6,6 +6,31 @@ This repository contains **analysis, method and evidence** — it does not conta
 
 ---
 
+
+## Update 2026-12-10: port status, corrections, candidate records and live read-only results
+
+The A7CR port work of 2026-12-10 added four things to the study:
+
+- **docs/10_open_gate_port_status.md** - layer-by-layer status of the A7CR port:
+  the settled 4K size-table record (site 0x01A51F78), the sensor-layer candidate
+  records (test0/test5/L5), the drive-parameter chain constants, the NTSC/PAL
+  record variant model, and the live read-only validation summary.
+- **docs/11_corrections.md** - corrections to docs/01-09 with evidence: the 4K
+  size-table slot is 0x01A51F78, not 0x01A51F72; the vwin from-values are the
+  post-L5 state; the constructor write ledger and instruction counts; the sensor
+  matrix semantics; the 28-item size struct; the encoder/container change
+  statistics; and test0's two stored-record bytes.
+- **designs/** - candidate patch records as data (offline research only; not a
+  patch, not something to apply to a camera as-is; see designs/README.md).
+- **docs/12_live_g0_readonly_results.md** - read-only validation on a real
+  A7CR: U1 (USB returns to normal without a battery pull), U2 (coprocessor
+  transfers work), U3 (av-cam physical base 0x401000000), U4 (/dev/mem read-only
+  map), plus the read values that match the offline model and the confirmation
+  that the camera held NTSC stock records.
+
+Offline tools for reproducing the analysis are in tools/offline/; they do not
+touch a camera and the firmware files they operate on are not distributed here.
+
 ## TL;DR
 
 | Layer | Finding |
@@ -44,7 +69,7 @@ Tools: `tools/analysis/` (static scanning, table discovery, cross-body alignment
 
 - **Sony firmware**, in any form: the `BODYDATA.DAT` packages, decrypted `*.FDAT.plain` images, `appFw.so`, `libmpr.so`, `cpapp-b.bin`, `av-cam.bin`. These are Sony's copyrighted binaries; you must obtain them yourself from official update packages.
 - **Decryption key material.** The scripts here assume you already have a working DAT extraction path (e.g. the public `fwtool` / CXD90057 tooling). Our decrypt wrappers are excluded because they embed key bytes.
-- **Any camera I/O code, design JSON, or expected-byte table.** Nothing here can be applied to a camera as-is.
+- **Any camera I/O code.** The live read-only probe and session driver used for docs/12 are not published; docs/12 reports their results and constraints only. The candidate design records under designs/ are offline research data and are not applicable to a camera as-is (see designs/README.md).
 
 ---
 
@@ -57,6 +82,19 @@ Tools: `tools/analysis/` (static scanning, table discovery, cross-body alignment
 5. **A symptom is not a cause.** Five of our ten retractions were "symptom mistaken for cause" (zero-page runaways, page-level ISA, T-bit, misaligned fetch, truncated write counts).
 
 ---
+
+
+---
+
+## Licence
+
+This repository is released under the GNU General Public License, version 3 only
+(SPDX: GPL-3.0-only); see LICENSE. The derived material (docs/10-12, designs/,
+tools/offline/) is based on Arcane Lantern's open-gate work
+(https://github.com/ArcaneLantern) and keeps the credit and additional terms
+required by that work; the full list of required credits is in NOTICE. No Sony
+firmware, decryption key material or extracted Sony binaries are included, and
+no camera I/O code is included.
 
 ## Disclaimer
 
