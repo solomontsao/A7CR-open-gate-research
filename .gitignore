@@ -1,0 +1,15 @@
+# never commit firmware or extracted binaries
+*.DAT
+*.dat
+*.plain
+*.so
+*.bin
+mod/
+work/
+
+# emulator runtime artefacts
+*.log
+ledger_*.json
+emu/__pycache__/
+__pycache__/
+*.pyc

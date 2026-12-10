@@ -1,0 +1,65 @@
+# A7CR Open-Gate Research
+
+Independent, **read-only** firmware analysis of the Sony A7CR (ILCE-7CR, fw 2.01), compared against A7C II 2.01 and A7R V 4.00, to assess whether the "open gate" movie mode (a taller-than-16:9 sensor readout) is feasible on this body.
+
+This repository contains **analysis, method and evidence** — it does not contain Sony firmware, decryption keys, or camera I/O code.
+
+---
+
+## TL;DR
+
+| Layer | Finding |
+|---|---|
+| `cpapp-b.bin` load base | `0x00108000` (proved from the entry trampoline, all three bodies) |
+| Sensor register matrix | 92 records (1 header + 91); A7CR has **19 columns** vs R5's 20 — the removed one is the middle of three `B` slots, a near-duplicate variant |
+| Window column | column **11** (row byte offset 15); A7CR cells `0xff4bd3` / `0xff4c4b` / `0xff4c63`; whole matrix is R5 minus `0x5920` |
+| Movie size table | fixed global **`0x01A51EE0`** (26 items, 8 B each); UHD entry `+0x98`; **no 5760/4752 entry exists** |
+| Encoder `av-cam.bin` | A7C II's 304 design sites hit **304/304** at identical offsets on A7CR |
+| Container `libmpr.so` | **4/4** sites; 99.94% identical to A7C II; `mp_lm` guard still reads 2160 |
+| `model_id` | not a code immediate — inferred `0x344a`, **unconfirmed** |
+
+Feasible envelope: **3840×2560 (3:2) at 23.98 / 25p**; 60p is physically impossible (row-rate margin), 5.7K would need a new table slot.
+
+---
+
+## Documents
+
+| File | Content |
+|---|---|
+| `docs/01_full_report.md` | Full evidence chain (§1–§22), decision summary at the top |
+| `docs/02_upstream_briefing.md` | One-page briefing for the upstream project author |
+| `docs/03_conclusions_1page.md` | Load-bearing conclusions + every retraction, with evidence lines |
+| `docs/04_base_addr.md` | Load-address derivation (entry trampoline + string-xref scan) |
+| `docs/05_triage.md` | Stub table for emulation, with confidence levels |
+| `docs/06_entry_checklist.md` | Pre-flight checklist for the two application entry points |
+| `docs/07_consumer_hunt.md` | How the size-table reader/constructor was located |
+| `docs/08_watch.md` | Write-ledger design: five states, phantom/real split, guard rules |
+| `docs/09_emulation_report.md` | Unicorn harness log and results |
+
+Tools: `tools/analysis/` (static scanning, table discovery, cross-body alignment) and `tools/emu/` (Unicorn harness, write ledger, stub triage).
+
+---
+
+## What is deliberately **not** here
+
+- **Sony firmware**, in any form: the `BODYDATA.DAT` packages, decrypted `*.FDAT.plain` images, `appFw.so`, `libmpr.so`, `cpapp-b.bin`, `av-cam.bin`. These are Sony's copyrighted binaries; you must obtain them yourself from official update packages.
+- **Decryption key material.** The scripts here assume you already have a working DAT extraction path (e.g. the public `fwtool` / CXD90057 tooling). Our decrypt wrappers are excluded because they embed key bytes.
+- **Any camera I/O code, design JSON, or expected-byte table.** Nothing here can be applied to a camera as-is.
+
+---
+
+## Method notes worth reusing
+
+1. **Alignment scanning needs the union of** the store point, every immediate definition point, and branch targets. Two findings here were missed by a 20-instruction look-back window while the relevant `movt` was `0x1D8` earlier.
+2. **Never infer addresses across bodies from "same family".** R5's size table is `0x1915B30`, A7CR's is `0x01A51EE0` — a difference of `0x13C3B0`. Watching the wrong page for a long time produced a confident, wrong "no writes" conclusion.
+3. **"No writes observed" is not evidence** unless the run provably reached the region. Report `unreached` / `reached-no-write` / `written` as distinct states, and split writes into zero / non-zero / phantom.
+4. **Judge ISA by function entry + BL/BLX type, never by page.** Single pages here mix ARM and Thumb code.
+5. **A symptom is not a cause.** Five of our ten retractions were "symptom mistaken for cause" (zero-page runaways, page-level ISA, T-bit, misaligned fetch, truncated write counts).
+
+---
+
+## Disclaimer
+
+This is **research documentation**, not a product, patch, or installer. Modifying camera firmware or memory voids warranty, can brick the device, and may violate local law or the manufacturer's terms. Nothing here is endorsed by Sony. No camera I/O is provided, and the authors accept no liability for use of this material.
+
+If you are the upstream project author: `docs/02_upstream_briefing.md` is written for you, and `docs/03_conclusions_1page.md` lists which numbers were re-derived independently and which were retracted.

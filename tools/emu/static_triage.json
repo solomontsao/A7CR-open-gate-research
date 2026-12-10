@@ -1,0 +1,429 @@
+{
+  "image": {
+    "path": "C:\\Users\\Solomon\\WorkBuddy\\spaces\\2026_12_10_12-30-01\\work\\fw\\mod\\a7cr_cpappb.bin",
+    "len": 18085024,
+    "base": 1081344,
+    "end": 19166368
+  },
+  "window": [
+    1081344,
+    1083920
+  ],
+  "cp15": [
+    {
+      "addr": 1081368,
+      "text": "mrc p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 读"
+    },
+    {
+      "addr": 1081380,
+      "text": "mcr p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 写"
+    },
+    {
+      "addr": 1081400,
+      "text": "mrc p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 读"
+    },
+    {
+      "addr": 1081408,
+      "text": "mcr p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 写"
+    },
+    {
+      "addr": 1081416,
+      "text": "mrc p15, #0, r3, c0, c0, #5",
+      "cp": null,
+      "note": "MPIDR 读"
+    },
+    {
+      "addr": 1081604,
+      "text": "mrc p15, #1, r0, c0, c0, #1",
+      "cp": null,
+      "note": "CCSIDR 读"
+    },
+    {
+      "addr": 1081644,
+      "text": "mcr p15, #2, sl, c0, c0, #0",
+      "cp": null,
+      "note": "CSSELR 写"
+    },
+    {
+      "addr": 1081652,
+      "text": "mrc p15, #1, r1, c0, c0, #0",
+      "cp": null,
+      "note": "CLIDR 读"
+    },
+    {
+      "addr": 1081696,
+      "text": "mcr p15, #0, fp, c7, c10, #2",
+      "cp": null,
+      "note": "DCCSW 按 set/way 清"
+    },
+    {
+      "addr": 1081740,
+      "text": "mrc p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 读"
+    },
+    {
+      "addr": 1081752,
+      "text": "mcr p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 写"
+    },
+    {
+      "addr": 1081768,
+      "text": "mrc p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 读"
+    },
+    {
+      "addr": 1081780,
+      "text": "mcr p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 写"
+    },
+    {
+      "addr": 1081800,
+      "text": "mcr p15, #0, r1, c7, c5, #0",
+      "cp": null,
+      "note": "ICIALLU"
+    },
+    {
+      "addr": 1081804,
+      "text": "mcr p15, #0, r1, c7, c5, #6",
+      "cp": null,
+      "note": "BPIALL"
+    },
+    {
+      "addr": 1081820,
+      "text": "mrc p15, #1, r0, c0, c0, #1",
+      "cp": null,
+      "note": "CCSIDR 读"
+    },
+    {
+      "addr": 1081860,
+      "text": "mcr p15, #2, sl, c0, c0, #0",
+      "cp": null,
+      "note": "CSSELR 写"
+    },
+    {
+      "addr": 1081868,
+      "text": "mrc p15, #1, r1, c0, c0, #0",
+      "cp": null,
+      "note": "CLIDR 读"
+    },
+    {
+      "addr": 1081912,
+      "text": "mcr p15, #0, fp, c7, c6, #2",
+      "cp": null,
+      "note": "DCISW 按 set/way 失效"
+    },
+    {
+      "addr": 1081956,
+      "text": "mrc p15, #1, r0, c0, c0, #1",
+      "cp": null,
+      "note": "CCSIDR 读"
+    },
+    {
+      "addr": 1081996,
+      "text": "mcr p15, #2, sl, c0, c0, #0",
+      "cp": null,
+      "note": "CSSELR 写"
+    },
+    {
+      "addr": 1082004,
+      "text": "mrc p15, #1, r1, c0, c0, #0",
+      "cp": null,
+      "note": "CLIDR 读"
+    },
+    {
+      "addr": 1082048,
+      "text": "mcr p15, #0, fp, c7, c6, #2",
+      "cp": null,
+      "note": "DCISW 按 set/way 失效"
+    },
+    {
+      "addr": 1082084,
+      "text": "mcr p15, #0, r1, c8, c7, #0",
+      "cp": null,
+      "note": "TLBIALL"
+    },
+    {
+      "addr": 1082088,
+      "text": "mcr p15, #0, r1, c8, c3, #0",
+      "cp": null,
+      "note": "TLBIASID"
+    },
+    {
+      "addr": 1082108,
+      "text": "mrc p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 读"
+    },
+    {
+      "addr": 1082116,
+      "text": "mcr p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 写"
+    },
+    {
+      "addr": 1082128,
+      "text": "mrc p15, #0, r1, c1, c0, #1",
+      "cp": null,
+      "note": ""
+    },
+    {
+      "addr": 1082136,
+      "text": "mcr p15, #0, r1, c1, c0, #1",
+      "cp": null,
+      "note": ""
+    },
+    {
+      "addr": 1082152,
+      "text": "mcr p15, #0, r1, c2, c0, #2",
+      "cp": null,
+      "note": "TTBCR 写"
+    },
+    {
+      "addr": 1082164,
+      "text": "mcr p15, #0, r1, c2, c0, #0",
+      "cp": null,
+      "note": "TTBR0 写"
+    },
+    {
+      "addr": 1082176,
+      "text": "mcr p15, #0, r1, c3, c0, #0",
+      "cp": null,
+      "note": "DACR 写"
+    },
+    {
+      "addr": 1082192,
+      "text": "mrc p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 读"
+    },
+    {
+      "addr": 1082208,
+      "text": "mcr p15, #0, r1, c1, c0, #0",
+      "cp": null,
+      "note": "SCTLR 写"
+    },
+    {
+      "addr": 1082220,
+      "text": "mrrc p15, #1, r0, r1, c15",
+      "cp": null,
+      "note": "IMPDEF 64bit 寄存器读 (c15) — QEMU 无此寄存器, 可能 UNDEF"
+    },
+    {
+      "addr": 1082228,
+      "text": "mcrr p15, #1, r0, r1, c15",
+      "cp": null,
+      "note": "IMPDEF 64bit 寄存器写 (c15) — QEMU 无此寄存器, 可能 UNDEF"
+    }
+  ],
+  "mmio": [
+    {
+      "addr": 1083772,
+      "text": "ldrb r1, [r0]",
+      "target": 65282049,
+      "how": "reg-const(r0)",
+      "rw": "read",
+      "stub": {
+        "map_size": 4096,
+        "fill": 0,
+        "why": "0x108980 `cmp r1,#0` + `bne 0x10897c` 自旋, 只有读到 0 才 bx lr 返回;若给非 0 则永不退出. 语义为 '该外设块就绪' 握手位, 复位态按未就绪=0 处理,使流程立刻返回调用者继续初始化.",
+        "effect": "0x108980 cmp 结果 Z=1 -> 0x108984 bne 不跳 -> 0x108988 bx lr",
+        "page": 65282048
+      }
+    },
+    {
+      "addr": 1083792,
+      "text": "strb r1, [r0]",
+      "target": 65282049,
+      "how": "reg-const(r0)",
+      "rw": "write",
+      "stub": {
+        "map_size": 4096,
+        "fill": 0,
+        "why": "0x108980 `cmp r1,#0` + `bne 0x10897c` 自旋, 只有读到 0 才 bx lr 返回;若给非 0 则永不退出. 语义为 '该外设块就绪' 握手位, 复位态按未就绪=0 处理,使流程立刻返回调用者继续初始化.",
+        "effect": "0x108980 cmp 结果 Z=1 -> 0x108984 bne 不跳 -> 0x108988 bx lr",
+        "page": 65282048
+      }
+    },
+    {
+      "addr": 1083884,
+      "text": "ldrb r1, [r1]",
+      "target": 65282048,
+      "how": "reg-const(r1)",
+      "rw": "read",
+      "stub": {
+        "map_size": 4096,
+        "fill": 0,
+        "why": "0x1089ec `ldrb` 后 `cmp r1,#0`, 只有 Z=1 才跳过 `movw/movt`+`strne`;给 0 保持 '不写回' 的最小路径, 避免把 0xD0220000 塞进调用者的栈槽 (sp+0x10).该槽后续被 0x10842c 当输出指针使用, 写脏值可能污染后续逻辑.",
+        "effect": "0x1089f0 cmp Z=1 -> 0x1089f4 movwne/0x1089f8 movtne/0x1089fc strne 全部不执行 -> 0x108a00 bx lr",
+        "page": 65282048
+      }
+    }
+  ],
+  "ext_arg": [],
+  "mode_switch": [
+    {
+      "addr": 1081352,
+      "text": "mov pc, r1",
+      "value": 1081360,
+      "target": 1081360,
+      "to_thumb": false
+    },
+    {
+      "addr": 1081364,
+      "text": "msr cpsr_fsxc, r0",
+      "value": 211,
+      "mode": 19,
+      "thumb": false
+    }
+  ],
+  "polls": [
+    {
+      "load_addr": 1083772,
+      "load_text": "ldrb r1, [r0]",
+      "target": 65282049,
+      "cmp_addr": 1083776,
+      "cmp_text": "cmp r1, #0",
+      "branch_addr": 1083780,
+      "branch_text": "bne #0x10897c",
+      "branch_target": 1083772
+    }
+  ],
+  "stub_plan": {
+    "0x03e42001": {
+      "map_size": 4096,
+      "fill": 0,
+      "why": "0x108980 `cmp r1,#0` + `bne 0x10897c` 自旋, 只有读到 0 才 bx lr 返回;若给非 0 则永不退出. 语义为 '该外设块就绪' 握手位, 复位态按未就绪=0 处理,使流程立刻返回调用者继续初始化.",
+      "effect": "0x108980 cmp 结果 Z=1 -> 0x108984 bne 不跳 -> 0x108988 bx lr"
+    },
+    "0x03e42000": {
+      "map_size": 4096,
+      "fill": 0,
+      "why": "0x1089ec `ldrb` 后 `cmp r1,#0`, 只有 Z=1 才跳过 `movw/movt`+`strne`;给 0 保持 '不写回' 的最小路径, 避免把 0xD0220000 塞进调用者的栈槽 (sp+0x10).该槽后续被 0x10842c 当输出指针使用, 写脏值可能污染后续逻辑.",
+      "effect": "0x1089f0 cmp Z=1 -> 0x1089f4 movwne/0x1089f8 movtne/0x1089fc strne 全部不执行 -> 0x108a00 bx lr"
+    },
+    "0x01b88000": {
+      "map_size": 32768,
+      "fill": 0,
+      "level": "确定(终点)",
+      "why": "【主证据·确定】终点 0x01B88000 有两路独立印证: (a) 镜像内描述符表 desc[+0x15c] (VA 0x12815C) 本身就存着 0x01B88000; (b) 实跑首写地址就是 0x1B88000/0x1B8C000。【推导链·已复核】0x1083bc memcpy(0x108da0, 0x00128000, 0x17c) 之后, 逐寄存器: 0x1083dc ldm r7 -> r0=desc[+0x148]=0x010E1000, r1=desc[+0x14c]=0x0097BB5C, r7=desc[+0x150]=0x01209000; 0x1083e4 r6=r0+sl=0x01209000 (注意 r6 是 r0+sl, 与 r2 无关); 0x1083e8 r0=r0+r1=0x01A5CB5C; 0x1083f0 r2=r0+0x3FFF=0x01A60B5B; 0x1083f4 cmp r7,r6 相等 -> 0x1083f8 addeq r2=r0+0x4FFF=0x01A61B5B; 0x108400 bfc r2,#0,#0xe 清 bit[13:0] -> 0x01A60000 (中间量); 0x108404 add r0,r2,sl -> 0x01A60000+0x00128000=0x01B88000。【易错点】bfc 的输入是 r2=0x01A61B5B, 不是 r6=0x01209000; 若误用 r6 会算成 0x01208000+0x00128000=0x01330000, 那是错的。【容量·确定】L1 表 4096x4B=16KB -> [0x01B88000,0x01B8C000); 其后 0x1088a8 `add r7,r5,r6,lsl#10` (r5=[0x108d98]=0x01B8C000, r6=[0x108d9c] 逐段自增) 为每个 1MB 区段分配 1KB L2 表 (内层 0x1088b4..0x1088c8 写 256x4B), 第 K 段占 [0x01B8C000+(K-1)*0x400,+0x400)。实测 K=5, 最高写 0x01B8D3FC, 跨度 0x5400; 故取 0x8000 (32KB) 覆盖 K<=16。若后续区段数变大, 按 0x4000+K*0x400 放大。",
+      "effect": "0x108450..0x108460 写 4096 个 0x0010C12+i*0x100000 到 [0x01B88000,0x01B8C000); 0x1088b4..0x1088c8 再按区段往 [0x01B8C000+...) 写 L2 表; 0x10840c 已把 0x01B88000 存到 [0x108f1c] (稍后作 TTBR0)。 一整片连续, 用一次 map(0x01B88000, 0x8000, RW, fill 0) 即可, 别拆两块。"
+    },
+    "0x00128000": {
+      "map_size": 0,
+      "fill": null,
+      "why": "不是 MMIO: 这是镜像内部的描述符表 (镜像偏移 0x20000), 无需桩, 只需要保证镜像按 0x108000 基址整段载入。",
+      "effect": "0x1083bc `bl 0x108a04` = memcpy(0x108da0, 0x128000, 0x17c), 纯镜像内拷贝"
+    }
+  },
+  "confidence_levels": [
+    {
+      "claim": "镜像载入基址 0x00108000, 覆盖 0x00108000..0x012474A0",
+      "level": "确定",
+      "evidence": "文件长度 0x113F4A0 + 跳板/字面量地址自洽 + 实跑一致"
+    },
+    {
+      "claim": "入口为 ARM, 落地 0x108010, SVC 模式",
+      "level": "确定",
+      "evidence": "字节 04109fe5/041081e2/01f0a0e1 = ldr/add/mov pc; msr cpsr_fsxc,#0xd3 -> 模式 19, T=0"
+    },
+    {
+      "claim": "页 0x03E42000 读 0 = 外设就绪",
+      "level": "假设",
+      "evidence": "仅由 cmp#0/bne 的控制流反推(唯一出口); 无寄存器手册"
+    },
+    {
+      "claim": "0x01B88000 起需 32KB RW 映射",
+      "level": "确定(终点)/确定(容量下界)",
+      "evidence": "desc[+0x15c] 直接存 0x01B88000 + 实跑首写 0x1B88000; 容量由 4096x4B + Kx1KB 推出, 实测 K=5"
+    },
+    {
+      "claim": "mrrc/mcrr p15,1,c15 需 CP15 桩",
+      "level": "确定",
+      "evidence": "Unicorn 2.1.4 对 0xec510f1f/0xec410f1f 抛 UC_ERR_INSN_INVALID; 实跑 #249894 命中 0x10836c"
+    },
+    {
+      "claim": "mcrr 桩导致 IMP_CTRL 的 bit6 置位未生效",
+      "level": "确定(已知偏差, 非无风险)",
+      "evidence": "0x10836c mrrc 读 -> 0x108370 `orr r0,r0,#0x40` (ORR=置位, 不是清位) -> 0x108374 mcrr 写回; 桩丢弃写 => bit6 置位未生效。另: mrrc 桩返回 r0=r1=0, 若后续有代码只读 r0 判能力(不经 orr), 会把能力读成 0; 当前该函数 0x108378 isb -> 0x10837c bx lr 直接返回, 宏单元只当置/清位用, 暂不影响"
+    },
+    {
+      "claim": "交棒点 0x108750 blx -> 0x0061A0B8",
+      "level": "确定",
+      "evidence": "0x0061A0B8 == desc[0] (VA 0x128000 首字); 实跑 r0 一致"
+    }
+  ],
+  "cp15_stub_required": [
+    {
+      "addr": 1082220,
+      "insn": "mrrc p15,#1,r0,r1,c15",
+      "action": "UC_HOOK_INSN: 置 r0=r1=0, 跳过 (PC+=4)",
+      "why": "c15 属 IMPDEF, QEMU/Unicorn 的实现无此寄存器 -> UNDEF. 该指令实际会被执行到 (runtime 证据: 长跑轨迹 #249894 命中 0x10836c)"
+    },
+    {
+      "addr": 1082228,
+      "insn": "mcrr p15,#1,r0,r1,c15",
+      "action": "UC_HOOK_INSN: 丢弃写, 跳过 (PC+=4)",
+      "why": "同上, 语义为 vendor 64bit 配置寄存器, 静态不可知。注意 0x108370 `orr r0,r0,#0x40` 是把 bit6 置 1 (ORR=置位, 不是清位), 因 mcrr 被丢弃, 该位不会真正生效 -> 属于已知行为偏差, 记录在案"
+    }
+  ],
+  "mmu_root_forecast_real_desc": {
+    "desc_fields": {
+      "+0x148": 17698816,
+      "+0x14c": 9943900,
+      "+0x150": 18911232,
+      "+0x158": 16384,
+      "+0x164": 32768,
+      "+0x16c": 1212416
+    },
+    "root_before_sl": 27656192,
+    "ttbr0_table": 28868608,
+    "root_table": 28868608,
+    "sb_stored_0x108d98": 28884992,
+    "table_extent": [
+      28868608,
+      28884992
+    ],
+    "l2_area_base": 28884992,
+    "recommended_map": [
+      28868608,
+      32768
+    ],
+    "capacity_note": "L1=16KB; L2 每 1MB 区段 1KB, 自 l2_area_base 起; map 0x8000 可覆盖 K<=16 个区段 (实测 K=5 -> 0x5400)"
+  },
+  "mmu_root_forecast_zero_fill": {
+    "desc_fields": {
+      "+0x148": 0,
+      "+0x14c": 0,
+      "+0x150": 0,
+      "+0x158": 0,
+      "+0x164": 0,
+      "+0x16c": 0
+    },
+    "root_before_sl": 16384,
+    "ttbr0_table": 16384,
+    "root_table": 16384,
+    "sb_stored_0x108d98": 16384,
+    "table_extent": [
+      16384,
+      32768
+    ],
+    "l2_area_base": 32768,
+    "recommended_map": [
+      16384,
+      32768
+    ],
+    "capacity_note": "L1=16KB; L2 每 1MB 区段 1KB, 自 l2_area_base 起; map 0x8000 可覆盖 K<=16 个区段 (实测 K=5 -> 0x5400)"
+  }
+}
