@@ -7,7 +7,7 @@
  "artifact": "cpapp-b.bin (in-image data) + coprocessor RAM records",
  "spdx": "GPL-3.0-only",
  "credit": "Ported from ArcaneLantern/a7rv-open-gate-test design ogsq_a7r5_v1 / ogbb_a7r5_v1 / fhband_a7r5_v1 (GPL-3.0-only, Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>); A7CR addresses, bytes and drive-parameter records derived in this session (2026-12-10).",
- "generated_by": "open-gate/work/root/build_record_layer.py (this session)",
+ "generated_by": "tools/offline/build_record_layer.py (this session)",
  "ported_from": {
   "sensor": "ogsq_a7cr_candidate_v1",
   "upstream": [
@@ -7257,7 +7257,7 @@
      "note": "vertical sampling ratio denominator"
     }
    ],
-   "stock_record_sha256_note": "full stock/design record hex is in open-gate/work/root/record_deltas.json"
+   "stock_record_sha256_note": "full stock/design record hex is in tools/offline/data/record_deltas.json"
   },
   "0x8c0": {
    "index": 24,
@@ -7436,7 +7436,7 @@
      "note": "vertical sampling ratio denominator"
     }
    ],
-   "stock_record_sha256_note": "full stock/design record hex is in open-gate/work/root/record_deltas.json"
+   "stock_record_sha256_note": "full stock/design record hex is in tools/offline/data/record_deltas.json"
   }
  },
  "stored_record_extra": [
@@ -8311,10 +8311,10 @@
   }
  ],
  "stored_record_variants_source": {
-  "file": "open-gate/work/live-g0/variants/variants.json",
+  "file": "tools/offline/data/record_variants_ntsc_pal.json",
   "sha256": "c1edf07459c3e7d8e2cbc19495ea7c2b5567e1b999166b64ad59a50730aa0fa5",
   "note": "NTSC/PAL variants computed by the A7CR drive-parameter calculator with timing table A (NTSC 60Hz) / B (PAL 50Hz); selector = drive-param object byte +0xC. Per-variant bytes must be confirmed by G0 read-back before any write.",
   "evidence": "B (offline emulation; G0 read-back pending)"
  },
- "published_as": "offline research candidate; NOT to be applied to a camera before the gates in docs/12"
+ "published_as": "offline research candidate; read docs/10_open_gate_port_status.md section 7 for the write-plan gates and the rollback rule (RAM-only: a cold boot / battery pull discards it) before any camera write"
 }

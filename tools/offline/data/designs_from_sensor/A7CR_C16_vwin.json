@@ -1,0 +1,149 @@
+{
+ "name": "A7CR_C16_vwin",
+ "kind": "ram_words",
+ "from_state": "L5 (A7CR_L5_sensor_open_gate applied)",
+ "source_design": "Arcane Lantern vwin_a7r5_v2 (C16/C17) - tested on an A7R V 4.00 body 2026-12-08",
+ "purpose": "full-height fine vertical window: column 11 flags 5, start 73, size 1595, block start 0, half height 33 - places the sensor read exactly on L5\u2019s tables (band row 0, 3188-row stage), no phase-detect fixed-row pattern, no bad bottom rows",
+ "cells_col11_from": {},
+ "sites": [
+  {
+   "va": "0x10fcbd0",
+   "file": "0xff4bd0",
+   "old": "05050500",
+   "new": "05050505",
+   "a7cr_stock": "05050504",
+   "a7cr_post_L5": "05050500",
+   "post_L5_equals_design_old": true
+  },
+  {
+   "va": "0x10fcbe8",
+   "file": "0xff4be8",
+   "old": "dddb4547",
+   "new": "dddb4549",
+   "a7cr_stock": "dddb4547",
+   "a7cr_post_L5": "dddb4547",
+   "post_L5_equals_design_old": true
+  },
+  {
+   "va": "0x10fcc18",
+   "file": "0xff4c18",
+   "old": "4b613d7a",
+   "new": "4b613d3b",
+   "a7cr_stock": "4b613d7a",
+   "a7cr_post_L5": "4b613d7a",
+   "post_L5_equals_design_old": true
+  },
+  {
+   "va": "0x10fcc30",
+   "file": "0xff4c30",
+   "old": "0201040c",
+   "new": "02010406",
+   "a7cr_stock": "0201040c",
+   "a7cr_post_L5": "0201040c",
+   "post_L5_equals_design_old": true
+  },
+  {
+   "va": "0x10fcc60",
+   "file": "0xff4c60",
+   "old": "12121600",
+   "new": "12121621",
+   "a7cr_stock": "1212161c",
+   "a7cr_post_L5": "12121600",
+   "post_L5_equals_design_old": true
+  }
+ ],
+ "guards": [
+  {
+   "name": "header row0 data offsets 8..11 (read modes 10,11 = 0x45)",
+   "va": "0x10fcba0",
+   "file": "0xff4ba0",
+   "len": 4,
+   "bytes": "474b4545"
+  },
+  {
+   "name": "colmap[23..24] = 11,11 (0x880,0x8c0 -> column 11)",
+   "va": "0x10fd4a8",
+   "file": "0xff54a8",
+   "len": 8,
+   "bytes": "0b0000000b000000"
+  },
+  {
+   "name": "read-out row 23 field 7 (post-L5 1641)",
+   "va": "0xedfd28",
+   "file": "0xdd7d28",
+   "len": 2,
+   "bytes": "6906"
+  },
+  {
+   "name": "read-out row 24 field 7 (post-L5 1641)",
+   "va": "0xedfd3a",
+   "file": "0xdd7d3a",
+   "len": 2,
+   "bytes": "6906"
+  },
+  {
+   "name": "register matrix row 2 start word (stream pointer)",
+   "va": "0x10fcbc4",
+   "file": "0xff4bc4",
+   "len": 4,
+   "bytes": "5e6e1f01"
+  },
+  {
+   "name": "register matrix row 3 start word (stream pointer)",
+   "va": "0x10fcbdc",
+   "file": "0xff4bdc",
+   "len": 4,
+   "bytes": "626e1f01"
+  },
+  {
+   "name": "register matrix row 4 start word (stream pointer)",
+   "va": "0x10fcbf4",
+   "file": "0xff4bf4",
+   "len": 4,
+   "bytes": "666e1f01"
+  },
+  {
+   "name": "register matrix row 5 start word (stream pointer)",
+   "va": "0x10fcc0c",
+   "file": "0xff4c0c",
+   "len": 4,
+   "bytes": "6a6e1f01"
+  },
+  {
+   "name": "register matrix row 6 start word (stream pointer)",
+   "va": "0x10fcc24",
+   "file": "0xff4c24",
+   "len": 4,
+   "bytes": "6e6e1f01"
+  },
+  {
+   "name": "register matrix row 7 start word (stream pointer)",
+   "va": "0x10fcc3c",
+   "file": "0xff4c3c",
+   "len": 4,
+   "bytes": "826e1f01"
+  },
+  {
+   "name": "register matrix row 8 start word (stream pointer)",
+   "va": "0x10fcc54",
+   "file": "0xff4c54",
+   "len": 4,
+   "bytes": "8a6e1f01"
+  },
+  {
+   "name": "register matrix row 4 data offsets 8..11 (unchanged by L5)",
+   "va": "0x10fcc00",
+   "file": "0xff4c00",
+   "len": 4,
+   "bytes": "05050400"
+  },
+  {
+   "name": "register matrix row 7 data offsets 8..11 (L5 zeroed the col-11 byte)",
+   "va": "0x10fcc48",
+   "file": "0xff4c48",
+   "len": 4,
+   "bytes": "0f0f0b00"
+  }
+ ],
+ "evidence_level": "A- on R5 (hardware), A- on A7CR: the five words after A7CR\u2019s L5 state are byte-identical to the design old values; guards recomputed from A7CR cpapp"
+}

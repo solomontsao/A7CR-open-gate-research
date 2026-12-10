@@ -1,0 +1,168 @@
+{
+ "name": "A7CR_test0_sensor_band",
+ "kind": "file_patches",
+ "from_state": "stock",
+ "sites": [
+  {
+   "source_r5_addr": "0xea5566",
+   "source_note": "read-out table 0xea53c8, rows of indices 23-24 (0x880, 0x8c0): field 7 1393 -> 1641, field 8 1393 -> 1641",
+   "file": "0xdd7d1a",
+   "va": "0xedfd1a",
+   "len": 36,
+   "old": "08000a0042000c00e803000000007105710508000a0042000c00e8030000000071057105",
+   "new": "08000a0042000c00e803000000006906690608000a0042000c00e8030000000069066906",
+   "byte_sites": [
+    {
+     "file": "0xdd7d28",
+     "va": "0xedfd28",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "file": "0xdd7d29",
+     "va": "0xedfd29",
+     "old": "05",
+     "new": "06"
+    },
+    {
+     "file": "0xdd7d2a",
+     "va": "0xedfd2a",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "file": "0xdd7d2b",
+     "va": "0xedfd2b",
+     "old": "05",
+     "new": "06"
+    },
+    {
+     "file": "0xdd7d3a",
+     "va": "0xedfd3a",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "file": "0xdd7d3b",
+     "va": "0xedfd3b",
+     "old": "05",
+     "new": "06"
+    },
+    {
+     "file": "0xdd7d3c",
+     "va": "0xedfd3c",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "file": "0xdd7d3d",
+     "va": "0xedfd3d",
+     "old": "05",
+     "new": "06"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0x11024f3",
+   "source_note": "register matrix row 2 (shadow +0x10), column 11 (sensor mode 0x45, the two FF 4K modes only): 4 -> 0 (window flags (bit 2 = block window in use))",
+   "file": "0xff4bd3",
+   "va": "0x10fcbd3",
+   "len": 1,
+   "old": "04",
+   "new": "00",
+   "byte_sites": [
+    {
+     "file": "0xff4bd3",
+     "va": "0x10fcbd3",
+     "old": "04",
+     "new": "00"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0x110256b",
+   "source_note": "register matrix row 7 (shadow +0x34), column 11 (sensor mode 0x45, the two FF 4K modes only): 5 -> 0 (window start block)",
+   "file": "0xff4c4b",
+   "va": "0x10fcc4b",
+   "len": 1,
+   "old": "05",
+   "new": "00",
+   "byte_sites": [
+    {
+     "file": "0xff4c4b",
+     "va": "0x10fcc4b",
+     "old": "05",
+     "new": "00"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0x1102583",
+   "source_note": "register matrix row 8 (shadow +0x3c), column 11 (sensor mode 0x45, the two FF 4K modes only): 28 -> 0 (window half-height n)",
+   "file": "0xff4c63",
+   "va": "0x10fcc63",
+   "len": 1,
+   "old": "1c",
+   "new": "00",
+   "byte_sites": [
+    {
+     "file": "0xff4c63",
+     "va": "0x10fcc63",
+     "old": "1c",
+     "new": "00"
+    }
+   ],
+   "old_verified": true
+  }
+ ],
+ "extra": {},
+ "purpose": "diagnostic: window registers to full height + read-out length; stock 2692-row first stage, stock records. Shows whether sensor mode 0x45 delivers the rows beyond the 16:9 band.",
+ "expected_on_camera": {
+  "rows_arrive": "normal 16:9 picture, framing moved up ~9% of the picture height",
+  "rows_do_not_arrive": "picture exactly like stock",
+  "failure": "camera core restart / band"
+ },
+ "source_design": "Arcane Lantern fhband_a7r5_v1 (A7R V 4.00)",
+ "evidence_level": "A-: read-out table + matrix old bytes verified byte-exact in A7CR cpapp; values are R5\u2019s own; test itself never run on an A7CR",
+ "note": "R5 file addresses of the read-out row 23/24 are at VA 0xea5566/0xea5578; the A7CR rows sit at VA 0xedfd1a/0xedfd2c (A7CR = C2-like layout + R5 sensor data, so no single constant shift).",
+ "stored_record_writes": {
+  "required_by": "the R5 kit writes these in the band diagnostic (expected_sites_fhband header: MULTI_REC, 6 record bytes per mode)",
+  "r5_record_bytes": [
+   {
+    "mode": "0x880",
+    "offsets": [
+     "0x142",
+     "0x143"
+    ],
+    "stock": "0x0571=1393",
+    "new": "0x0669=1641",
+    "variant_guards": [
+     "0xec",
+     "0xed",
+     "0xf0",
+     "0xf1"
+    ]
+   },
+   {
+    "mode": "0x8c0",
+    "offsets": [
+     "0x142",
+     "0x143"
+    ],
+    "stock": "0x0571=1393",
+    "new": "0x0669=1641",
+    "variant_guards": [
+     "0xec",
+     "0xed",
+     "0xf0",
+     "0xf1"
+    ]
+   }
+  ],
+  "a7cr_status": "open (O0/O1): A7CR drive-parameter record chain and record field offsets not yet determined",
+  "consequence": "test0 is NOT file-only: on the A7CR the record readout-length bytes must be located and written too, otherwise the sensor driver may keep its stock 1393 line periods"
+ }
+}

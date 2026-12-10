@@ -39,15 +39,16 @@ class 3 loading +0x98. The conclusion based on "+0x58 only" does not hold.
 
 ## 3. Instruction counts and the constructor write ledger (section 22.8)
 
-- "48,442 instructions and a normal return (pop {...pc})": the function body is
-  223 instructions with the ten out-of-function calls skipped; 48,440/48,442
-  is where the run stops at PC=0, not a pop return. The function's real end is
-  0x004B7908.
+- "48,442 instructions and a normal return (pop {...pc})": a re-count gives 213
+  instructions in the executed body, 223 when the ten skipped out-of-function
+  call-entry instructions are counted, and 285 in the full static listing.
+  48,440/48,442 is where the run stops at PC=0, not a pop return. The function's
+  real end is 0x004B7908.
 - "89 writes / 85 non-zero / PCs 0x4B75D2..0x4B781A": with the function
   boundary correct, the +0x40..+0x130 block has **90 writes / 85 non-zero**
   (105 writes in the whole block).
 The table values are unaffected: every table store happens before the first
-out-of-function call at 0x004B7820.
+out-of-function call, at 0x004B7590 in this listing.
 
 ## 4. The vwin design's "old" values are not stale
 
@@ -59,15 +60,20 @@ three matrix bytes (04/05/1c -> 00) they become the design's from-values
 vwin from-values to the stock values would be wrong. (The upstream tests state
 this too: "the from-state is L5's, not stock".)
 
-## 5. The sensor matrix is not the A7R V matrix taken verbatim
+## 5. The sensor matrix is the A7R V matrix minus a column, not a free re-derivation
 
 The A7CR matrix (92 rows x 24 bytes at file 0xff4b94) has 19 columns against the
-A7R V's 20, and its row 0 column 0 is 0x4C where the A7R V has 0x45; the row
-pointers are not word-aligned VAs either. What transfers is the column
-semantics (column 11 = sensor mode 0x45; rows 2..8 = flags / fine start / fine
-size / block start / half height) and the byte offsets, not a whole-table copy.
-"92 rows 100% hit" should be read as a semantic match, not a byte-identical
-matrix.
+A7R V's 20: it is the A7R V reference matrix with the middle of the three near-
+duplicate "B" columns removed, i.e. every row is the R5 row minus its 13th
+column plus a trailing 0x00. Re-checked against the R5 reference, all 92 rows
+match that construction byte for byte (row 0 starts 4c4c494d.. in both; the
+row-0 first byte is therefore 0x4C on both bodies). The row pointers are not
+word-aligned VAs. What the port re-uses is the column semantics (column 11 =
+sensor mode 0x45; rows 2..8 = flags / fine start / fine size / block start /
+half height) together with this derived construction; the earlier claim that the
+matrix "is not the R5 matrix" was too strong, and the earlier claim that its
+first byte differs from R5 was wrong. Old matrix base 0x010FCBAC is corrected
+to 0x010FCB94.
 
 ## 6. The movie size struct is 28 items from +0x50, not 26 from +0x60
 
@@ -81,12 +87,14 @@ correct.
 ## 7. Encoder/container change statistics
 
 - av-cam.bin: A7CR 13,798,912 B vs A7C II 13,797,088 B; they are 99.5973%
-  identical (55,571 differing bytes: a 1,824-byte 0xFF insertion at 0xC00C2C
-  plus ~53 KiB before it; the 1,211,060 bytes after it are identical).
-  The old "92.6% / 77 segments" figure was measured on a different pairing.
-- libmpr.so: 99.9985% identical (52 bytes in two regions).
-- g_videoParamComb: the four W/H rows are 14-byte-stride rows beginning
-  0x2CDB00 (row stride 0x18, width at +0xC, height at +0xE), not stride 0x30.
+  identical (55,571 differing bytes: a 1,824-byte insertion at 0xC00C2C -
+  1,734 bytes 0xFF plus 90 non-FF bytes - plus ~53 KiB before it; the 1,211,060
+  bytes after it are identical). The old "92.6% / 77 segments" figure could not be
+  reproduced in this re-check.
+- libmpr.so: 99.9985% identical (52 bytes in two regions); the earlier report's
+  99.94% figure is superseded.
+- g_videoParamComb: the four W/H rows begin 0x2CDB00: 14 rows of 0x18-byte
+  stride (width at +0xC, height at +0xE), not stride 0x30.
   The four height sites are still 0x2CDB0E/3E/86/B6, all still 2160.
 - live G0 confirmed the read side: the mapped libmpr is at base+0 with the
   mapping file offset 0 (docs/12).

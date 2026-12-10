@@ -7,13 +7,13 @@
  "artifact": "cpapp-b.bin, RAM only: these bytes are not in the file",
  "spdx": "GPL-3.0-only",
  "credit": "Design structure and site semantics ported from ArcaneLantern/a7cii-open-gate-test outsz2560_c2_v1 (GPL-3.0-only, Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>); A7CR addresses and values independently derived here (static disassembly of 0x4D44B4 + controlled emulation of 0x4B7570).",
- "generated_by": "open-gate/tools/gen_outsz2560_a7cr.py (this repo's work)",
+ "generated_by": "tools/offline/gen_outsz2560_a7cr.py (this repo's work)",
  "ported_from": {
   "design": "outsz2560_c2_v1",
   "build": "a7c2_201",
   "also_same_shape": "outsz2560_a7r5_v1 (a7r5_400)"
  },
- "status": "OFFLINE-DERIVED ONLY. Reader/constructor evidence is static + controlled emulation (Unicorn); never read or written on a camera. Not a deliverable for camera use before the gates in A7CR-OPEN-GATE-PORT-PLAN.md pass.",
+ "status": "OFFLINE-DERIVED ONLY. Reader/constructor evidence is static + controlled emulation (Unicorn); never read or written on a camera. Not a deliverable for camera use before the gates in docs/10_open_gate_port_status.md section 7 pass.",
  "table": "A7CR movie size struct 0x01A51EE0 (Thumb constructor 0x4B7570, callers 0x4B6EAC/0x4B6EBA; reader 0x4D44B4, tbh 0x4D4588, size class from [r6+0x94], case 3 loads struct+0x98)",
  "summary": {
   "sites": 1,
@@ -63,5 +63,5 @@
   "The A7CR research repo (docs/01_full_report.md section 22.9) states the target as 0x01A51F72. That address is struct+0x92, the height of the +0x90 (memory id 0x43e, first/scaler) entry; the stock 4K reader path does not load it. Patching it would not change the 4K output size. The correct site is 0x01A51F78 (w) / 0x01A51F7A (h).",
   "The same section's reading of reader 0x4D44B4 as 'reads +0x58 only, so not the encoder consumer' is incomplete: +0x58 is one branch ([r6+0x1c] in {1,2}); the tbh switch below it selects the movie size class entry."
  ],
- "published_as": "offline research candidate; NOT to be applied to a camera before the gates in docs/12"
+ "published_as": "offline research candidate; read docs/10_open_gate_port_status.md section 7 for the write-plan gates and the rollback rule (RAM-only: a cold boot / battery pull discards it) before any camera write"
 }

@@ -1,0 +1,7515 @@
+{
+ "meta": {
+  "camera": "Sony A7CR (ILCE-7CR)",
+  "firmware": "2.01",
+  "artifact": "cpapp-b.bin",
+  "artifact_sha256": "2160603247968bb1e620c06f1448bf56fea6e37cb077c780a99b83082c416d67",
+  "artifact_size": 18085024,
+  "load_base_va": "0x108000",
+  "va_rule": "VA = file_off + 0x108000",
+  "generated": "2026-12-10T18:31:36",
+  "generated_by": "the 2026-12-10 research-run script (not published); this file is its frozen output",
+  "status": "offline analysis only; nothing written to a camera",
+  "credit": "Designs, values and semantics referenced from Arcane Lantern (https://github.com/ArcaneLantern), GPL-3.0-only + NOTICE; derived work stays GPL-3.0-only. Builds on Sony-PMCA-RE (ma1co) and the NOTICE contributors."
+ },
+ "matrix": {
+  "file_base": "0xff4b94",
+  "va_base": "0x10fcb94",
+  "rows": [
+   {
+    "row": 0,
+    "file": "0xff4b94",
+    "va": "0x10fcb94",
+    "stream_ptr": "0x11f6e4e",
+    "shadow_offset": null,
+    "data20": "4c494d4c494d474b474b45454242414241424f00"
+   },
+   {
+    "row": 1,
+    "file": "0xff4bac",
+    "va": "0x10fcbac",
+    "stream_ptr": "0x11f6e5a",
+    "shadow_offset": null,
+    "data20": "0101010101010101010101010100010101010100"
+   },
+   {
+    "row": 2,
+    "file": "0xff4bc4",
+    "va": "0x10fcbc4",
+    "stream_ptr": "0x11f6e5e",
+    "shadow_offset": "0x10",
+    "data20": "0000040505050404050505040501000005050100"
+   },
+   {
+    "row": 3,
+    "file": "0xff4bdc",
+    "va": "0x10fcbdc",
+    "stream_ptr": "0x11f6e62",
+    "shadow_offset": "0x14",
+    "data20": "474747a193ad4747dddb4547dd59474791910000"
+   },
+   {
+    "row": 4,
+    "file": "0xff4bf4",
+    "va": "0x10fcbf4",
+    "stream_ptr": "0x11f6e66",
+    "shadow_offset": "0x18",
+    "data20": "0000000404040000050504000500000004040000"
+   },
+   {
+    "row": 5,
+    "file": "0xff4c0c",
+    "va": "0x10fcc0c",
+    "stream_ptr": "0x11f6e6a",
+    "shadow_offset": "0x1c",
+    "data20": "7a7a7a2ab9a07a7a4b613d7ae4b27a7a2f2f0000"
+   },
+   {
+    "row": 6,
+    "file": "0xff4c24",
+    "va": "0x10fcc24",
+    "stream_ptr": "0x11f6e6e",
+    "shadow_offset": "0x20",
+    "data20": "0c0c0c0102000c0c0201040c06020c0c08080000"
+   },
+   {
+    "row": 7,
+    "file": "0xff4c3c",
+    "va": "0x10fcc3c",
+    "stream_ptr": "0x11f6e82",
+    "shadow_offset": "0x34",
+    "data20": "00000b0c0c0c05080f0f0b050f0000000c0c0000"
+   },
+   {
+    "row": 8,
+    "file": "0xff4c54",
+    "va": "0x10fcc54",
+    "stream_ptr": "0x11f6e8a",
+    "shadow_offset": "0x3c",
+    "data20": "0000161515151c191212161c1200000015150000"
+   },
+   {
+    "row": 9,
+    "file": "0xff4c6c",
+    "va": "0x10fcc6c",
+    "stream_ptr": "0x11f6ea2",
+    "shadow_offset": null,
+    "data20": "0102010102010201020103030202020202020100"
+   },
+   {
+    "row": 10,
+    "file": "0xff4c84",
+    "va": "0x10fcc84",
+    "stream_ptr": "0x11f6eae",
+    "shadow_offset": null,
+    "data20": "2d2d22212121452b4547424224002b2b1f1f1000"
+   },
+   {
+    "row": 11,
+    "file": "0xff4c9c",
+    "va": "0x10fcc9c",
+    "stream_ptr": "0x11f6eb2",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000000000000100"
+   },
+   {
+    "row": 12,
+    "file": "0xff4cb4",
+    "va": "0x10fccb4",
+    "stream_ptr": "0x11f6ede",
+    "shadow_offset": null,
+    "data20": "0c0c0c0c0c0c0c0c0c0c0c0c0c020c0c0c0c0200"
+   },
+   {
+    "row": 13,
+    "file": "0xff4ccc",
+    "va": "0x10fcccc",
+    "stream_ptr": "0x11f6ee2",
+    "shadow_offset": null,
+    "data20": "0a0a000a0a000000000000000000646464640000"
+   },
+   {
+    "row": 14,
+    "file": "0xff4ce4",
+    "va": "0x10fcce4",
+    "stream_ptr": "0x11f6eea",
+    "shadow_offset": null,
+    "data20": "0202020202020202020203030505050505050000"
+   },
+   {
+    "row": 15,
+    "file": "0xff4cfc",
+    "va": "0x10fccfc",
+    "stream_ptr": "0x11f6f66",
+    "shadow_offset": null,
+    "data20": "6b6b6b6b6b6b6b6b6b6b6b6b7e7e847e847e7e00"
+   },
+   {
+    "row": 16,
+    "file": "0xff4d14",
+    "va": "0x10fcd14",
+    "stream_ptr": "0x11f6f6e",
+    "shadow_offset": null,
+    "data20": "6b6b6b6b6b6b6b6b6b6b6b6b7e7e847e847e7e00"
+   },
+   {
+    "row": 17,
+    "file": "0xff4d2c",
+    "va": "0x10fcd2c",
+    "stream_ptr": "0x11f6f7a",
+    "shadow_offset": null,
+    "data20": "73737373737373737373737386868c868c868600"
+   },
+   {
+    "row": 18,
+    "file": "0xff4d44",
+    "va": "0x10fcd44",
+    "stream_ptr": "0x11f6f82",
+    "shadow_offset": null,
+    "data20": "73737373737373737373737386868c868c868600"
+   },
+   {
+    "row": 19,
+    "file": "0xff4d5c",
+    "va": "0x10fcd5c",
+    "stream_ptr": "0x11f6f86",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000800080000000"
+   },
+   {
+    "row": 20,
+    "file": "0xff4d74",
+    "va": "0x10fcd74",
+    "stream_ptr": "0x11f6f8a",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000010001000000"
+   },
+   {
+    "row": 21,
+    "file": "0xff4d8c",
+    "va": "0x10fcd8c",
+    "stream_ptr": "0x11f6f92",
+    "shadow_offset": null,
+    "data20": "1122221122223333333333336666228822888800"
+   },
+   {
+    "row": 22,
+    "file": "0xff4da4",
+    "va": "0x10fcda4",
+    "stream_ptr": "0x11f6f9e",
+    "shadow_offset": null,
+    "data20": "0101010101010101010101010101010101010000"
+   },
+   {
+    "row": 23,
+    "file": "0xff4dbc",
+    "va": "0x10fcdbc",
+    "stream_ptr": "0x11f6fa6",
+    "shadow_offset": null,
+    "data20": "0a0a0a0a0a0a0a0a0a0a0a0a0802080808080a00"
+   },
+   {
+    "row": 24,
+    "file": "0xff4dd4",
+    "va": "0x10fcdd4",
+    "stream_ptr": "0x11f6faa",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000000000000300"
+   },
+   {
+    "row": 25,
+    "file": "0xff4dec",
+    "va": "0x10fcdec",
+    "stream_ptr": "0x11f6fb2",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000000000000400"
+   },
+   {
+    "row": 26,
+    "file": "0xff4e04",
+    "va": "0x10fce04",
+    "stream_ptr": "0x11f6fb6",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000000000000100"
+   },
+   {
+    "row": 27,
+    "file": "0xff4e1c",
+    "va": "0x10fce1c",
+    "stream_ptr": "0x11f6ff6",
+    "shadow_offset": null,
+    "data20": "aeaeaeaeaeaeaeaeaeaeaeaec1c1c7c1c7c1c100"
+   },
+   {
+    "row": 28,
+    "file": "0xff4e34",
+    "va": "0x10fce34",
+    "stream_ptr": "0x11f6ffa",
+    "shadow_offset": null,
+    "data20": "aeaeaeaeaeaeaeaeaeaeaeaec1c1c7c1c7c1c100"
+   },
+   {
+    "row": 29,
+    "file": "0xff4e4c",
+    "va": "0x10fce4c",
+    "stream_ptr": "0x11f6ffe",
+    "shadow_offset": null,
+    "data20": "9898989898989898989898989b9bde9bde9b9b00"
+   },
+   {
+    "row": 30,
+    "file": "0xff4e64",
+    "va": "0x10fce64",
+    "stream_ptr": "0x11f7002",
+    "shadow_offset": null,
+    "data20": "4f4f4f4f4f4f4f4f4f4f4f4f6262686268626200"
+   },
+   {
+    "row": 31,
+    "file": "0xff4e7c",
+    "va": "0x10fce7c",
+    "stream_ptr": "0x11f7006",
+    "shadow_offset": null,
+    "data20": "2626262626262727272727271a1a001b001b1b00"
+   },
+   {
+    "row": 32,
+    "file": "0xff4e94",
+    "va": "0x10fce94",
+    "stream_ptr": "0x11f700a",
+    "shadow_offset": null,
+    "data20": "1c1c1c1c1c1c1d1d1d1d1d1d0000000000000000"
+   },
+   {
+    "row": 33,
+    "file": "0xff4eac",
+    "va": "0x10fceac",
+    "stream_ptr": "0x11f700e",
+    "shadow_offset": null,
+    "data20": "808080808080808080808080d2d270d270d2d200"
+   },
+   {
+    "row": 34,
+    "file": "0xff4ec4",
+    "va": "0x10fcec4",
+    "stream_ptr": "0x11f7012",
+    "shadow_offset": null,
+    "data20": "d2d2d2d2d2d2d2d2d2d2d2d2ffff70ff70ffff00"
+   },
+   {
+    "row": 35,
+    "file": "0xff4edc",
+    "va": "0x10fcedc",
+    "stream_ptr": "0x11f7016",
+    "shadow_offset": null,
+    "data20": "ffffffffffffffffffffffffffff70ff70ffff00"
+   },
+   {
+    "row": 36,
+    "file": "0xff4ef4",
+    "va": "0x10fcef4",
+    "stream_ptr": "0x11f701a",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000030003000000"
+   },
+   {
+    "row": 37,
+    "file": "0xff4f0c",
+    "va": "0x10fcf0c",
+    "stream_ptr": "0x11f701e",
+    "shadow_offset": null,
+    "data20": "4f4f4f4f4f4f4f4f4f4f4f4f6262686268626200"
+   },
+   {
+    "row": 38,
+    "file": "0xff4f24",
+    "va": "0x10fcf24",
+    "stream_ptr": "0x11f7022",
+    "shadow_offset": null,
+    "data20": "2626262626262727272727271a1a001b001b1b00"
+   },
+   {
+    "row": 39,
+    "file": "0xff4f3c",
+    "va": "0x10fcf3c",
+    "stream_ptr": "0x11f7026",
+    "shadow_offset": null,
+    "data20": "1c1c1c1c1c1c1d1d1d1d1d1d0000000000000000"
+   },
+   {
+    "row": 40,
+    "file": "0xff4f54",
+    "va": "0x10fcf54",
+    "stream_ptr": "0x11f702a",
+    "shadow_offset": null,
+    "data20": "808080808080808080808080d2d270d270d2d200"
+   },
+   {
+    "row": 41,
+    "file": "0xff4f6c",
+    "va": "0x10fcf6c",
+    "stream_ptr": "0x11f702e",
+    "shadow_offset": null,
+    "data20": "d2d2d2d2d2d2d2d2d2d2d2d2ffff70ff70ffff00"
+   },
+   {
+    "row": 42,
+    "file": "0xff4f84",
+    "va": "0x10fcf84",
+    "stream_ptr": "0x11f7032",
+    "shadow_offset": null,
+    "data20": "ffffffffffffffffffffffffffff70ff70ffff00"
+   },
+   {
+    "row": 43,
+    "file": "0xff4f9c",
+    "va": "0x10fcf9c",
+    "stream_ptr": "0x11f703e",
+    "shadow_offset": null,
+    "data20": "5e5e5e5e5e5e5e5e5e5e5e5e7171777177717100"
+   },
+   {
+    "row": 44,
+    "file": "0xff4fb4",
+    "va": "0x10fcfb4",
+    "stream_ptr": "0x11f7042",
+    "shadow_offset": null,
+    "data20": "aeaeaeaeaeaeaeaeaeaeaeaec0c0c6c0c6c0c000"
+   },
+   {
+    "row": 45,
+    "file": "0xff4fcc",
+    "va": "0x10fcfcc",
+    "stream_ptr": "0x11f7046",
+    "shadow_offset": null,
+    "data20": "0f0f0f0f0f0f0f0f0f0f0f0f0808020802080800"
+   },
+   {
+    "row": 46,
+    "file": "0xff4fe4",
+    "va": "0x10fcfe4",
+    "stream_ptr": "0x11f704a",
+    "shadow_offset": null,
+    "data20": "0f0f0f0f0f0f0f0f0f0f0f0f0808020802080800"
+   },
+   {
+    "row": 47,
+    "file": "0xff4ffc",
+    "va": "0x10fcffc",
+    "stream_ptr": "0x11f704e",
+    "shadow_offset": null,
+    "data20": "0f0f0f0f0f0f0f0f0f0f0f0f0808020802080800"
+   },
+   {
+    "row": 48,
+    "file": "0xff5014",
+    "va": "0x10fd014",
+    "stream_ptr": "0x11f7052",
+    "shadow_offset": null,
+    "data20": "0f0f0f0f0f0f0f0f0f0f0f0f0808020802080800"
+   },
+   {
+    "row": 49,
+    "file": "0xff502c",
+    "va": "0x10fd02c",
+    "stream_ptr": "0x11f7056",
+    "shadow_offset": null,
+    "data20": "1e1e1e1e1e1e1e1e1e1e1e1e1e1e181e181e1e00"
+   },
+   {
+    "row": 50,
+    "file": "0xff5044",
+    "va": "0x10fd044",
+    "stream_ptr": "0x11f705a",
+    "shadow_offset": null,
+    "data20": "1e1e1e1e1e1e1e1e1e1e1e1e1e1e181e181e1e00"
+   },
+   {
+    "row": 51,
+    "file": "0xff505c",
+    "va": "0x10fd05c",
+    "stream_ptr": "0x11f705e",
+    "shadow_offset": null,
+    "data20": "1e1e1e1e1e1e1e1e1e1e1e1e1e1e181e181e1e00"
+   },
+   {
+    "row": 52,
+    "file": "0xff5074",
+    "va": "0x10fd074",
+    "stream_ptr": "0x11f7062",
+    "shadow_offset": null,
+    "data20": "1e1e1e1e1e1e1e1e1e1e1e1e1e1e181e181e1e00"
+   },
+   {
+    "row": 53,
+    "file": "0xff508c",
+    "va": "0x10fd08c",
+    "stream_ptr": "0x11f7066",
+    "shadow_offset": null,
+    "data20": "1616161616161616161616161010101010101000"
+   },
+   {
+    "row": 54,
+    "file": "0xff50a4",
+    "va": "0x10fd0a4",
+    "stream_ptr": "0x11f706a",
+    "shadow_offset": null,
+    "data20": "1616161616161616161616161010101010101000"
+   },
+   {
+    "row": 55,
+    "file": "0xff50bc",
+    "va": "0x10fd0bc",
+    "stream_ptr": "0x11f706e",
+    "shadow_offset": null,
+    "data20": "1616161616161616161616161010101010101000"
+   },
+   {
+    "row": 56,
+    "file": "0xff50d4",
+    "va": "0x10fd0d4",
+    "stream_ptr": "0x11f7072",
+    "shadow_offset": null,
+    "data20": "1616161616161616161616161010101010101000"
+   },
+   {
+    "row": 57,
+    "file": "0xff50ec",
+    "va": "0x10fd0ec",
+    "stream_ptr": "0x11f7076",
+    "shadow_offset": null,
+    "data20": "0404040404040404040404040404000400040400"
+   },
+   {
+    "row": 58,
+    "file": "0xff5104",
+    "va": "0x10fd104",
+    "stream_ptr": "0x11f707a",
+    "shadow_offset": null,
+    "data20": "4f4f4f4f4f4f4f4f4f4f4f4f6262686268626200"
+   },
+   {
+    "row": 59,
+    "file": "0xff511c",
+    "va": "0x10fd11c",
+    "stream_ptr": "0x11f707e",
+    "shadow_offset": null,
+    "data20": "2626262626262727272727271a1a001b001b1b00"
+   },
+   {
+    "row": 60,
+    "file": "0xff5134",
+    "va": "0x10fd134",
+    "stream_ptr": "0x11f7082",
+    "shadow_offset": null,
+    "data20": "1c1c1c1c1c1c1d1d1d1d1d1d0000000000000000"
+   },
+   {
+    "row": 61,
+    "file": "0xff514c",
+    "va": "0x10fd14c",
+    "stream_ptr": "0x11f7086",
+    "shadow_offset": null,
+    "data20": "808080808080808080808080d2d270d270d2d200"
+   },
+   {
+    "row": 62,
+    "file": "0xff5164",
+    "va": "0x10fd164",
+    "stream_ptr": "0x11f708a",
+    "shadow_offset": null,
+    "data20": "d2d2d2d2d2d2d2d2d2d2d2d2ffff70ff70ffff00"
+   },
+   {
+    "row": 63,
+    "file": "0xff517c",
+    "va": "0x10fd17c",
+    "stream_ptr": "0x11f708e",
+    "shadow_offset": null,
+    "data20": "ffffffffffffffffffffffffffff70ff70ffff00"
+   },
+   {
+    "row": 64,
+    "file": "0xff5194",
+    "va": "0x10fd194",
+    "stream_ptr": "0x11f7096",
+    "shadow_offset": null,
+    "data20": "4f4f4f4f4f4f4f4f4f4f4f4f6262686268626200"
+   },
+   {
+    "row": 65,
+    "file": "0xff51ac",
+    "va": "0x10fd1ac",
+    "stream_ptr": "0x11f709a",
+    "shadow_offset": null,
+    "data20": "2626262626262727272727271a1a001b001b1b00"
+   },
+   {
+    "row": 66,
+    "file": "0xff51c4",
+    "va": "0x10fd1c4",
+    "stream_ptr": "0x11f709e",
+    "shadow_offset": null,
+    "data20": "1c1c1c1c1c1c1d1d1d1d1d1d0000000000000000"
+   },
+   {
+    "row": 67,
+    "file": "0xff51dc",
+    "va": "0x10fd1dc",
+    "stream_ptr": "0x11f70a2",
+    "shadow_offset": null,
+    "data20": "808080808080808080808080d2d270d270d2d200"
+   },
+   {
+    "row": 68,
+    "file": "0xff51f4",
+    "va": "0x10fd1f4",
+    "stream_ptr": "0x11f70a6",
+    "shadow_offset": null,
+    "data20": "d2d2d2d2d2d2d2d2d2d2d2d2ffff70ff70ffff00"
+   },
+   {
+    "row": 69,
+    "file": "0xff520c",
+    "va": "0x10fd20c",
+    "stream_ptr": "0x11f70aa",
+    "shadow_offset": null,
+    "data20": "ffffffffffffffffffffffffffff70ff70ffff00"
+   },
+   {
+    "row": 70,
+    "file": "0xff5224",
+    "va": "0x10fd224",
+    "stream_ptr": "0x11f70b2",
+    "shadow_offset": null,
+    "data20": "5e5e5e5e5e5e5e5e5e5e5e5e7171777177717100"
+   },
+   {
+    "row": 71,
+    "file": "0xff523c",
+    "va": "0x10fd23c",
+    "stream_ptr": "0x11f70b6",
+    "shadow_offset": null,
+    "data20": "4f4f4f4f4f4f4f4f4f4f4f4f6262686268626200"
+   },
+   {
+    "row": 72,
+    "file": "0xff5254",
+    "va": "0x10fd254",
+    "stream_ptr": "0x11f70be",
+    "shadow_offset": null,
+    "data20": "4f4f4f4f4f4f4f4f4f4f4f4f6262686268626200"
+   },
+   {
+    "row": 73,
+    "file": "0xff526c",
+    "va": "0x10fd26c",
+    "stream_ptr": "0x11f70c2",
+    "shadow_offset": null,
+    "data20": "c2c2c2c2c2c2c2c2c2c2c2c2d4d4dad4dad4d400"
+   },
+   {
+    "row": 74,
+    "file": "0xff5284",
+    "va": "0x10fd284",
+    "stream_ptr": "0x11f70c6",
+    "shadow_offset": null,
+    "data20": "c0c0c0c0c0c0c0c0c0c0c0c0d2d2d8d2d8d2d200"
+   },
+   {
+    "row": 75,
+    "file": "0xff529c",
+    "va": "0x10fd29c",
+    "stream_ptr": "0x11f70ca",
+    "shadow_offset": null,
+    "data20": "b3b3b3b3b3b3b3b3b3b3b3b3c5c5cbc5cbc5c500"
+   },
+   {
+    "row": 76,
+    "file": "0xff52b4",
+    "va": "0x10fd2b4",
+    "stream_ptr": "0x11f70da",
+    "shadow_offset": null,
+    "data20": "b3b3b3b3b3b3b3b3b3b3b3b3c5c5cbc5cbc5c500"
+   },
+   {
+    "row": 77,
+    "file": "0xff52cc",
+    "va": "0x10fd2cc",
+    "stream_ptr": "0x11f70de",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000770077000000"
+   },
+   {
+    "row": 78,
+    "file": "0xff52e4",
+    "va": "0x10fd2e4",
+    "stream_ptr": "0x11f70e2",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000770077000000"
+   },
+   {
+    "row": 79,
+    "file": "0xff52fc",
+    "va": "0x10fd2fc",
+    "stream_ptr": "0x11f70ea",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000770077000000"
+   },
+   {
+    "row": 80,
+    "file": "0xff5314",
+    "va": "0x10fd314",
+    "stream_ptr": "0x11f70ee",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000000770077000000"
+   },
+   {
+    "row": 81,
+    "file": "0xff532c",
+    "va": "0x10fd32c",
+    "stream_ptr": "0x11f70f2",
+    "shadow_offset": null,
+    "data20": "0707070707070707070707070707050705070700"
+   },
+   {
+    "row": 82,
+    "file": "0xff5344",
+    "va": "0x10fd344",
+    "stream_ptr": "0x11f70f6",
+    "shadow_offset": null,
+    "data20": "8888888888888888888888888888228822888800"
+   },
+   {
+    "row": 83,
+    "file": "0xff535c",
+    "va": "0x10fd35c",
+    "stream_ptr": "0x11f70fa",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000006262726272626200"
+   },
+   {
+    "row": 84,
+    "file": "0xff5374",
+    "va": "0x10fd374",
+    "stream_ptr": "0x11f70fe",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000202020202020200"
+   },
+   {
+    "row": 85,
+    "file": "0xff538c",
+    "va": "0x10fd38c",
+    "stream_ptr": "0x11f7102",
+    "shadow_offset": null,
+    "data20": "000000000000000000000000e6e60ee60ee6e600"
+   },
+   {
+    "row": 86,
+    "file": "0xff53a4",
+    "va": "0x10fd3a4",
+    "stream_ptr": "0x11f7106",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000202040204020200"
+   },
+   {
+    "row": 87,
+    "file": "0xff53bc",
+    "va": "0x10fd3bc",
+    "stream_ptr": "0x11f710a",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000007878527852787800"
+   },
+   {
+    "row": 88,
+    "file": "0xff53d4",
+    "va": "0x10fd3d4",
+    "stream_ptr": "0x11f710e",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000404060406040400"
+   },
+   {
+    "row": 89,
+    "file": "0xff53ec",
+    "va": "0x10fd3ec",
+    "stream_ptr": "0x11f7112",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000003a3ab83ab83a3a00"
+   },
+   {
+    "row": 90,
+    "file": "0xff5404",
+    "va": "0x10fd404",
+    "stream_ptr": "0x11f7116",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000505080508050500"
+   },
+   {
+    "row": 91,
+    "file": "0xff541c",
+    "va": "0x10fd41c",
+    "stream_ptr": "0x11f711a",
+    "shadow_offset": null,
+    "data20": "0000000000000000000000000303030303030300"
+   }
+  ],
+  "row_bytes": 24,
+  "header_labels": "LIMLIMGKGKEEBBABABO",
+  "header_labels_as_read_mode_ids": [
+   "0x4c",
+   "0x49",
+   "0x4d",
+   "0x4c",
+   "0x49",
+   "0x4d",
+   "0x47",
+   "0x4b",
+   "0x47",
+   "0x4b",
+   "0x45",
+   "0x45",
+   "0x42",
+   "0x42",
+   "0x41",
+   "0x42",
+   "0x41",
+   "0x42",
+   "0x4f"
+  ],
+  "colmap": {
+   "file": "0xff544c",
+   "va": "0x10fd44c",
+   "entries": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    1,
+    3,
+    3,
+    5,
+    3,
+    5,
+    4,
+    1,
+    4,
+    13,
+    6,
+    6,
+    7,
+    8,
+    8,
+    9,
+    10,
+    10,
+    11,
+    11,
+    10,
+    12,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "mode_idx_of_0x880": 23,
+   "mode_idx_of_0x8c0": 24,
+   "col_at_idx_23_24": [
+    11,
+    11
+   ]
+  },
+  "drive_mode_ids": {
+   "file": "0xce3fa4",
+   "va": "0xdebfa4",
+   "count": 33,
+   "ids": [
+    20480,
+    20992,
+    21504,
+    49408,
+    49152,
+    20512,
+    20481,
+    20993,
+    21505,
+    49424,
+    49168,
+    20513,
+    20482,
+    20484,
+    32768,
+    2848,
+    3008,
+    2784,
+    2849,
+    3009,
+    2785,
+    2080,
+    10272,
+    2176,
+    2240,
+    10432,
+    2177,
+    2241,
+    40960,
+    41216,
+    41008,
+    41264,
+    57344
+   ],
+   "index_of_0x880": 23,
+   "index_of_0x8c0": 24
+  },
+  "row_shadow_offsets": {
+   "0x10": 2,
+   "0x14": 3,
+   "0x18": 4,
+   "0x1c": 5,
+   "0x20": 6,
+   "0x34": 7,
+   "0x3c": 8
+  },
+  "window_cells_col11": {
+   "2": "0x4",
+   "3": "0x47",
+   "4": "0x0",
+   "5": "0x7a",
+   "6": "0xc",
+   "7": "0x5",
+   "8": "0x1c"
+  },
+  "window_cells_col11_decoded": {
+   "flags": 4,
+   "start": 71,
+   "size": 3194,
+   "block_start": 5,
+   "half_height": 28
+  },
+  "window_cells_col10": {
+   "2": "0x5",
+   "3": "0x45",
+   "4": "0x4",
+   "5": "0x3d",
+   "6": "0x4",
+   "7": "0xb",
+   "8": "0x16"
+  },
+  "window_cells_col10_decoded": {
+   "flags": 5,
+   "start": 1093,
+   "size": 1085,
+   "block_start": 11,
+   "half_height": 22
+  },
+  "columns_10_vs_11_differ_rows": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "note": "Same sensor register matrix as A7R V 4.00 (cpapp-b.bin): 92 records (1 header + 91 data), 19 columns vs R5 20; R5 column 13 (middle of the three B columns) is the deleted one. Column 11 (label E = sensor read mode 0x45) is unchanged by the deletion. Rows 2-8 are the per-mode window block (shadow +0x10,+0x14,+0x18,+0x1c,+0x20,+0x34,+0x3c = registers 0x05,0x06,0x07,0x08,0x09,0x0e,0x10)."
+ },
+ "column_map": {
+  "r5_labels": "LIMLIMGKGKEEBBBABABO",
+  "a7cr_labels": "LIMLIMGKGKEEBBABABO",
+  "r5_columns": 20,
+  "a7cr_columns": 19,
+  "deleted_r5_index": 13,
+  "deleted_r5_label": "B (the middle of the three consecutive B columns)",
+  "mapping": [
+   {
+    "a7cr_index": 0,
+    "a7cr_label": "L",
+    "r5_index": 0,
+    "r5_label": "L"
+   },
+   {
+    "a7cr_index": 1,
+    "a7cr_label": "I",
+    "r5_index": 1,
+    "r5_label": "I"
+   },
+   {
+    "a7cr_index": 2,
+    "a7cr_label": "M",
+    "r5_index": 2,
+    "r5_label": "M"
+   },
+   {
+    "a7cr_index": 3,
+    "a7cr_label": "L",
+    "r5_index": 3,
+    "r5_label": "L"
+   },
+   {
+    "a7cr_index": 4,
+    "a7cr_label": "I",
+    "r5_index": 4,
+    "r5_label": "I"
+   },
+   {
+    "a7cr_index": 5,
+    "a7cr_label": "M",
+    "r5_index": 5,
+    "r5_label": "M"
+   },
+   {
+    "a7cr_index": 6,
+    "a7cr_label": "G",
+    "r5_index": 6,
+    "r5_label": "G"
+   },
+   {
+    "a7cr_index": 7,
+    "a7cr_label": "K",
+    "r5_index": 7,
+    "r5_label": "K"
+   },
+   {
+    "a7cr_index": 8,
+    "a7cr_label": "G",
+    "r5_index": 8,
+    "r5_label": "G"
+   },
+   {
+    "a7cr_index": 9,
+    "a7cr_label": "K",
+    "r5_index": 9,
+    "r5_label": "K"
+   },
+   {
+    "a7cr_index": 10,
+    "a7cr_label": "E",
+    "r5_index": 10,
+    "r5_label": "E"
+   },
+   {
+    "a7cr_index": 11,
+    "a7cr_label": "E",
+    "r5_index": 11,
+    "r5_label": "E"
+   },
+   {
+    "a7cr_index": 12,
+    "a7cr_label": "B",
+    "r5_index": 12,
+    "r5_label": "B"
+   },
+   {
+    "a7cr_index": 13,
+    "a7cr_label": "B",
+    "r5_index": 14,
+    "r5_label": "B"
+   },
+   {
+    "a7cr_index": 14,
+    "a7cr_label": "A",
+    "r5_index": 15,
+    "r5_label": "A"
+   },
+   {
+    "a7cr_index": 15,
+    "a7cr_label": "B",
+    "r5_index": 16,
+    "r5_label": "B"
+   },
+   {
+    "a7cr_index": 16,
+    "a7cr_label": "A",
+    "r5_index": 17,
+    "r5_label": "A"
+   },
+   {
+    "a7cr_index": 17,
+    "a7cr_label": "B",
+    "r5_index": 18,
+    "r5_label": "B"
+   },
+   {
+    "a7cr_index": 18,
+    "a7cr_label": "O",
+    "r5_index": 19,
+    "r5_label": "O"
+   }
+  ],
+  "window_column": "both R5 and A7CR: index 11 (label E = sensor read mode 0x45); the deletion is at index 13 so column 11 does not move",
+  "evidence": "measured header strings (A7CR) + upstream/repo audit (R5 header string and the 92/92 row-set test after deleting R5 column 13; not re-runnable here: no R5 cpapp-b copy on this machine)"
+ },
+ "tables": {
+  "CROP": {
+   "file_base": "0xce4028",
+   "va_base": "0xdec028",
+   "row_bytes": 20,
+   "row23_file": "0xce41f4",
+   "row23_va": "0xdec1f4"
+  },
+  "S0": {
+   "file_base": "0xdd6fe2",
+   "va_base": "0xedefe2",
+   "row_bytes": 38,
+   "row23_file": "0xdd734c",
+   "row23_va": "0xedf34c"
+  },
+  "S1": {
+   "file_base": "0xdd74c8",
+   "va_base": "0xedf4c8",
+   "row_bytes": 38,
+   "row23_file": "0xdd7832",
+   "row23_va": "0xedf832"
+  },
+  "LC": {
+   "file_base": "0xdd79ae",
+   "va_base": "0xedf9ae",
+   "row_bytes": 14,
+   "row23_file": "0xdd7af0",
+   "row23_va": "0xedfaf0"
+  },
+  "RO": {
+   "file_base": "0xdd7b7c",
+   "va_base": "0xedfb7c",
+   "row_bytes": 18,
+   "row23_file": "0xdd7d1a",
+   "row23_va": "0xedfd1a"
+  },
+  "GEO": {
+   "file_base": "0xc93ac8",
+   "va_base": "0xd9bac8",
+   "row_bytes": 12,
+   "note": "12-byte rows keyed by u32 mode id; 0x880 row11 (file 0xc93b4c), 0x8c0 row12 (file 0xc93b58)"
+  }
+ },
+ "designs": {
+  "A7CR_test0_sensor_band": {
+   "name": "A7CR_test0_sensor_band",
+   "kind": "file_patches",
+   "from_state": "stock",
+   "sites": [
+    {
+     "source_r5_addr": "0xea5566",
+     "source_note": "read-out table 0xea53c8, rows of indices 23-24 (0x880, 0x8c0): field 7 1393 -> 1641, field 8 1393 -> 1641",
+     "file": "0xdd7d1a",
+     "va": "0xedfd1a",
+     "len": 36,
+     "old": "08000a0042000c00e803000000007105710508000a0042000c00e8030000000071057105",
+     "new": "08000a0042000c00e803000000006906690608000a0042000c00e8030000000069066906",
+     "byte_sites": [
+      {
+       "file": "0xdd7d28",
+       "va": "0xedfd28",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d29",
+       "va": "0xedfd29",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "file": "0xdd7d2a",
+       "va": "0xedfd2a",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d2b",
+       "va": "0xedfd2b",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "file": "0xdd7d3a",
+       "va": "0xedfd3a",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d3b",
+       "va": "0xedfd3b",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "file": "0xdd7d3c",
+       "va": "0xedfd3c",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d3d",
+       "va": "0xedfd3d",
+       "old": "05",
+       "new": "06"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0x11024f3",
+     "source_note": "register matrix row 2 (shadow +0x10), column 11 (sensor mode 0x45, the two FF 4K modes only): 4 -> 0 (window flags (bit 2 = block window in use))",
+     "file": "0xff4bd3",
+     "va": "0x10fcbd3",
+     "len": 1,
+     "old": "04",
+     "new": "00",
+     "byte_sites": [
+      {
+       "file": "0xff4bd3",
+       "va": "0x10fcbd3",
+       "old": "04",
+       "new": "00"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0x110256b",
+     "source_note": "register matrix row 7 (shadow +0x34), column 11 (sensor mode 0x45, the two FF 4K modes only): 5 -> 0 (window start block)",
+     "file": "0xff4c4b",
+     "va": "0x10fcc4b",
+     "len": 1,
+     "old": "05",
+     "new": "00",
+     "byte_sites": [
+      {
+       "file": "0xff4c4b",
+       "va": "0x10fcc4b",
+       "old": "05",
+       "new": "00"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0x1102583",
+     "source_note": "register matrix row 8 (shadow +0x3c), column 11 (sensor mode 0x45, the two FF 4K modes only): 28 -> 0 (window half-height n)",
+     "file": "0xff4c63",
+     "va": "0x10fcc63",
+     "len": 1,
+     "old": "1c",
+     "new": "00",
+     "byte_sites": [
+      {
+       "file": "0xff4c63",
+       "va": "0x10fcc63",
+       "old": "1c",
+       "new": "00"
+      }
+     ],
+     "old_verified": true
+    }
+   ],
+   "extra": {},
+   "purpose": "diagnostic: window registers to full height + read-out length; stock 2692-row first stage, stock records. Shows whether sensor mode 0x45 delivers the rows beyond the 16:9 band.",
+   "expected_on_camera": {
+    "rows_arrive": "normal 16:9 picture, framing moved up ~9% of the picture height",
+    "rows_do_not_arrive": "picture exactly like stock",
+    "failure": "camera core restart / band"
+   },
+   "source_design": "Arcane Lantern fhband_a7r5_v1 (A7R V 4.00)",
+   "evidence_level": "A-: read-out table + matrix old bytes verified byte-exact in A7CR cpapp; values are R5\u2019s own; test itself never run on an A7CR",
+   "note": "R5 file addresses of the read-out row 23/24 are at VA 0xea5566/0xea5578; the A7CR rows sit at VA 0xedfd1a/0xedfd2c (A7CR = C2-like layout + R5 sensor data, so no single constant shift).",
+   "stored_record_writes": {
+    "required_by": "the R5 kit writes these in the band diagnostic (expected_sites_fhband header: MULTI_REC, 6 record bytes per mode)",
+    "r5_record_bytes": [
+     {
+      "mode": "0x880",
+      "offsets": [
+       "0x142",
+       "0x143"
+      ],
+      "stock": "0x0571=1393",
+      "new": "0x0669=1641",
+      "variant_guards": [
+       "0xec",
+       "0xed",
+       "0xf0",
+       "0xf1"
+      ]
+     },
+     {
+      "mode": "0x8c0",
+      "offsets": [
+       "0x142",
+       "0x143"
+      ],
+      "stock": "0x0571=1393",
+      "new": "0x0669=1641",
+      "variant_guards": [
+       "0xec",
+       "0xed",
+       "0xf0",
+       "0xf1"
+      ]
+     }
+    ],
+    "a7cr_status": "open (O0/O1): A7CR drive-parameter record chain and record field offsets not yet determined",
+    "consequence": "test0 is NOT file-only: on the A7CR the record readout-length bytes must be located and written too, otherwise the sensor driver may keep its stock 1393 line periods"
+   }
+  },
+  "A7CR_test5_bottom_band": {
+   "name": "A7CR_test5_bottom_band",
+   "kind": "file_patches",
+   "from_state": "stock",
+   "sites": [
+    {
+     "source_r5_addr": "0xd58490",
+     "source_note": "geometry table (12-byte rows by mode id): band row 250 -> 2 in the rows of 0x880, 0x8c0",
+     "file": "0xc93b4c",
+     "va": "0xd9bb4c",
+     "len": 24,
+     "old": "8008000001010300f901fa00c008000001010300f901fa00",
+     "new": "8008000001010300f9010200c008000001010300f9010200",
+     "byte_sites": [
+      {
+       "file": "0xc93b56",
+       "va": "0xd9bb56",
+       "old": "fa",
+       "new": "02"
+      },
+      {
+       "file": "0xc93b62",
+       "va": "0xd9bb62",
+       "old": "fa",
+       "new": "02"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xdb393c",
+     "source_note": "crop table 0xdb3770, rows of indices 23-24 (0x880, 0x8c0): field 3 248 -> 0, field 9 5 -> 4",
+     "file": "0xce41f4",
+     "va": "0xdec1f4",
+     "len": 40,
+     "old": "040000000a00f800000000000000000031000500040000000a00f800000000000000000031000500",
+     "new": "040000000a000000000000000000000031000400040000000a000000000000000000000031000400",
+     "byte_sites": [
+      {
+       "file": "0xce41fa",
+       "va": "0xdec1fa",
+       "old": "f8",
+       "new": "00"
+      },
+      {
+       "file": "0xce4206",
+       "va": "0xdec206",
+       "old": "05",
+       "new": "04"
+      },
+      {
+       "file": "0xce420e",
+       "va": "0xdec20e",
+       "old": "f8",
+       "new": "00"
+      },
+      {
+       "file": "0xce421a",
+       "va": "0xdec21a",
+       "old": "05",
+       "new": "04"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xea4a30",
+     "source_note": "stream-0 window table 0xea46c6, rows of indices 23-24 (0x880, 0x8c0): field 13 2672 -> 3168",
+     "file": "0xdd734c",
+     "va": "0xedf34c",
+     "len": 76,
+     "old": "0000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080010000600901206000c000000000006000a0002000a00700a0a000000000000000000",
+     "new": "0000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080010000600901206000c000000000006000a0002000a00600c0a000000000000000000",
+     "byte_sites": [
+      {
+       "file": "0xdd7366",
+       "va": "0xedf366",
+       "old": "70",
+       "new": "60"
+      },
+      {
+       "file": "0xdd7367",
+       "va": "0xedf367",
+       "old": "0a",
+       "new": "0c"
+      },
+      {
+       "file": "0xdd738c",
+       "va": "0xedf38c",
+       "old": "70",
+       "new": "60"
+      },
+      {
+       "file": "0xdd738d",
+       "va": "0xedf38d",
+       "old": "0a",
+       "new": "0c"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xea4fae",
+     "source_note": "stream-1 (phase detect) table 0xea4c44, rows of indices 23-24 (0x880, 0x8c0): field 13 55 -> 57, field 15 77 -> 75",
+     "file": "0xdd7832",
+     "va": "0xedf832",
+     "len": 76,
+     "old": "0000080068000000ec1104006000000000001a00040000000000370000004d000000000000000000080068000000ec1104006000000000001a00040000000000370000004d00000000000000",
+     "new": "0000080068000000ec1104006000000000001a00040000000000390000004b000000000000000000080068000000ec1104006000000000001a00040000000000390000004b00000000000000",
+     "byte_sites": [
+      {
+       "file": "0xdd784c",
+       "va": "0xedf84c",
+       "old": "37",
+       "new": "39"
+      },
+      {
+       "file": "0xdd7850",
+       "va": "0xedf850",
+       "old": "4d",
+       "new": "4b"
+      },
+      {
+       "file": "0xdd7872",
+       "va": "0xedf872",
+       "old": "37",
+       "new": "39"
+      },
+      {
+       "file": "0xdd7876",
+       "va": "0xedf876",
+       "old": "4d",
+       "new": "4b"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xea5304",
+     "source_note": "LC table 0xea51c2, rows of indices 23-24 (0x880, 0x8c0): field 4 574 -> 78, field 6 626 -> 536",
+     "file": "0xdd7af0",
+     "va": "0xedfaf0",
+     "len": 28,
+     "old": "08000202ffff32003e02e200720208000202ffff32003e02e2007202",
+     "new": "08000202ffff32004e00e200180208000202ffff32004e00e2001802",
+     "byte_sites": [
+      {
+       "file": "0xdd7af8",
+       "va": "0xedfaf8",
+       "old": "3e",
+       "new": "4e"
+      },
+      {
+       "file": "0xdd7af9",
+       "va": "0xedfaf9",
+       "old": "02",
+       "new": "00"
+      },
+      {
+       "file": "0xdd7afc",
+       "va": "0xedfafc",
+       "old": "72",
+       "new": "18"
+      },
+      {
+       "file": "0xdd7b06",
+       "va": "0xedfb06",
+       "old": "3e",
+       "new": "4e"
+      },
+      {
+       "file": "0xdd7b07",
+       "va": "0xedfb07",
+       "old": "02",
+       "new": "00"
+      },
+      {
+       "file": "0xdd7b0a",
+       "va": "0xedfb0a",
+       "old": "72",
+       "new": "18"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xea5566",
+     "source_note": "read-out table 0xea53c8, rows of indices 23-24 (0x880, 0x8c0): field 7 1393 -> 1641, field 8 1393 -> 1641",
+     "file": "0xdd7d1a",
+     "va": "0xedfd1a",
+     "len": 36,
+     "old": "08000a0042000c00e803000000007105710508000a0042000c00e8030000000071057105",
+     "new": "08000a0042000c00e803000000006906690608000a0042000c00e8030000000069066906",
+     "byte_sites": [
+      {
+       "file": "0xdd7d28",
+       "va": "0xedfd28",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d29",
+       "va": "0xedfd29",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "file": "0xdd7d2a",
+       "va": "0xedfd2a",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d2b",
+       "va": "0xedfd2b",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "file": "0xdd7d3a",
+       "va": "0xedfd3a",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d3b",
+       "va": "0xedfd3b",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "file": "0xdd7d3c",
+       "va": "0xedfd3c",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d3d",
+       "va": "0xedfd3d",
+       "old": "05",
+       "new": "06"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0x11024f3",
+     "source_note": "register matrix row 2 (shadow +0x10), column 11 (sensor mode 0x45, used by the two FF 4K modes only): 4 -> 0 (window flags (bit 2 = block window in use); 0 in every stock column that reads the full height)",
+     "file": "0xff4bd3",
+     "va": "0x10fcbd3",
+     "len": 1,
+     "old": "04",
+     "new": "00",
+     "byte_sites": [
+      {
+       "file": "0xff4bd3",
+       "va": "0x10fcbd3",
+       "old": "04",
+       "new": "00"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0x110256b",
+     "source_note": "register matrix row 7 (shadow +0x34), column 11 (sensor mode 0x45, used by the two FF 4K modes only): 5 -> 0 (window start block; 0 in every stock column that reads the full height)",
+     "file": "0xff4c4b",
+     "va": "0x10fcc4b",
+     "len": 1,
+     "old": "05",
+     "new": "00",
+     "byte_sites": [
+      {
+       "file": "0xff4c4b",
+       "va": "0x10fcc4b",
+       "old": "05",
+       "new": "00"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0x1102583",
+     "source_note": "register matrix row 8 (shadow +0x3c), column 11 (sensor mode 0x45, used by the two FF 4K modes only): 28 -> 0 (window half-height n; 0 in every stock column that reads the full height)",
+     "file": "0xff4c63",
+     "va": "0x10fcc63",
+     "len": 1,
+     "old": "1c",
+     "new": "00",
+     "byte_sites": [
+      {
+       "file": "0xff4c63",
+       "va": "0x10fcc63",
+       "old": "1c",
+       "new": "00"
+      }
+     ],
+     "old_verified": true
+    }
+   ],
+   "extra": {
+    "record_delta_from_design": "ogbb_a7r5_v1",
+    "purpose": "diagnostic: full-height sensor + tables, stock-size (2692-row) first stage taken from active row 496 of the full-height frame; everything after stock.",
+    "expected_on_camera": {
+     "rows_arrive": "A) normal 16:9 picture framed ~9% lower than stock, no band, no restart",
+     "rows_do_not_arrive": "B) purple/black band at the bottom (~18% of height) and/or restart (what A1/A1 II did)"
+    },
+    "evidence_level": "B+: 9 table spans verified byte-exact in A7CR (same old bytes as R5); the 2 picture-record blocks differ from R5 only in 9 pointer bytes, and the design changes 12 bytes elsewhere -> delta port is byte-exact by construction; the record semantics itself (stage 2692 rows from active row 496) is A7CR-inferred, not emulated",
+    "source_design": "Arcane Lantern ogbb_a7r5_v1 (A7R V 4.00)"
+   }
+  },
+  "A7CR_L5_sensor_open_gate": {
+   "name": "A7CR_L5_sensor_open_gate",
+   "kind": "file_patches",
+   "from_state": "stock",
+   "sites": [
+    {
+     "source_r5_addr": "0xd58490",
+     "source_note": "geometry table (12-byte rows by mode id): band row 250 -> 2 in the rows of 0x880, 0x8c0",
+     "file": "0xc93b4c",
+     "va": "0xd9bb4c",
+     "len": 24,
+     "old": "8008000001010300f901fa00c008000001010300f901fa00",
+     "new": "8008000001010300f9010200c008000001010300f9010200",
+     "byte_sites": [
+      {
+       "file": "0xc93b56",
+       "va": "0xd9bb56",
+       "old": "fa",
+       "new": "02"
+      },
+      {
+       "file": "0xc93b62",
+       "va": "0xd9bb62",
+       "old": "fa",
+       "new": "02"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xdb393c",
+     "source_note": "crop table 0xdb3770, rows of indices 23-24 (0x880, 0x8c0): field 3 248 -> 0, field 9 5 -> 4",
+     "file": "0xce41f4",
+     "va": "0xdec1f4",
+     "len": 40,
+     "old": "040000000a00f800000000000000000031000500040000000a00f800000000000000000031000500",
+     "new": "040000000a000000000000000000000031000400040000000a000000000000000000000031000400",
+     "byte_sites": [
+      {
+       "file": "0xce41fa",
+       "va": "0xdec1fa",
+       "old": "f8",
+       "new": "00"
+      },
+      {
+       "file": "0xce4206",
+       "va": "0xdec206",
+       "old": "05",
+       "new": "04"
+      },
+      {
+       "file": "0xce420e",
+       "va": "0xdec20e",
+       "old": "f8",
+       "new": "00"
+      },
+      {
+       "file": "0xce421a",
+       "va": "0xdec21a",
+       "old": "05",
+       "new": "04"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xea4a30",
+     "source_note": "stream-0 window table 0xea46c6, rows of indices 23-24 (0x880, 0x8c0): field 13 2672 -> 3168",
+     "file": "0xdd734c",
+     "va": "0xedf34c",
+     "len": 76,
+     "old": "0000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080010000600901206000c000000000006000a0002000a00700a0a000000000000000000",
+     "new": "0000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080010000600901206000c000000000006000a0002000a00600c0a000000000000000000",
+     "byte_sites": [
+      {
+       "file": "0xdd7366",
+       "va": "0xedf366",
+       "old": "70",
+       "new": "60"
+      },
+      {
+       "file": "0xdd7367",
+       "va": "0xedf367",
+       "old": "0a",
+       "new": "0c"
+      },
+      {
+       "file": "0xdd738c",
+       "va": "0xedf38c",
+       "old": "70",
+       "new": "60"
+      },
+      {
+       "file": "0xdd738d",
+       "va": "0xedf38d",
+       "old": "0a",
+       "new": "0c"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xea4fae",
+     "source_note": "stream-1 (phase detect) table 0xea4c44, rows of indices 23-24 (0x880, 0x8c0): field 13 55 -> 57, field 15 77 -> 75",
+     "file": "0xdd7832",
+     "va": "0xedf832",
+     "len": 76,
+     "old": "0000080068000000ec1104006000000000001a00040000000000370000004d000000000000000000080068000000ec1104006000000000001a00040000000000370000004d00000000000000",
+     "new": "0000080068000000ec1104006000000000001a00040000000000390000004b000000000000000000080068000000ec1104006000000000001a00040000000000390000004b00000000000000",
+     "byte_sites": [
+      {
+       "file": "0xdd784c",
+       "va": "0xedf84c",
+       "old": "37",
+       "new": "39"
+      },
+      {
+       "file": "0xdd7850",
+       "va": "0xedf850",
+       "old": "4d",
+       "new": "4b"
+      },
+      {
+       "file": "0xdd7872",
+       "va": "0xedf872",
+       "old": "37",
+       "new": "39"
+      },
+      {
+       "file": "0xdd7876",
+       "va": "0xedf876",
+       "old": "4d",
+       "new": "4b"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xea5304",
+     "source_note": "LC table 0xea51c2, rows of indices 23-24 (0x880, 0x8c0): field 4 574 -> 78, field 6 626 -> 536",
+     "file": "0xdd7af0",
+     "va": "0xedfaf0",
+     "len": 28,
+     "old": "08000202ffff32003e02e200720208000202ffff32003e02e2007202",
+     "new": "08000202ffff32004e00e200180208000202ffff32004e00e2001802",
+     "byte_sites": [
+      {
+       "file": "0xdd7af8",
+       "va": "0xedfaf8",
+       "old": "3e",
+       "new": "4e"
+      },
+      {
+       "file": "0xdd7af9",
+       "va": "0xedfaf9",
+       "old": "02",
+       "new": "00"
+      },
+      {
+       "file": "0xdd7afc",
+       "va": "0xedfafc",
+       "old": "72",
+       "new": "18"
+      },
+      {
+       "file": "0xdd7b06",
+       "va": "0xedfb06",
+       "old": "3e",
+       "new": "4e"
+      },
+      {
+       "file": "0xdd7b07",
+       "va": "0xedfb07",
+       "old": "02",
+       "new": "00"
+      },
+      {
+       "file": "0xdd7b0a",
+       "va": "0xedfb0a",
+       "old": "72",
+       "new": "18"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0xea5566",
+     "source_note": "read-out table 0xea53c8, rows of indices 23-24 (0x880, 0x8c0): field 7 1393 -> 1641, field 8 1393 -> 1641",
+     "file": "0xdd7d1a",
+     "va": "0xedfd1a",
+     "len": 36,
+     "old": "08000a0042000c00e803000000007105710508000a0042000c00e8030000000071057105",
+     "new": "08000a0042000c00e803000000006906690608000a0042000c00e8030000000069066906",
+     "byte_sites": [
+      {
+       "file": "0xdd7d28",
+       "va": "0xedfd28",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d29",
+       "va": "0xedfd29",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "file": "0xdd7d2a",
+       "va": "0xedfd2a",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d2b",
+       "va": "0xedfd2b",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "file": "0xdd7d3a",
+       "va": "0xedfd3a",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d3b",
+       "va": "0xedfd3b",
+       "old": "05",
+       "new": "06"
+      },
+      {
+       "file": "0xdd7d3c",
+       "va": "0xedfd3c",
+       "old": "71",
+       "new": "69"
+      },
+      {
+       "file": "0xdd7d3d",
+       "va": "0xedfd3d",
+       "old": "05",
+       "new": "06"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0x11024f3",
+     "source_note": "register matrix row 2 (shadow +0x10), column 11 (sensor mode 0x45, used by the two FF 4K modes only): 4 -> 0 (window flags (bit 2 = block window in use); 0 in every stock column that reads the full height)",
+     "file": "0xff4bd3",
+     "va": "0x10fcbd3",
+     "len": 1,
+     "old": "04",
+     "new": "00",
+     "byte_sites": [
+      {
+       "file": "0xff4bd3",
+       "va": "0x10fcbd3",
+       "old": "04",
+       "new": "00"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0x110256b",
+     "source_note": "register matrix row 7 (shadow +0x34), column 11 (sensor mode 0x45, used by the two FF 4K modes only): 5 -> 0 (window start block; 0 in every stock column that reads the full height)",
+     "file": "0xff4c4b",
+     "va": "0x10fcc4b",
+     "len": 1,
+     "old": "05",
+     "new": "00",
+     "byte_sites": [
+      {
+       "file": "0xff4c4b",
+       "va": "0x10fcc4b",
+       "old": "05",
+       "new": "00"
+      }
+     ],
+     "old_verified": true
+    },
+    {
+     "source_r5_addr": "0x1102583",
+     "source_note": "register matrix row 8 (shadow +0x3c), column 11 (sensor mode 0x45, used by the two FF 4K modes only): 28 -> 0 (window half-height n; 0 in every stock column that reads the full height)",
+     "file": "0xff4c63",
+     "va": "0x10fcc63",
+     "len": 1,
+     "old": "1c",
+     "new": "00",
+     "byte_sites": [
+      {
+       "file": "0xff4c63",
+       "va": "0x10fcc63",
+       "old": "1c",
+       "new": "00"
+      }
+     ],
+     "old_verified": true
+    }
+   ],
+   "extra": {
+    "purpose": "sensor side of the open gate: window full height (4752x3168), first stage 4764x3188, Lrc squeeze into stock 4336x2438 front end (27/32), file 3840x2560 after the output-size step (not part of this design)",
+    "source_design": "Arcane Lantern ogsq_a7r5_v1 (A7R V 4.00)",
+    "record_blocks": "see designs.A7CR_picture_records_ogsq / _ogbb",
+    "stored_records": "NOT included; the vertical sampling ratio 27/32 and the other stored drive-parameter record writes need A7CR\u2019s own drive-parameter object in RAM (see open_questions.O1)",
+    "evidence_level": "B+/A-: tables and matrix old bytes A (byte-exact); picture-record delta A- (record blocks differ from R5 only in 9 body pointer bytes, no overlap with the changed offsets); stored-record RAM writes open"
+   }
+  },
+  "A7CR_picture_records_ogsq": {
+   "name": "A7CR_picture_records_ogsq",
+   "kind": "file_record_delta",
+   "from_state": "stock",
+   "source_design": "",
+   "note": "R5 old->new delta applied to the A7CR record block; the 9 bytes where A7CR differs from R5 are body RAM pointers (0x948..0x952, three 24-bit pointers) and none of them is changed by the design, so they are preserved.",
+   "sites": [
+    {
+     "record": "L",
+     "file": "0xc4fc18",
+     "va": "0xd57c18",
+     "len": 3000,
+     "a7cr_pointer_bytes": [
+      {
+       "off": "0x948",
+       "a7cr": "30",
+       "r5": "a8"
+      },
+      {
+       "off": "0x949",
+       "a7cr": "14",
+       "r5": "fc"
+      },
+      {
+       "off": "0x94a",
+       "a7cr": "d7",
+       "r5": "d2"
+      },
+      {
+       "off": "0x94c",
+       "a7cr": "c0",
+       "r5": "38"
+      },
+      {
+       "off": "0x94d",
+       "a7cr": "15",
+       "r5": "fe"
+      },
+      {
+       "off": "0x94e",
+       "a7cr": "d7",
+       "r5": "d2"
+      },
+      {
+       "off": "0x950",
+       "a7cr": "50",
+       "r5": "c8"
+      },
+      {
+       "off": "0x951",
+       "a7cr": "17",
+       "r5": "ff"
+      },
+      {
+       "off": "0x952",
+       "a7cr": "d7",
+       "r5": "d2"
+      }
+     ],
+     "delta": [
+      {
+       "off": "0x6",
+       "file": "0xc4fc1e",
+       "va": "0xd57c1e",
+       "old_r5": "90",
+       "new": "80"
+      },
+      {
+       "off": "0x7",
+       "file": "0xc4fc1f",
+       "va": "0xd57c1f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xe",
+       "file": "0xc4fc26",
+       "va": "0xd57c26",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xf",
+       "file": "0xc4fc27",
+       "va": "0xd57c27",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x16",
+       "file": "0xc4fc2e",
+       "va": "0xd57c2e",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x17",
+       "file": "0xc4fc2f",
+       "va": "0xd57c2f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x2a",
+       "file": "0xc4fc42",
+       "va": "0xd57c42",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x2b",
+       "file": "0xc4fc43",
+       "va": "0xd57c43",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x32",
+       "file": "0xc4fc4a",
+       "va": "0xd57c4a",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x33",
+       "file": "0xc4fc4b",
+       "va": "0xd57c4b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x3a",
+       "file": "0xc4fc52",
+       "va": "0xd57c52",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x3b",
+       "file": "0xc4fc53",
+       "va": "0xd57c53",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4e",
+       "file": "0xc4fc66",
+       "va": "0xd57c66",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4f",
+       "file": "0xc4fc67",
+       "va": "0xd57c67",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x56",
+       "file": "0xc4fc6e",
+       "va": "0xd57c6e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x57",
+       "file": "0xc4fc6f",
+       "va": "0xd57c6f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x5e",
+       "file": "0xc4fc76",
+       "va": "0xd57c76",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x5f",
+       "file": "0xc4fc77",
+       "va": "0xd57c77",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x66",
+       "file": "0xc4fc7e",
+       "va": "0xd57c7e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x67",
+       "file": "0xc4fc7f",
+       "va": "0xd57c7f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6e",
+       "file": "0xc4fc86",
+       "va": "0xd57c86",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x6f",
+       "file": "0xc4fc87",
+       "va": "0xd57c87",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x76",
+       "file": "0xc4fc8e",
+       "va": "0xd57c8e",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x77",
+       "file": "0xc4fc8f",
+       "va": "0xd57c8f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x8a",
+       "file": "0xc4fca2",
+       "va": "0xd57ca2",
+       "old_r5": "90",
+       "new": "80"
+      },
+      {
+       "off": "0x8b",
+       "file": "0xc4fca3",
+       "va": "0xd57ca3",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x92",
+       "file": "0xc4fcaa",
+       "va": "0xd57caa",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x93",
+       "file": "0xc4fcab",
+       "va": "0xd57cab",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9a",
+       "file": "0xc4fcb2",
+       "va": "0xd57cb2",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x9b",
+       "file": "0xc4fcb3",
+       "va": "0xd57cb3",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xae",
+       "file": "0xc4fcc6",
+       "va": "0xd57cc6",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xaf",
+       "file": "0xc4fcc7",
+       "va": "0xd57cc7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb6",
+       "file": "0xc4fcce",
+       "va": "0xd57cce",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xb7",
+       "file": "0xc4fccf",
+       "va": "0xd57ccf",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xbe",
+       "file": "0xc4fcd6",
+       "va": "0xd57cd6",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0xbf",
+       "file": "0xc4fcd7",
+       "va": "0xd57cd7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xc6",
+       "file": "0xc4fcde",
+       "va": "0xd57cde",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xc7",
+       "file": "0xc4fcdf",
+       "va": "0xd57cdf",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xce",
+       "file": "0xc4fce6",
+       "va": "0xd57ce6",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xcf",
+       "file": "0xc4fce7",
+       "va": "0xd57ce7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xd6",
+       "file": "0xc4fcee",
+       "va": "0xd57cee",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0xd7",
+       "file": "0xc4fcef",
+       "va": "0xd57cef",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xde",
+       "file": "0xc4fcf6",
+       "va": "0xd57cf6",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xdf",
+       "file": "0xc4fcf7",
+       "va": "0xd57cf7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xe6",
+       "file": "0xc4fcfe",
+       "va": "0xd57cfe",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xe7",
+       "file": "0xc4fcff",
+       "va": "0xd57cff",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xee",
+       "file": "0xc4fd06",
+       "va": "0xd57d06",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0xef",
+       "file": "0xc4fd07",
+       "va": "0xd57d07",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xfe",
+       "file": "0xc4fd16",
+       "va": "0xd57d16",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xff",
+       "file": "0xc4fd17",
+       "va": "0xd57d17",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x106",
+       "file": "0xc4fd1e",
+       "va": "0xd57d1e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x107",
+       "file": "0xc4fd1f",
+       "va": "0xd57d1f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x10e",
+       "file": "0xc4fd26",
+       "va": "0xd57d26",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x10f",
+       "file": "0xc4fd27",
+       "va": "0xd57d27",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x116",
+       "file": "0xc4fd2e",
+       "va": "0xd57d2e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x117",
+       "file": "0xc4fd2f",
+       "va": "0xd57d2f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x11e",
+       "file": "0xc4fd36",
+       "va": "0xd57d36",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x11f",
+       "file": "0xc4fd37",
+       "va": "0xd57d37",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x126",
+       "file": "0xc4fd3e",
+       "va": "0xd57d3e",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x127",
+       "file": "0xc4fd3f",
+       "va": "0xd57d3f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x12e",
+       "file": "0xc4fd46",
+       "va": "0xd57d46",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x12f",
+       "file": "0xc4fd47",
+       "va": "0xd57d47",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x136",
+       "file": "0xc4fd4e",
+       "va": "0xd57d4e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x137",
+       "file": "0xc4fd4f",
+       "va": "0xd57d4f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x13e",
+       "file": "0xc4fd56",
+       "va": "0xd57d56",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x13f",
+       "file": "0xc4fd57",
+       "va": "0xd57d57",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x14a",
+       "file": "0xc4fd62",
+       "va": "0xd57d62",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x14b",
+       "file": "0xc4fd63",
+       "va": "0xd57d63",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x152",
+       "file": "0xc4fd6a",
+       "va": "0xd57d6a",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x153",
+       "file": "0xc4fd6b",
+       "va": "0xd57d6b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x15a",
+       "file": "0xc4fd72",
+       "va": "0xd57d72",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x15b",
+       "file": "0xc4fd73",
+       "va": "0xd57d73",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x162",
+       "file": "0xc4fd7a",
+       "va": "0xd57d7a",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x163",
+       "file": "0xc4fd7b",
+       "va": "0xd57d7b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x16a",
+       "file": "0xc4fd82",
+       "va": "0xd57d82",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x16b",
+       "file": "0xc4fd83",
+       "va": "0xd57d83",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x172",
+       "file": "0xc4fd8a",
+       "va": "0xd57d8a",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x173",
+       "file": "0xc4fd8b",
+       "va": "0xd57d8b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x17a",
+       "file": "0xc4fd92",
+       "va": "0xd57d92",
+       "old_r5": "96",
+       "new": "92"
+      },
+      {
+       "off": "0x182",
+       "file": "0xc4fd9a",
+       "va": "0xd57d9a",
+       "old_r5": "96",
+       "new": "92"
+      },
+      {
+       "off": "0x186",
+       "file": "0xc4fd9e",
+       "va": "0xd57d9e",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x1de",
+       "file": "0xc4fdf6",
+       "va": "0xd57df6",
+       "old_r5": "3b",
+       "new": "3d"
+      },
+      {
+       "off": "0x1e6",
+       "file": "0xc4fdfe",
+       "va": "0xd57dfe",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x1ee",
+       "file": "0xc4fe06",
+       "va": "0xd57e06",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x208",
+       "file": "0xc4fe20",
+       "va": "0xd57e20",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x210",
+       "file": "0xc4fe28",
+       "va": "0xd57e28",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x218",
+       "file": "0xc4fe30",
+       "va": "0xd57e30",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x238",
+       "file": "0xc4fe50",
+       "va": "0xd57e50",
+       "old_r5": "90",
+       "new": "80"
+      },
+      {
+       "off": "0x239",
+       "file": "0xc4fe51",
+       "va": "0xd57e51",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x2a0",
+       "file": "0xc4feb8",
+       "va": "0xd57eb8",
+       "old_r5": "37",
+       "new": "27"
+      },
+      {
+       "off": "0x2a1",
+       "file": "0xc4feb9",
+       "va": "0xd57eb9",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x300",
+       "file": "0xc4ff18",
+       "va": "0xd57f18",
+       "old_r5": "38",
+       "new": "28"
+      },
+      {
+       "off": "0x301",
+       "file": "0xc4ff19",
+       "va": "0xd57f19",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x30c",
+       "file": "0xc4ff24",
+       "va": "0xd57f24",
+       "old_r5": "37",
+       "new": "27"
+      },
+      {
+       "off": "0x30d",
+       "file": "0xc4ff25",
+       "va": "0xd57f25",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x31c",
+       "file": "0xc4ff34",
+       "va": "0xd57f34",
+       "old_r5": "37",
+       "new": "27"
+      },
+      {
+       "off": "0x31d",
+       "file": "0xc4ff35",
+       "va": "0xd57f35",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x32e",
+       "file": "0xc4ff46",
+       "va": "0xd57f46",
+       "old_r5": "37",
+       "new": "27"
+      },
+      {
+       "off": "0x32f",
+       "file": "0xc4ff47",
+       "va": "0xd57f47",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x384",
+       "file": "0xc4ff9c",
+       "va": "0xd57f9c",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x385",
+       "file": "0xc4ff9d",
+       "va": "0xd57f9d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x394",
+       "file": "0xc4ffac",
+       "va": "0xd57fac",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x395",
+       "file": "0xc4ffad",
+       "va": "0xd57fad",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x39c",
+       "file": "0xc4ffb4",
+       "va": "0xd57fb4",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x39d",
+       "file": "0xc4ffb5",
+       "va": "0xd57fb5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x3a0",
+       "file": "0xc4ffb8",
+       "va": "0xd57fb8",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x3a1",
+       "file": "0xc4ffb9",
+       "va": "0xd57fb9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x3fc",
+       "file": "0xc50014",
+       "va": "0xd58014",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x3fd",
+       "file": "0xc50015",
+       "va": "0xd58015",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x404",
+       "file": "0xc5001c",
+       "va": "0xd5801c",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x405",
+       "file": "0xc5001d",
+       "va": "0xd5801d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x40c",
+       "file": "0xc50024",
+       "va": "0xd58024",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x40d",
+       "file": "0xc50025",
+       "va": "0xd58025",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x414",
+       "file": "0xc5002c",
+       "va": "0xd5802c",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x415",
+       "file": "0xc5002d",
+       "va": "0xd5802d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x41c",
+       "file": "0xc50034",
+       "va": "0xd58034",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x41d",
+       "file": "0xc50035",
+       "va": "0xd58035",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x424",
+       "file": "0xc5003c",
+       "va": "0xd5803c",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x425",
+       "file": "0xc5003d",
+       "va": "0xd5803d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x42c",
+       "file": "0xc50044",
+       "va": "0xd58044",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x42d",
+       "file": "0xc50045",
+       "va": "0xd58045",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x430",
+       "file": "0xc50048",
+       "va": "0xd58048",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x431",
+       "file": "0xc50049",
+       "va": "0xd58049",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x434",
+       "file": "0xc5004c",
+       "va": "0xd5804c",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x435",
+       "file": "0xc5004d",
+       "va": "0xd5804d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x438",
+       "file": "0xc50050",
+       "va": "0xd58050",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x439",
+       "file": "0xc50051",
+       "va": "0xd58051",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x43c",
+       "file": "0xc50054",
+       "va": "0xd58054",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x43d",
+       "file": "0xc50055",
+       "va": "0xd58055",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x440",
+       "file": "0xc50058",
+       "va": "0xd58058",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x441",
+       "file": "0xc50059",
+       "va": "0xd58059",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x448",
+       "file": "0xc50060",
+       "va": "0xd58060",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x449",
+       "file": "0xc50061",
+       "va": "0xd58061",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x44c",
+       "file": "0xc50064",
+       "va": "0xd58064",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x44d",
+       "file": "0xc50065",
+       "va": "0xd58065",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x450",
+       "file": "0xc50068",
+       "va": "0xd58068",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x451",
+       "file": "0xc50069",
+       "va": "0xd58069",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x48e",
+       "file": "0xc500a6",
+       "va": "0xd580a6",
+       "old_r5": "80",
+       "new": "70"
+      },
+      {
+       "off": "0x48f",
+       "file": "0xc500a7",
+       "va": "0xd580a7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x49c",
+       "file": "0xc500b4",
+       "va": "0xd580b4",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0x49d",
+       "file": "0xc500b5",
+       "va": "0xd580b5",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x4ac",
+       "file": "0xc500c4",
+       "va": "0xd580c4",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0x4ad",
+       "file": "0xc500c5",
+       "va": "0xd580c5",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x4bc",
+       "file": "0xc500d4",
+       "va": "0xd580d4",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0x4bd",
+       "file": "0xc500d5",
+       "va": "0xd580d5",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x4c0",
+       "file": "0xc500d8",
+       "va": "0xd580d8",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4c1",
+       "file": "0xc500d9",
+       "va": "0xd580d9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4c8",
+       "file": "0xc500e0",
+       "va": "0xd580e0",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x4c9",
+       "file": "0xc500e1",
+       "va": "0xd580e1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4d0",
+       "file": "0xc500e8",
+       "va": "0xd580e8",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x4d1",
+       "file": "0xc500e9",
+       "va": "0xd580e9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4d8",
+       "file": "0xc500f0",
+       "va": "0xd580f0",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4d9",
+       "file": "0xc500f1",
+       "va": "0xd580f1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4e0",
+       "file": "0xc500f8",
+       "va": "0xd580f8",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x4e1",
+       "file": "0xc500f9",
+       "va": "0xd580f9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4e8",
+       "file": "0xc50100",
+       "va": "0xd58100",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x4e9",
+       "file": "0xc50101",
+       "va": "0xd58101",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4f8",
+       "file": "0xc50110",
+       "va": "0xd58110",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4f9",
+       "file": "0xc50111",
+       "va": "0xd58111",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4fc",
+       "file": "0xc50114",
+       "va": "0xd58114",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4fd",
+       "file": "0xc50115",
+       "va": "0xd58115",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x550",
+       "file": "0xc50168",
+       "va": "0xd58168",
+       "old_r5": "93",
+       "new": "83"
+      },
+      {
+       "off": "0x551",
+       "file": "0xc50169",
+       "va": "0xd58169",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x558",
+       "file": "0xc50170",
+       "va": "0xd58170",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x559",
+       "file": "0xc50171",
+       "va": "0xd58171",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x560",
+       "file": "0xc50178",
+       "va": "0xd58178",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x561",
+       "file": "0xc50179",
+       "va": "0xd58179",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x564",
+       "file": "0xc5017c",
+       "va": "0xd5817c",
+       "old_r5": "86",
+       "new": "76"
+      },
+      {
+       "off": "0x565",
+       "file": "0xc5017d",
+       "va": "0xd5817d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x568",
+       "file": "0xc50180",
+       "va": "0xd58180",
+       "old_r5": "85",
+       "new": "75"
+      },
+      {
+       "off": "0x569",
+       "file": "0xc50181",
+       "va": "0xd58181",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x56c",
+       "file": "0xc50184",
+       "va": "0xd58184",
+       "old_r5": "85",
+       "new": "75"
+      },
+      {
+       "off": "0x56d",
+       "file": "0xc50185",
+       "va": "0xd58185",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x570",
+       "file": "0xc50188",
+       "va": "0xd58188",
+       "old_r5": "93",
+       "new": "83"
+      },
+      {
+       "off": "0x571",
+       "file": "0xc50189",
+       "va": "0xd58189",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x582",
+       "file": "0xc5019a",
+       "va": "0xd5819a",
+       "old_r5": "76",
+       "new": "66"
+      },
+      {
+       "off": "0x583",
+       "file": "0xc5019b",
+       "va": "0xd5819b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x590",
+       "file": "0xc501a8",
+       "va": "0xd581a8",
+       "old_r5": "a1",
+       "new": "1d"
+      },
+      {
+       "off": "0x591",
+       "file": "0xc501a9",
+       "va": "0xd581a9",
+       "old_r5": "02",
+       "new": "03"
+      },
+      {
+       "off": "0x594",
+       "file": "0xc501ac",
+       "va": "0xd581ac",
+       "old_r5": "a1",
+       "new": "1d"
+      },
+      {
+       "off": "0x595",
+       "file": "0xc501ad",
+       "va": "0xd581ad",
+       "old_r5": "02",
+       "new": "03"
+      },
+      {
+       "off": "0x62c",
+       "file": "0xc50244",
+       "va": "0xd58244",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x62d",
+       "file": "0xc50245",
+       "va": "0xd58245",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x634",
+       "file": "0xc5024c",
+       "va": "0xd5824c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x635",
+       "file": "0xc5024d",
+       "va": "0xd5824d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x63c",
+       "file": "0xc50254",
+       "va": "0xd58254",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x63d",
+       "file": "0xc50255",
+       "va": "0xd58255",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x644",
+       "file": "0xc5025c",
+       "va": "0xd5825c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x645",
+       "file": "0xc5025d",
+       "va": "0xd5825d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x64c",
+       "file": "0xc50264",
+       "va": "0xd58264",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x64d",
+       "file": "0xc50265",
+       "va": "0xd58265",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x650",
+       "file": "0xc50268",
+       "va": "0xd58268",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x651",
+       "file": "0xc50269",
+       "va": "0xd58269",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x658",
+       "file": "0xc50270",
+       "va": "0xd58270",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x659",
+       "file": "0xc50271",
+       "va": "0xd58271",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x660",
+       "file": "0xc50278",
+       "va": "0xd58278",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x661",
+       "file": "0xc50279",
+       "va": "0xd58279",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x668",
+       "file": "0xc50280",
+       "va": "0xd58280",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x669",
+       "file": "0xc50281",
+       "va": "0xd58281",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x698",
+       "file": "0xc502b0",
+       "va": "0xd582b0",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0x699",
+       "file": "0xc502b1",
+       "va": "0xd582b1",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x6b4",
+       "file": "0xc502cc",
+       "va": "0xd582cc",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0x6b5",
+       "file": "0xc502cd",
+       "va": "0xd582cd",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x6bc",
+       "file": "0xc502d4",
+       "va": "0xd582d4",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0x6bd",
+       "file": "0xc502d5",
+       "va": "0xd582d5",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x6c8",
+       "file": "0xc502e0",
+       "va": "0xd582e0",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x6c9",
+       "file": "0xc502e1",
+       "va": "0xd582e1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6d0",
+       "file": "0xc502e8",
+       "va": "0xd582e8",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x6d1",
+       "file": "0xc502e9",
+       "va": "0xd582e9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6d8",
+       "file": "0xc502f0",
+       "va": "0xd582f0",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x6d9",
+       "file": "0xc502f1",
+       "va": "0xd582f1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6dc",
+       "file": "0xc502f4",
+       "va": "0xd582f4",
+       "old_r5": "88",
+       "new": "78"
+      },
+      {
+       "off": "0x6dd",
+       "file": "0xc502f5",
+       "va": "0xd582f5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6e0",
+       "file": "0xc502f8",
+       "va": "0xd582f8",
+       "old_r5": "85",
+       "new": "75"
+      },
+      {
+       "off": "0x6e1",
+       "file": "0xc502f9",
+       "va": "0xd582f9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6e4",
+       "file": "0xc502fc",
+       "va": "0xd582fc",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x6e5",
+       "file": "0xc502fd",
+       "va": "0xd582fd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x70a",
+       "file": "0xc50322",
+       "va": "0xd58322",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x70b",
+       "file": "0xc50323",
+       "va": "0xd58323",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x71a",
+       "file": "0xc50332",
+       "va": "0xd58332",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x71b",
+       "file": "0xc50333",
+       "va": "0xd58333",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x724",
+       "file": "0xc5033c",
+       "va": "0xd5833c",
+       "old_r5": "8a",
+       "new": "7a"
+      },
+      {
+       "off": "0x725",
+       "file": "0xc5033d",
+       "va": "0xd5833d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x72c",
+       "file": "0xc50344",
+       "va": "0xd58344",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x72d",
+       "file": "0xc50345",
+       "va": "0xd58345",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x734",
+       "file": "0xc5034c",
+       "va": "0xd5834c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x735",
+       "file": "0xc5034d",
+       "va": "0xd5834d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x738",
+       "file": "0xc50350",
+       "va": "0xd58350",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x739",
+       "file": "0xc50351",
+       "va": "0xd58351",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x73c",
+       "file": "0xc50354",
+       "va": "0xd58354",
+       "old_r5": "86",
+       "new": "76"
+      },
+      {
+       "off": "0x73d",
+       "file": "0xc50355",
+       "va": "0xd58355",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x752",
+       "file": "0xc5036a",
+       "va": "0xd5836a",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x753",
+       "file": "0xc5036b",
+       "va": "0xd5836b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x75e",
+       "file": "0xc50376",
+       "va": "0xd58376",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x75f",
+       "file": "0xc50377",
+       "va": "0xd58377",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x77c",
+       "file": "0xc50394",
+       "va": "0xd58394",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x77d",
+       "file": "0xc50395",
+       "va": "0xd58395",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x780",
+       "file": "0xc50398",
+       "va": "0xd58398",
+       "old_r5": "96",
+       "new": "92"
+      },
+      {
+       "off": "0x784",
+       "file": "0xc5039c",
+       "va": "0xd5839c",
+       "old_r5": "89",
+       "new": "ca"
+      },
+      {
+       "off": "0x785",
+       "file": "0xc5039d",
+       "va": "0xd5839d",
+       "old_r5": "11",
+       "new": "14"
+      },
+      {
+       "off": "0x78c",
+       "file": "0xc503a4",
+       "va": "0xd583a4",
+       "old_r5": "21",
+       "new": "cb"
+      },
+      {
+       "off": "0x78d",
+       "file": "0xc503a5",
+       "va": "0xd583a5",
+       "old_r5": "15",
+       "new": "27"
+      },
+      {
+       "off": "0x790",
+       "file": "0xc503a8",
+       "va": "0xd583a8",
+       "old_r5": "9b",
+       "new": "97"
+      },
+      {
+       "off": "0x798",
+       "file": "0xc503b0",
+       "va": "0xd583b0",
+       "old_r5": "95",
+       "new": "91"
+      },
+      {
+       "off": "0x79c",
+       "file": "0xc503b4",
+       "va": "0xd583b4",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x7a0",
+       "file": "0xc503b8",
+       "va": "0xd583b8",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x7a4",
+       "file": "0xc503bc",
+       "va": "0xd583bc",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x7a8",
+       "file": "0xc503c0",
+       "va": "0xd583c0",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x7b4",
+       "file": "0xc503cc",
+       "va": "0xd583cc",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x7b8",
+       "file": "0xc503d0",
+       "va": "0xd583d0",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x7cc",
+       "file": "0xc503e4",
+       "va": "0xd583e4",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x7d4",
+       "file": "0xc503ec",
+       "va": "0xd583ec",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x7d8",
+       "file": "0xc503f0",
+       "va": "0xd583f0",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x7dc",
+       "file": "0xc503f4",
+       "va": "0xd583f4",
+       "old_r5": "98",
+       "new": "94"
+      },
+      {
+       "off": "0x7f0",
+       "file": "0xc50408",
+       "va": "0xd58408",
+       "old_r5": "9b",
+       "new": "97"
+      },
+      {
+       "off": "0x81a",
+       "file": "0xc50432",
+       "va": "0xd58432",
+       "old_r5": "94",
+       "new": "90"
+      },
+      {
+       "off": "0x836",
+       "file": "0xc5044e",
+       "va": "0xd5844e",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x83a",
+       "file": "0xc50452",
+       "va": "0xd58452",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x844",
+       "file": "0xc5045c",
+       "va": "0xd5845c",
+       "old_r5": "9b",
+       "new": "97"
+      },
+      {
+       "off": "0x84c",
+       "file": "0xc50464",
+       "va": "0xd58464",
+       "old_r5": "95",
+       "new": "91"
+      },
+      {
+       "off": "0x850",
+       "file": "0xc50468",
+       "va": "0xd58468",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x854",
+       "file": "0xc5046c",
+       "va": "0xd5846c",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x858",
+       "file": "0xc50470",
+       "va": "0xd58470",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x85c",
+       "file": "0xc50474",
+       "va": "0xd58474",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x868",
+       "file": "0xc50480",
+       "va": "0xd58480",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x86c",
+       "file": "0xc50484",
+       "va": "0xd58484",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x880",
+       "file": "0xc50498",
+       "va": "0xd58498",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x888",
+       "file": "0xc504a0",
+       "va": "0xd584a0",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x88c",
+       "file": "0xc504a4",
+       "va": "0xd584a4",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x890",
+       "file": "0xc504a8",
+       "va": "0xd584a8",
+       "old_r5": "98",
+       "new": "94"
+      },
+      {
+       "off": "0x8a4",
+       "file": "0xc504bc",
+       "va": "0xd584bc",
+       "old_r5": "9b",
+       "new": "97"
+      },
+      {
+       "off": "0x8ce",
+       "file": "0xc504e6",
+       "va": "0xd584e6",
+       "old_r5": "94",
+       "new": "90"
+      },
+      {
+       "off": "0x8ea",
+       "file": "0xc50502",
+       "va": "0xd58502",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x8ee",
+       "file": "0xc50506",
+       "va": "0xd58506",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x95e",
+       "file": "0xc50576",
+       "va": "0xd58576",
+       "old_r5": "fa",
+       "new": "02"
+      },
+      {
+       "off": "0x9dc",
+       "file": "0xc505f4",
+       "va": "0xd585f4",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0x9dd",
+       "file": "0xc505f5",
+       "va": "0xd585f5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9e4",
+       "file": "0xc505fc",
+       "va": "0xd585fc",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x9e5",
+       "file": "0xc505fd",
+       "va": "0xd585fd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9ec",
+       "file": "0xc50604",
+       "va": "0xd58604",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x9ed",
+       "file": "0xc50605",
+       "va": "0xd58605",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9f4",
+       "file": "0xc5060c",
+       "va": "0xd5860c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x9f5",
+       "file": "0xc5060d",
+       "va": "0xd5860d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9fc",
+       "file": "0xc50614",
+       "va": "0xd58614",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x9fd",
+       "file": "0xc50615",
+       "va": "0xd58615",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa00",
+       "file": "0xc50618",
+       "va": "0xd58618",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xa01",
+       "file": "0xc50619",
+       "va": "0xd58619",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa08",
+       "file": "0xc50620",
+       "va": "0xd58620",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xa09",
+       "file": "0xc50621",
+       "va": "0xd58621",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa10",
+       "file": "0xc50628",
+       "va": "0xd58628",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xa11",
+       "file": "0xc50629",
+       "va": "0xd58629",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa18",
+       "file": "0xc50630",
+       "va": "0xd58630",
+       "old_r5": "8d",
+       "new": "7d"
+      },
+      {
+       "off": "0xa19",
+       "file": "0xc50631",
+       "va": "0xd58631",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa48",
+       "file": "0xc50660",
+       "va": "0xd58660",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0xa49",
+       "file": "0xc50661",
+       "va": "0xd58661",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xa64",
+       "file": "0xc5067c",
+       "va": "0xd5867c",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xa65",
+       "file": "0xc5067d",
+       "va": "0xd5867d",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xa6c",
+       "file": "0xc50684",
+       "va": "0xd58684",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xa6d",
+       "file": "0xc50685",
+       "va": "0xd58685",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xa7c",
+       "file": "0xc50694",
+       "va": "0xd58694",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xa7d",
+       "file": "0xc50695",
+       "va": "0xd58695",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa84",
+       "file": "0xc5069c",
+       "va": "0xd5869c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xa85",
+       "file": "0xc5069d",
+       "va": "0xd5869d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa8c",
+       "file": "0xc506a4",
+       "va": "0xd586a4",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xa8d",
+       "file": "0xc506a5",
+       "va": "0xd586a5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa94",
+       "file": "0xc506ac",
+       "va": "0xd586ac",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xa95",
+       "file": "0xc506ad",
+       "va": "0xd586ad",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa9c",
+       "file": "0xc506b4",
+       "va": "0xd586b4",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xa9d",
+       "file": "0xc506b5",
+       "va": "0xd586b5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xaa0",
+       "file": "0xc506b8",
+       "va": "0xd586b8",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xaa1",
+       "file": "0xc506b9",
+       "va": "0xd586b9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xaa8",
+       "file": "0xc506c0",
+       "va": "0xd586c0",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xaa9",
+       "file": "0xc506c1",
+       "va": "0xd586c1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xab0",
+       "file": "0xc506c8",
+       "va": "0xd586c8",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xab1",
+       "file": "0xc506c9",
+       "va": "0xd586c9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xab8",
+       "file": "0xc506d0",
+       "va": "0xd586d0",
+       "old_r5": "8d",
+       "new": "7d"
+      },
+      {
+       "off": "0xab9",
+       "file": "0xc506d1",
+       "va": "0xd586d1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xae8",
+       "file": "0xc50700",
+       "va": "0xd58700",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0xae9",
+       "file": "0xc50701",
+       "va": "0xd58701",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xb04",
+       "file": "0xc5071c",
+       "va": "0xd5871c",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xb05",
+       "file": "0xc5071d",
+       "va": "0xd5871d",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xb0c",
+       "file": "0xc50724",
+       "va": "0xd58724",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xb0d",
+       "file": "0xc50725",
+       "va": "0xd58725",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xb1c",
+       "file": "0xc50734",
+       "va": "0xd58734",
+       "old_r5": "a0",
+       "new": "90"
+      },
+      {
+       "off": "0xb1d",
+       "file": "0xc50735",
+       "va": "0xd58735",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb24",
+       "file": "0xc5073c",
+       "va": "0xd5873c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xb25",
+       "file": "0xc5073d",
+       "va": "0xd5873d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb2c",
+       "file": "0xc50744",
+       "va": "0xd58744",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xb2d",
+       "file": "0xc50745",
+       "va": "0xd58745",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb34",
+       "file": "0xc5074c",
+       "va": "0xd5874c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xb35",
+       "file": "0xc5074d",
+       "va": "0xd5874d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb3c",
+       "file": "0xc50754",
+       "va": "0xd58754",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xb3d",
+       "file": "0xc50755",
+       "va": "0xd58755",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb40",
+       "file": "0xc50758",
+       "va": "0xd58758",
+       "old_r5": "a0",
+       "new": "90"
+      },
+      {
+       "off": "0xb41",
+       "file": "0xc50759",
+       "va": "0xd58759",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb44",
+       "file": "0xc5075c",
+       "va": "0xd5875c",
+       "old_r5": "95",
+       "new": "85"
+      },
+      {
+       "off": "0xb45",
+       "file": "0xc5075d",
+       "va": "0xd5875d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb48",
+       "file": "0xc50760",
+       "va": "0xd58760",
+       "old_r5": "a0",
+       "new": "90"
+      },
+      {
+       "off": "0xb49",
+       "file": "0xc50761",
+       "va": "0xd58761",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb50",
+       "file": "0xc50768",
+       "va": "0xd58768",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xb51",
+       "file": "0xc50769",
+       "va": "0xd58769",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb58",
+       "file": "0xc50770",
+       "va": "0xd58770",
+       "old_r5": "9f",
+       "new": "8f"
+      },
+      {
+       "off": "0xb59",
+       "file": "0xc50771",
+       "va": "0xd58771",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb88",
+       "file": "0xc507a0",
+       "va": "0xd587a0",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0xb89",
+       "file": "0xc507a1",
+       "va": "0xd587a1",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xba4",
+       "file": "0xc507bc",
+       "va": "0xd587bc",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xba5",
+       "file": "0xc507bd",
+       "va": "0xd587bd",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xbac",
+       "file": "0xc507c4",
+       "va": "0xd587c4",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xbad",
+       "file": "0xc507c5",
+       "va": "0xd587c5",
+       "old_r5": "05",
+       "new": "06"
+      }
+     ]
+    },
+    {
+     "record": "R",
+     "file": "0xc507d0",
+     "va": "0xd587d0",
+     "len": 3000,
+     "a7cr_pointer_bytes": [
+      {
+       "off": "0x948",
+       "a7cr": "30",
+       "r5": "a8"
+      },
+      {
+       "off": "0x949",
+       "a7cr": "14",
+       "r5": "fc"
+      },
+      {
+       "off": "0x94a",
+       "a7cr": "d7",
+       "r5": "d2"
+      },
+      {
+       "off": "0x94c",
+       "a7cr": "c0",
+       "r5": "38"
+      },
+      {
+       "off": "0x94d",
+       "a7cr": "15",
+       "r5": "fe"
+      },
+      {
+       "off": "0x94e",
+       "a7cr": "d7",
+       "r5": "d2"
+      },
+      {
+       "off": "0x950",
+       "a7cr": "50",
+       "r5": "c8"
+      },
+      {
+       "off": "0x951",
+       "a7cr": "17",
+       "r5": "ff"
+      },
+      {
+       "off": "0x952",
+       "a7cr": "d7",
+       "r5": "d2"
+      }
+     ],
+     "delta": [
+      {
+       "off": "0x6",
+       "file": "0xc507d6",
+       "va": "0xd587d6",
+       "old_r5": "90",
+       "new": "80"
+      },
+      {
+       "off": "0x7",
+       "file": "0xc507d7",
+       "va": "0xd587d7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xe",
+       "file": "0xc507de",
+       "va": "0xd587de",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xf",
+       "file": "0xc507df",
+       "va": "0xd587df",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x16",
+       "file": "0xc507e6",
+       "va": "0xd587e6",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x17",
+       "file": "0xc507e7",
+       "va": "0xd587e7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x2a",
+       "file": "0xc507fa",
+       "va": "0xd587fa",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x2b",
+       "file": "0xc507fb",
+       "va": "0xd587fb",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x32",
+       "file": "0xc50802",
+       "va": "0xd58802",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x33",
+       "file": "0xc50803",
+       "va": "0xd58803",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x3a",
+       "file": "0xc5080a",
+       "va": "0xd5880a",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x3b",
+       "file": "0xc5080b",
+       "va": "0xd5880b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4e",
+       "file": "0xc5081e",
+       "va": "0xd5881e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4f",
+       "file": "0xc5081f",
+       "va": "0xd5881f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x56",
+       "file": "0xc50826",
+       "va": "0xd58826",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x57",
+       "file": "0xc50827",
+       "va": "0xd58827",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x5e",
+       "file": "0xc5082e",
+       "va": "0xd5882e",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x5f",
+       "file": "0xc5082f",
+       "va": "0xd5882f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x66",
+       "file": "0xc50836",
+       "va": "0xd58836",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x67",
+       "file": "0xc50837",
+       "va": "0xd58837",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6e",
+       "file": "0xc5083e",
+       "va": "0xd5883e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x6f",
+       "file": "0xc5083f",
+       "va": "0xd5883f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x76",
+       "file": "0xc50846",
+       "va": "0xd58846",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x77",
+       "file": "0xc50847",
+       "va": "0xd58847",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x8a",
+       "file": "0xc5085a",
+       "va": "0xd5885a",
+       "old_r5": "90",
+       "new": "80"
+      },
+      {
+       "off": "0x8b",
+       "file": "0xc5085b",
+       "va": "0xd5885b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x92",
+       "file": "0xc50862",
+       "va": "0xd58862",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x93",
+       "file": "0xc50863",
+       "va": "0xd58863",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9a",
+       "file": "0xc5086a",
+       "va": "0xd5886a",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x9b",
+       "file": "0xc5086b",
+       "va": "0xd5886b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xae",
+       "file": "0xc5087e",
+       "va": "0xd5887e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xaf",
+       "file": "0xc5087f",
+       "va": "0xd5887f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb6",
+       "file": "0xc50886",
+       "va": "0xd58886",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xb7",
+       "file": "0xc50887",
+       "va": "0xd58887",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xbe",
+       "file": "0xc5088e",
+       "va": "0xd5888e",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0xbf",
+       "file": "0xc5088f",
+       "va": "0xd5888f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xc6",
+       "file": "0xc50896",
+       "va": "0xd58896",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xc7",
+       "file": "0xc50897",
+       "va": "0xd58897",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xce",
+       "file": "0xc5089e",
+       "va": "0xd5889e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xcf",
+       "file": "0xc5089f",
+       "va": "0xd5889f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xd6",
+       "file": "0xc508a6",
+       "va": "0xd588a6",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0xd7",
+       "file": "0xc508a7",
+       "va": "0xd588a7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xde",
+       "file": "0xc508ae",
+       "va": "0xd588ae",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xdf",
+       "file": "0xc508af",
+       "va": "0xd588af",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xe6",
+       "file": "0xc508b6",
+       "va": "0xd588b6",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xe7",
+       "file": "0xc508b7",
+       "va": "0xd588b7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xee",
+       "file": "0xc508be",
+       "va": "0xd588be",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0xef",
+       "file": "0xc508bf",
+       "va": "0xd588bf",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xfe",
+       "file": "0xc508ce",
+       "va": "0xd588ce",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xff",
+       "file": "0xc508cf",
+       "va": "0xd588cf",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x106",
+       "file": "0xc508d6",
+       "va": "0xd588d6",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x107",
+       "file": "0xc508d7",
+       "va": "0xd588d7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x10e",
+       "file": "0xc508de",
+       "va": "0xd588de",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x10f",
+       "file": "0xc508df",
+       "va": "0xd588df",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x116",
+       "file": "0xc508e6",
+       "va": "0xd588e6",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x117",
+       "file": "0xc508e7",
+       "va": "0xd588e7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x11e",
+       "file": "0xc508ee",
+       "va": "0xd588ee",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x11f",
+       "file": "0xc508ef",
+       "va": "0xd588ef",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x126",
+       "file": "0xc508f6",
+       "va": "0xd588f6",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x127",
+       "file": "0xc508f7",
+       "va": "0xd588f7",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x12e",
+       "file": "0xc508fe",
+       "va": "0xd588fe",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x12f",
+       "file": "0xc508ff",
+       "va": "0xd588ff",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x136",
+       "file": "0xc50906",
+       "va": "0xd58906",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x137",
+       "file": "0xc50907",
+       "va": "0xd58907",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x13e",
+       "file": "0xc5090e",
+       "va": "0xd5890e",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x13f",
+       "file": "0xc5090f",
+       "va": "0xd5890f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x14a",
+       "file": "0xc5091a",
+       "va": "0xd5891a",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x14b",
+       "file": "0xc5091b",
+       "va": "0xd5891b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x152",
+       "file": "0xc50922",
+       "va": "0xd58922",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x153",
+       "file": "0xc50923",
+       "va": "0xd58923",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x15a",
+       "file": "0xc5092a",
+       "va": "0xd5892a",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x15b",
+       "file": "0xc5092b",
+       "va": "0xd5892b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x162",
+       "file": "0xc50932",
+       "va": "0xd58932",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x163",
+       "file": "0xc50933",
+       "va": "0xd58933",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x16a",
+       "file": "0xc5093a",
+       "va": "0xd5893a",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x16b",
+       "file": "0xc5093b",
+       "va": "0xd5893b",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x172",
+       "file": "0xc50942",
+       "va": "0xd58942",
+       "old_r5": "70",
+       "new": "60"
+      },
+      {
+       "off": "0x173",
+       "file": "0xc50943",
+       "va": "0xd58943",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x17a",
+       "file": "0xc5094a",
+       "va": "0xd5894a",
+       "old_r5": "96",
+       "new": "92"
+      },
+      {
+       "off": "0x182",
+       "file": "0xc50952",
+       "va": "0xd58952",
+       "old_r5": "96",
+       "new": "92"
+      },
+      {
+       "off": "0x186",
+       "file": "0xc50956",
+       "va": "0xd58956",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x1de",
+       "file": "0xc509ae",
+       "va": "0xd589ae",
+       "old_r5": "3b",
+       "new": "3d"
+      },
+      {
+       "off": "0x1e6",
+       "file": "0xc509b6",
+       "va": "0xd589b6",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x1ee",
+       "file": "0xc509be",
+       "va": "0xd589be",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x208",
+       "file": "0xc509d8",
+       "va": "0xd589d8",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x210",
+       "file": "0xc509e0",
+       "va": "0xd589e0",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x218",
+       "file": "0xc509e8",
+       "va": "0xd589e8",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x238",
+       "file": "0xc50a08",
+       "va": "0xd58a08",
+       "old_r5": "90",
+       "new": "80"
+      },
+      {
+       "off": "0x239",
+       "file": "0xc50a09",
+       "va": "0xd58a09",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x2a0",
+       "file": "0xc50a70",
+       "va": "0xd58a70",
+       "old_r5": "37",
+       "new": "27"
+      },
+      {
+       "off": "0x2a1",
+       "file": "0xc50a71",
+       "va": "0xd58a71",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x300",
+       "file": "0xc50ad0",
+       "va": "0xd58ad0",
+       "old_r5": "38",
+       "new": "28"
+      },
+      {
+       "off": "0x301",
+       "file": "0xc50ad1",
+       "va": "0xd58ad1",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x30c",
+       "file": "0xc50adc",
+       "va": "0xd58adc",
+       "old_r5": "37",
+       "new": "27"
+      },
+      {
+       "off": "0x30d",
+       "file": "0xc50add",
+       "va": "0xd58add",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x31c",
+       "file": "0xc50aec",
+       "va": "0xd58aec",
+       "old_r5": "37",
+       "new": "27"
+      },
+      {
+       "off": "0x31d",
+       "file": "0xc50aed",
+       "va": "0xd58aed",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x32e",
+       "file": "0xc50afe",
+       "va": "0xd58afe",
+       "old_r5": "37",
+       "new": "27"
+      },
+      {
+       "off": "0x32f",
+       "file": "0xc50aff",
+       "va": "0xd58aff",
+       "old_r5": "0b",
+       "new": "0d"
+      },
+      {
+       "off": "0x384",
+       "file": "0xc50b54",
+       "va": "0xd58b54",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x385",
+       "file": "0xc50b55",
+       "va": "0xd58b55",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x394",
+       "file": "0xc50b64",
+       "va": "0xd58b64",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x395",
+       "file": "0xc50b65",
+       "va": "0xd58b65",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x39c",
+       "file": "0xc50b6c",
+       "va": "0xd58b6c",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x39d",
+       "file": "0xc50b6d",
+       "va": "0xd58b6d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x3a0",
+       "file": "0xc50b70",
+       "va": "0xd58b70",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x3a1",
+       "file": "0xc50b71",
+       "va": "0xd58b71",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x3fc",
+       "file": "0xc50bcc",
+       "va": "0xd58bcc",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x3fd",
+       "file": "0xc50bcd",
+       "va": "0xd58bcd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x404",
+       "file": "0xc50bd4",
+       "va": "0xd58bd4",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x405",
+       "file": "0xc50bd5",
+       "va": "0xd58bd5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x40c",
+       "file": "0xc50bdc",
+       "va": "0xd58bdc",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x40d",
+       "file": "0xc50bdd",
+       "va": "0xd58bdd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x414",
+       "file": "0xc50be4",
+       "va": "0xd58be4",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x415",
+       "file": "0xc50be5",
+       "va": "0xd58be5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x41c",
+       "file": "0xc50bec",
+       "va": "0xd58bec",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x41d",
+       "file": "0xc50bed",
+       "va": "0xd58bed",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x424",
+       "file": "0xc50bf4",
+       "va": "0xd58bf4",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x425",
+       "file": "0xc50bf5",
+       "va": "0xd58bf5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x42c",
+       "file": "0xc50bfc",
+       "va": "0xd58bfc",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x42d",
+       "file": "0xc50bfd",
+       "va": "0xd58bfd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x430",
+       "file": "0xc50c00",
+       "va": "0xd58c00",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x431",
+       "file": "0xc50c01",
+       "va": "0xd58c01",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x434",
+       "file": "0xc50c04",
+       "va": "0xd58c04",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x435",
+       "file": "0xc50c05",
+       "va": "0xd58c05",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x438",
+       "file": "0xc50c08",
+       "va": "0xd58c08",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x439",
+       "file": "0xc50c09",
+       "va": "0xd58c09",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x43c",
+       "file": "0xc50c0c",
+       "va": "0xd58c0c",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x43d",
+       "file": "0xc50c0d",
+       "va": "0xd58c0d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x440",
+       "file": "0xc50c10",
+       "va": "0xd58c10",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x441",
+       "file": "0xc50c11",
+       "va": "0xd58c11",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x448",
+       "file": "0xc50c18",
+       "va": "0xd58c18",
+       "old_r5": "8f",
+       "new": "7f"
+      },
+      {
+       "off": "0x449",
+       "file": "0xc50c19",
+       "va": "0xd58c19",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x44c",
+       "file": "0xc50c1c",
+       "va": "0xd58c1c",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x44d",
+       "file": "0xc50c1d",
+       "va": "0xd58c1d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x450",
+       "file": "0xc50c20",
+       "va": "0xd58c20",
+       "old_r5": "96",
+       "new": "86"
+      },
+      {
+       "off": "0x451",
+       "file": "0xc50c21",
+       "va": "0xd58c21",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x48e",
+       "file": "0xc50c5e",
+       "va": "0xd58c5e",
+       "old_r5": "80",
+       "new": "70"
+      },
+      {
+       "off": "0x48f",
+       "file": "0xc50c5f",
+       "va": "0xd58c5f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x49c",
+       "file": "0xc50c6c",
+       "va": "0xd58c6c",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0x49d",
+       "file": "0xc50c6d",
+       "va": "0xd58c6d",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x4ac",
+       "file": "0xc50c7c",
+       "va": "0xd58c7c",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0x4ad",
+       "file": "0xc50c7d",
+       "va": "0xd58c7d",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x4bc",
+       "file": "0xc50c8c",
+       "va": "0xd58c8c",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0x4bd",
+       "file": "0xc50c8d",
+       "va": "0xd58c8d",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x4c0",
+       "file": "0xc50c90",
+       "va": "0xd58c90",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4c1",
+       "file": "0xc50c91",
+       "va": "0xd58c91",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4c8",
+       "file": "0xc50c98",
+       "va": "0xd58c98",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x4c9",
+       "file": "0xc50c99",
+       "va": "0xd58c99",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4d0",
+       "file": "0xc50ca0",
+       "va": "0xd58ca0",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x4d1",
+       "file": "0xc50ca1",
+       "va": "0xd58ca1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4d8",
+       "file": "0xc50ca8",
+       "va": "0xd58ca8",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4d9",
+       "file": "0xc50ca9",
+       "va": "0xd58ca9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4e0",
+       "file": "0xc50cb0",
+       "va": "0xd58cb0",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x4e1",
+       "file": "0xc50cb1",
+       "va": "0xd58cb1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4e8",
+       "file": "0xc50cb8",
+       "va": "0xd58cb8",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x4e9",
+       "file": "0xc50cb9",
+       "va": "0xd58cb9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4f8",
+       "file": "0xc50cc8",
+       "va": "0xd58cc8",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4f9",
+       "file": "0xc50cc9",
+       "va": "0xd58cc9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x4fc",
+       "file": "0xc50ccc",
+       "va": "0xd58ccc",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x4fd",
+       "file": "0xc50ccd",
+       "va": "0xd58ccd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x550",
+       "file": "0xc50d20",
+       "va": "0xd58d20",
+       "old_r5": "93",
+       "new": "83"
+      },
+      {
+       "off": "0x551",
+       "file": "0xc50d21",
+       "va": "0xd58d21",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x558",
+       "file": "0xc50d28",
+       "va": "0xd58d28",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x559",
+       "file": "0xc50d29",
+       "va": "0xd58d29",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x560",
+       "file": "0xc50d30",
+       "va": "0xd58d30",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x561",
+       "file": "0xc50d31",
+       "va": "0xd58d31",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x564",
+       "file": "0xc50d34",
+       "va": "0xd58d34",
+       "old_r5": "86",
+       "new": "76"
+      },
+      {
+       "off": "0x565",
+       "file": "0xc50d35",
+       "va": "0xd58d35",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x568",
+       "file": "0xc50d38",
+       "va": "0xd58d38",
+       "old_r5": "85",
+       "new": "75"
+      },
+      {
+       "off": "0x569",
+       "file": "0xc50d39",
+       "va": "0xd58d39",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x56c",
+       "file": "0xc50d3c",
+       "va": "0xd58d3c",
+       "old_r5": "85",
+       "new": "75"
+      },
+      {
+       "off": "0x56d",
+       "file": "0xc50d3d",
+       "va": "0xd58d3d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x570",
+       "file": "0xc50d40",
+       "va": "0xd58d40",
+       "old_r5": "93",
+       "new": "83"
+      },
+      {
+       "off": "0x571",
+       "file": "0xc50d41",
+       "va": "0xd58d41",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x582",
+       "file": "0xc50d52",
+       "va": "0xd58d52",
+       "old_r5": "76",
+       "new": "66"
+      },
+      {
+       "off": "0x583",
+       "file": "0xc50d53",
+       "va": "0xd58d53",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x590",
+       "file": "0xc50d60",
+       "va": "0xd58d60",
+       "old_r5": "a1",
+       "new": "1d"
+      },
+      {
+       "off": "0x591",
+       "file": "0xc50d61",
+       "va": "0xd58d61",
+       "old_r5": "02",
+       "new": "03"
+      },
+      {
+       "off": "0x594",
+       "file": "0xc50d64",
+       "va": "0xd58d64",
+       "old_r5": "a1",
+       "new": "1d"
+      },
+      {
+       "off": "0x595",
+       "file": "0xc50d65",
+       "va": "0xd58d65",
+       "old_r5": "02",
+       "new": "03"
+      },
+      {
+       "off": "0x62c",
+       "file": "0xc50dfc",
+       "va": "0xd58dfc",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x62d",
+       "file": "0xc50dfd",
+       "va": "0xd58dfd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x634",
+       "file": "0xc50e04",
+       "va": "0xd58e04",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x635",
+       "file": "0xc50e05",
+       "va": "0xd58e05",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x63c",
+       "file": "0xc50e0c",
+       "va": "0xd58e0c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x63d",
+       "file": "0xc50e0d",
+       "va": "0xd58e0d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x644",
+       "file": "0xc50e14",
+       "va": "0xd58e14",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x645",
+       "file": "0xc50e15",
+       "va": "0xd58e15",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x64c",
+       "file": "0xc50e1c",
+       "va": "0xd58e1c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x64d",
+       "file": "0xc50e1d",
+       "va": "0xd58e1d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x650",
+       "file": "0xc50e20",
+       "va": "0xd58e20",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x651",
+       "file": "0xc50e21",
+       "va": "0xd58e21",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x658",
+       "file": "0xc50e28",
+       "va": "0xd58e28",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x659",
+       "file": "0xc50e29",
+       "va": "0xd58e29",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x660",
+       "file": "0xc50e30",
+       "va": "0xd58e30",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x661",
+       "file": "0xc50e31",
+       "va": "0xd58e31",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x668",
+       "file": "0xc50e38",
+       "va": "0xd58e38",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x669",
+       "file": "0xc50e39",
+       "va": "0xd58e39",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x698",
+       "file": "0xc50e68",
+       "va": "0xd58e68",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0x699",
+       "file": "0xc50e69",
+       "va": "0xd58e69",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x6b4",
+       "file": "0xc50e84",
+       "va": "0xd58e84",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0x6b5",
+       "file": "0xc50e85",
+       "va": "0xd58e85",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x6bc",
+       "file": "0xc50e8c",
+       "va": "0xd58e8c",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0x6bd",
+       "file": "0xc50e8d",
+       "va": "0xd58e8d",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0x6c8",
+       "file": "0xc50e98",
+       "va": "0xd58e98",
+       "old_r5": "91",
+       "new": "81"
+      },
+      {
+       "off": "0x6c9",
+       "file": "0xc50e99",
+       "va": "0xd58e99",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6d0",
+       "file": "0xc50ea0",
+       "va": "0xd58ea0",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x6d1",
+       "file": "0xc50ea1",
+       "va": "0xd58ea1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6d8",
+       "file": "0xc50ea8",
+       "va": "0xd58ea8",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x6d9",
+       "file": "0xc50ea9",
+       "va": "0xd58ea9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6dc",
+       "file": "0xc50eac",
+       "va": "0xd58eac",
+       "old_r5": "88",
+       "new": "78"
+      },
+      {
+       "off": "0x6dd",
+       "file": "0xc50ead",
+       "va": "0xd58ead",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6e0",
+       "file": "0xc50eb0",
+       "va": "0xd58eb0",
+       "old_r5": "85",
+       "new": "75"
+      },
+      {
+       "off": "0x6e1",
+       "file": "0xc50eb1",
+       "va": "0xd58eb1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x6e4",
+       "file": "0xc50eb4",
+       "va": "0xd58eb4",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x6e5",
+       "file": "0xc50eb5",
+       "va": "0xd58eb5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x70a",
+       "file": "0xc50eda",
+       "va": "0xd58eda",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x70b",
+       "file": "0xc50edb",
+       "va": "0xd58edb",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x71a",
+       "file": "0xc50eea",
+       "va": "0xd58eea",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x71b",
+       "file": "0xc50eeb",
+       "va": "0xd58eeb",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x724",
+       "file": "0xc50ef4",
+       "va": "0xd58ef4",
+       "old_r5": "8a",
+       "new": "7a"
+      },
+      {
+       "off": "0x725",
+       "file": "0xc50ef5",
+       "va": "0xd58ef5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x72c",
+       "file": "0xc50efc",
+       "va": "0xd58efc",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x72d",
+       "file": "0xc50efd",
+       "va": "0xd58efd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x734",
+       "file": "0xc50f04",
+       "va": "0xd58f04",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x735",
+       "file": "0xc50f05",
+       "va": "0xd58f05",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x738",
+       "file": "0xc50f08",
+       "va": "0xd58f08",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x739",
+       "file": "0xc50f09",
+       "va": "0xd58f09",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x73c",
+       "file": "0xc50f0c",
+       "va": "0xd58f0c",
+       "old_r5": "86",
+       "new": "76"
+      },
+      {
+       "off": "0x73d",
+       "file": "0xc50f0d",
+       "va": "0xd58f0d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x752",
+       "file": "0xc50f22",
+       "va": "0xd58f22",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x753",
+       "file": "0xc50f23",
+       "va": "0xd58f23",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x75e",
+       "file": "0xc50f2e",
+       "va": "0xd58f2e",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x75f",
+       "file": "0xc50f2f",
+       "va": "0xd58f2f",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x77c",
+       "file": "0xc50f4c",
+       "va": "0xd58f4c",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0x77d",
+       "file": "0xc50f4d",
+       "va": "0xd58f4d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x780",
+       "file": "0xc50f50",
+       "va": "0xd58f50",
+       "old_r5": "96",
+       "new": "92"
+      },
+      {
+       "off": "0x784",
+       "file": "0xc50f54",
+       "va": "0xd58f54",
+       "old_r5": "89",
+       "new": "ca"
+      },
+      {
+       "off": "0x785",
+       "file": "0xc50f55",
+       "va": "0xd58f55",
+       "old_r5": "11",
+       "new": "14"
+      },
+      {
+       "off": "0x78c",
+       "file": "0xc50f5c",
+       "va": "0xd58f5c",
+       "old_r5": "21",
+       "new": "cb"
+      },
+      {
+       "off": "0x78d",
+       "file": "0xc50f5d",
+       "va": "0xd58f5d",
+       "old_r5": "15",
+       "new": "27"
+      },
+      {
+       "off": "0x790",
+       "file": "0xc50f60",
+       "va": "0xd58f60",
+       "old_r5": "9b",
+       "new": "97"
+      },
+      {
+       "off": "0x798",
+       "file": "0xc50f68",
+       "va": "0xd58f68",
+       "old_r5": "95",
+       "new": "91"
+      },
+      {
+       "off": "0x79c",
+       "file": "0xc50f6c",
+       "va": "0xd58f6c",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x7a0",
+       "file": "0xc50f70",
+       "va": "0xd58f70",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x7a4",
+       "file": "0xc50f74",
+       "va": "0xd58f74",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x7a8",
+       "file": "0xc50f78",
+       "va": "0xd58f78",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x7b4",
+       "file": "0xc50f84",
+       "va": "0xd58f84",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x7b8",
+       "file": "0xc50f88",
+       "va": "0xd58f88",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x7cc",
+       "file": "0xc50f9c",
+       "va": "0xd58f9c",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x7d4",
+       "file": "0xc50fa4",
+       "va": "0xd58fa4",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x7d8",
+       "file": "0xc50fa8",
+       "va": "0xd58fa8",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x7dc",
+       "file": "0xc50fac",
+       "va": "0xd58fac",
+       "old_r5": "98",
+       "new": "94"
+      },
+      {
+       "off": "0x7f0",
+       "file": "0xc50fc0",
+       "va": "0xd58fc0",
+       "old_r5": "9b",
+       "new": "97"
+      },
+      {
+       "off": "0x81a",
+       "file": "0xc50fea",
+       "va": "0xd58fea",
+       "old_r5": "94",
+       "new": "90"
+      },
+      {
+       "off": "0x836",
+       "file": "0xc51006",
+       "va": "0xd59006",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x83a",
+       "file": "0xc5100a",
+       "va": "0xd5900a",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x844",
+       "file": "0xc51014",
+       "va": "0xd59014",
+       "old_r5": "9b",
+       "new": "97"
+      },
+      {
+       "off": "0x84c",
+       "file": "0xc5101c",
+       "va": "0xd5901c",
+       "old_r5": "95",
+       "new": "91"
+      },
+      {
+       "off": "0x850",
+       "file": "0xc51020",
+       "va": "0xd59020",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x854",
+       "file": "0xc51024",
+       "va": "0xd59024",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x858",
+       "file": "0xc51028",
+       "va": "0xd59028",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x85c",
+       "file": "0xc5102c",
+       "va": "0xd5902c",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x868",
+       "file": "0xc51038",
+       "va": "0xd59038",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x86c",
+       "file": "0xc5103c",
+       "va": "0xd5903c",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x880",
+       "file": "0xc51050",
+       "va": "0xd59050",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x888",
+       "file": "0xc51058",
+       "va": "0xd59058",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x88c",
+       "file": "0xc5105c",
+       "va": "0xd5905c",
+       "old_r5": "9a",
+       "new": "96"
+      },
+      {
+       "off": "0x890",
+       "file": "0xc51060",
+       "va": "0xd59060",
+       "old_r5": "98",
+       "new": "94"
+      },
+      {
+       "off": "0x8a4",
+       "file": "0xc51074",
+       "va": "0xd59074",
+       "old_r5": "9b",
+       "new": "97"
+      },
+      {
+       "off": "0x8ce",
+       "file": "0xc5109e",
+       "va": "0xd5909e",
+       "old_r5": "94",
+       "new": "90"
+      },
+      {
+       "off": "0x8ea",
+       "file": "0xc510ba",
+       "va": "0xd590ba",
+       "old_r5": "08",
+       "new": "06"
+      },
+      {
+       "off": "0x8ee",
+       "file": "0xc510be",
+       "va": "0xd590be",
+       "old_r5": "8d",
+       "new": "8b"
+      },
+      {
+       "off": "0x95e",
+       "file": "0xc5112e",
+       "va": "0xd5912e",
+       "old_r5": "fa",
+       "new": "02"
+      },
+      {
+       "off": "0x9dc",
+       "file": "0xc511ac",
+       "va": "0xd591ac",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0x9dd",
+       "file": "0xc511ad",
+       "va": "0xd591ad",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9e4",
+       "file": "0xc511b4",
+       "va": "0xd591b4",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x9e5",
+       "file": "0xc511b5",
+       "va": "0xd591b5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9ec",
+       "file": "0xc511bc",
+       "va": "0xd591bc",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x9ed",
+       "file": "0xc511bd",
+       "va": "0xd591bd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9f4",
+       "file": "0xc511c4",
+       "va": "0xd591c4",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x9f5",
+       "file": "0xc511c5",
+       "va": "0xd591c5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0x9fc",
+       "file": "0xc511cc",
+       "va": "0xd591cc",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0x9fd",
+       "file": "0xc511cd",
+       "va": "0xd591cd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa00",
+       "file": "0xc511d0",
+       "va": "0xd591d0",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xa01",
+       "file": "0xc511d1",
+       "va": "0xd591d1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa08",
+       "file": "0xc511d8",
+       "va": "0xd591d8",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xa09",
+       "file": "0xc511d9",
+       "va": "0xd591d9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa10",
+       "file": "0xc511e0",
+       "va": "0xd591e0",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xa11",
+       "file": "0xc511e1",
+       "va": "0xd591e1",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa18",
+       "file": "0xc511e8",
+       "va": "0xd591e8",
+       "old_r5": "8d",
+       "new": "7d"
+      },
+      {
+       "off": "0xa19",
+       "file": "0xc511e9",
+       "va": "0xd591e9",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa48",
+       "file": "0xc51218",
+       "va": "0xd59218",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0xa49",
+       "file": "0xc51219",
+       "va": "0xd59219",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xa64",
+       "file": "0xc51234",
+       "va": "0xd59234",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xa65",
+       "file": "0xc51235",
+       "va": "0xd59235",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xa6c",
+       "file": "0xc5123c",
+       "va": "0xd5923c",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xa6d",
+       "file": "0xc5123d",
+       "va": "0xd5923d",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xa7c",
+       "file": "0xc5124c",
+       "va": "0xd5924c",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xa7d",
+       "file": "0xc5124d",
+       "va": "0xd5924d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa84",
+       "file": "0xc51254",
+       "va": "0xd59254",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xa85",
+       "file": "0xc51255",
+       "va": "0xd59255",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa8c",
+       "file": "0xc5125c",
+       "va": "0xd5925c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xa8d",
+       "file": "0xc5125d",
+       "va": "0xd5925d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa94",
+       "file": "0xc51264",
+       "va": "0xd59264",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xa95",
+       "file": "0xc51265",
+       "va": "0xd59265",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xa9c",
+       "file": "0xc5126c",
+       "va": "0xd5926c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xa9d",
+       "file": "0xc5126d",
+       "va": "0xd5926d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xaa0",
+       "file": "0xc51270",
+       "va": "0xd59270",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xaa1",
+       "file": "0xc51271",
+       "va": "0xd59271",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xaa8",
+       "file": "0xc51278",
+       "va": "0xd59278",
+       "old_r5": "8e",
+       "new": "7e"
+      },
+      {
+       "off": "0xaa9",
+       "file": "0xc51279",
+       "va": "0xd59279",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xab0",
+       "file": "0xc51280",
+       "va": "0xd59280",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xab1",
+       "file": "0xc51281",
+       "va": "0xd59281",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xab8",
+       "file": "0xc51288",
+       "va": "0xd59288",
+       "old_r5": "8d",
+       "new": "7d"
+      },
+      {
+       "off": "0xab9",
+       "file": "0xc51289",
+       "va": "0xd59289",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xae8",
+       "file": "0xc512b8",
+       "va": "0xd592b8",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0xae9",
+       "file": "0xc512b9",
+       "va": "0xd592b9",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xb04",
+       "file": "0xc512d4",
+       "va": "0xd592d4",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xb05",
+       "file": "0xc512d5",
+       "va": "0xd592d5",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xb0c",
+       "file": "0xc512dc",
+       "va": "0xd592dc",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xb0d",
+       "file": "0xc512dd",
+       "va": "0xd592dd",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xb1c",
+       "file": "0xc512ec",
+       "va": "0xd592ec",
+       "old_r5": "a0",
+       "new": "90"
+      },
+      {
+       "off": "0xb1d",
+       "file": "0xc512ed",
+       "va": "0xd592ed",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb24",
+       "file": "0xc512f4",
+       "va": "0xd592f4",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xb25",
+       "file": "0xc512f5",
+       "va": "0xd592f5",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb2c",
+       "file": "0xc512fc",
+       "va": "0xd592fc",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xb2d",
+       "file": "0xc512fd",
+       "va": "0xd592fd",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb34",
+       "file": "0xc51304",
+       "va": "0xd59304",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xb35",
+       "file": "0xc51305",
+       "va": "0xd59305",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb3c",
+       "file": "0xc5130c",
+       "va": "0xd5930c",
+       "old_r5": "83",
+       "new": "73"
+      },
+      {
+       "off": "0xb3d",
+       "file": "0xc5130d",
+       "va": "0xd5930d",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb40",
+       "file": "0xc51310",
+       "va": "0xd59310",
+       "old_r5": "a0",
+       "new": "90"
+      },
+      {
+       "off": "0xb41",
+       "file": "0xc51311",
+       "va": "0xd59311",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb44",
+       "file": "0xc51314",
+       "va": "0xd59314",
+       "old_r5": "95",
+       "new": "85"
+      },
+      {
+       "off": "0xb45",
+       "file": "0xc51315",
+       "va": "0xd59315",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb48",
+       "file": "0xc51318",
+       "va": "0xd59318",
+       "old_r5": "a0",
+       "new": "90"
+      },
+      {
+       "off": "0xb49",
+       "file": "0xc51319",
+       "va": "0xd59319",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb50",
+       "file": "0xc51320",
+       "va": "0xd59320",
+       "old_r5": "84",
+       "new": "74"
+      },
+      {
+       "off": "0xb51",
+       "file": "0xc51321",
+       "va": "0xd59321",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb58",
+       "file": "0xc51328",
+       "va": "0xd59328",
+       "old_r5": "9f",
+       "new": "8f"
+      },
+      {
+       "off": "0xb59",
+       "file": "0xc51329",
+       "va": "0xd59329",
+       "old_r5": "0a",
+       "new": "0c"
+      },
+      {
+       "off": "0xb88",
+       "file": "0xc51358",
+       "va": "0xd59358",
+       "old_r5": "48",
+       "new": "40"
+      },
+      {
+       "off": "0xb89",
+       "file": "0xc51359",
+       "va": "0xd59359",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xba4",
+       "file": "0xc51374",
+       "va": "0xd59374",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xba5",
+       "file": "0xc51375",
+       "va": "0xd59375",
+       "old_r5": "05",
+       "new": "06"
+      },
+      {
+       "off": "0xbac",
+       "file": "0xc5137c",
+       "va": "0xd5937c",
+       "old_r5": "42",
+       "new": "3a"
+      },
+      {
+       "off": "0xbad",
+       "file": "0xc5137d",
+       "va": "0xd5937d",
+       "old_r5": "05",
+       "new": "06"
+      }
+     ]
+    }
+   ]
+  },
+  "A7CR_picture_records_ogbb": {
+   "name": "A7CR_picture_records_ogbb",
+   "kind": "file_record_delta",
+   "from_state": "stock",
+   "source_design": "",
+   "note": "R5 old->new delta applied to the A7CR record block; the 9 bytes where A7CR differs from R5 are body RAM pointers (0x948..0x952, three 24-bit pointers) and none of them is changed by the design, so they are preserved.",
+   "sites": [
+    {
+     "record": "L",
+     "file": "0xc4fc18",
+     "va": "0xd57c18",
+     "len": 3000,
+     "a7cr_pointer_bytes": [
+      {
+       "off": "0x948",
+       "a7cr": "30",
+       "r5": "a8"
+      },
+      {
+       "off": "0x949",
+       "a7cr": "14",
+       "r5": "fc"
+      },
+      {
+       "off": "0x94a",
+       "a7cr": "d7",
+       "r5": "d2"
+      },
+      {
+       "off": "0x94c",
+       "a7cr": "c0",
+       "r5": "38"
+      },
+      {
+       "off": "0x94d",
+       "a7cr": "15",
+       "r5": "fe"
+      },
+      {
+       "off": "0x94e",
+       "a7cr": "d7",
+       "r5": "d2"
+      },
+      {
+       "off": "0x950",
+       "a7cr": "50",
+       "r5": "c8"
+      },
+      {
+       "off": "0x951",
+       "a7cr": "17",
+       "r5": "ff"
+      },
+      {
+       "off": "0x952",
+       "a7cr": "d7",
+       "r5": "d2"
+      }
+     ],
+     "delta": [
+      {
+       "off": "0x12",
+       "file": "0xc4fc2a",
+       "va": "0xd57c2a",
+       "old_r5": "16",
+       "new": "06"
+      },
+      {
+       "off": "0x13",
+       "file": "0xc4fc2b",
+       "va": "0xd57c2b",
+       "old_r5": "00",
+       "new": "02"
+      },
+      {
+       "off": "0x96",
+       "file": "0xc4fcae",
+       "va": "0xd57cae",
+       "old_r5": "16",
+       "new": "06"
+      },
+      {
+       "off": "0x97",
+       "file": "0xc4fcaf",
+       "va": "0xd57caf",
+       "old_r5": "00",
+       "new": "02"
+      },
+      {
+       "off": "0x1de",
+       "file": "0xc4fdf6",
+       "va": "0xd57df6",
+       "old_r5": "3b",
+       "new": "3d"
+      },
+      {
+       "off": "0x1e6",
+       "file": "0xc4fdfe",
+       "va": "0xd57dfe",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x1ee",
+       "file": "0xc4fe06",
+       "va": "0xd57e06",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x208",
+       "file": "0xc4fe20",
+       "va": "0xd57e20",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x210",
+       "file": "0xc4fe28",
+       "va": "0xd57e28",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x218",
+       "file": "0xc4fe30",
+       "va": "0xd57e30",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x95e",
+       "file": "0xc50576",
+       "va": "0xd58576",
+       "old_r5": "fa",
+       "new": "f2"
+      },
+      {
+       "off": "0x95f",
+       "file": "0xc50577",
+       "va": "0xd58577",
+       "old_r5": "00",
+       "new": "01"
+      }
+     ]
+    },
+    {
+     "record": "R",
+     "file": "0xc507d0",
+     "va": "0xd587d0",
+     "len": 3000,
+     "a7cr_pointer_bytes": [
+      {
+       "off": "0x948",
+       "a7cr": "30",
+       "r5": "a8"
+      },
+      {
+       "off": "0x949",
+       "a7cr": "14",
+       "r5": "fc"
+      },
+      {
+       "off": "0x94a",
+       "a7cr": "d7",
+       "r5": "d2"
+      },
+      {
+       "off": "0x94c",
+       "a7cr": "c0",
+       "r5": "38"
+      },
+      {
+       "off": "0x94d",
+       "a7cr": "15",
+       "r5": "fe"
+      },
+      {
+       "off": "0x94e",
+       "a7cr": "d7",
+       "r5": "d2"
+      },
+      {
+       "off": "0x950",
+       "a7cr": "50",
+       "r5": "c8"
+      },
+      {
+       "off": "0x951",
+       "a7cr": "17",
+       "r5": "ff"
+      },
+      {
+       "off": "0x952",
+       "a7cr": "d7",
+       "r5": "d2"
+      }
+     ],
+     "delta": [
+      {
+       "off": "0x12",
+       "file": "0xc507e2",
+       "va": "0xd587e2",
+       "old_r5": "16",
+       "new": "06"
+      },
+      {
+       "off": "0x13",
+       "file": "0xc507e3",
+       "va": "0xd587e3",
+       "old_r5": "00",
+       "new": "02"
+      },
+      {
+       "off": "0x96",
+       "file": "0xc50866",
+       "va": "0xd58866",
+       "old_r5": "16",
+       "new": "06"
+      },
+      {
+       "off": "0x97",
+       "file": "0xc50867",
+       "va": "0xd58867",
+       "old_r5": "00",
+       "new": "02"
+      },
+      {
+       "off": "0x1de",
+       "file": "0xc509ae",
+       "va": "0xd589ae",
+       "old_r5": "3b",
+       "new": "3d"
+      },
+      {
+       "off": "0x1e6",
+       "file": "0xc509b6",
+       "va": "0xd589b6",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x1ee",
+       "file": "0xc509be",
+       "va": "0xd589be",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x208",
+       "file": "0xc509d8",
+       "va": "0xd589d8",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x210",
+       "file": "0xc509e0",
+       "va": "0xd589e0",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x218",
+       "file": "0xc509e8",
+       "va": "0xd589e8",
+       "old_r5": "37",
+       "new": "39"
+      },
+      {
+       "off": "0x95e",
+       "file": "0xc5112e",
+       "va": "0xd5912e",
+       "old_r5": "fa",
+       "new": "f2"
+      },
+      {
+       "off": "0x95f",
+       "file": "0xc5112f",
+       "va": "0xd5912f",
+       "old_r5": "00",
+       "new": "01"
+      }
+     ]
+    }
+   ]
+  },
+  "A7CR_C16_vwin": {
+   "name": "A7CR_C16_vwin",
+   "kind": "ram_words",
+   "from_state": "L5 (A7CR_L5_sensor_open_gate applied)",
+   "source_design": "Arcane Lantern vwin_a7r5_v2 (C16/C17) - tested on an A7R V 4.00 body 2026-12-08",
+   "purpose": "full-height fine vertical window: column 11 flags 5, start 73, size 1595, block start 0, half height 33 - places the sensor read exactly on L5\u2019s tables (band row 0, 3188-row stage), no phase-detect fixed-row pattern, no bad bottom rows",
+   "cells_col11_from": {},
+   "sites": [
+    {
+     "va": "0x10fcbd0",
+     "file": "0xff4bd0",
+     "old": "05050500",
+     "new": "05050505",
+     "a7cr_stock": "05050504",
+     "a7cr_post_L5": "05050500",
+     "post_L5_equals_design_old": true
+    },
+    {
+     "va": "0x10fcbe8",
+     "file": "0xff4be8",
+     "old": "dddb4547",
+     "new": "dddb4549",
+     "a7cr_stock": "dddb4547",
+     "a7cr_post_L5": "dddb4547",
+     "post_L5_equals_design_old": true
+    },
+    {
+     "va": "0x10fcc18",
+     "file": "0xff4c18",
+     "old": "4b613d7a",
+     "new": "4b613d3b",
+     "a7cr_stock": "4b613d7a",
+     "a7cr_post_L5": "4b613d7a",
+     "post_L5_equals_design_old": true
+    },
+    {
+     "va": "0x10fcc30",
+     "file": "0xff4c30",
+     "old": "0201040c",
+     "new": "02010406",
+     "a7cr_stock": "0201040c",
+     "a7cr_post_L5": "0201040c",
+     "post_L5_equals_design_old": true
+    },
+    {
+     "va": "0x10fcc60",
+     "file": "0xff4c60",
+     "old": "12121600",
+     "new": "12121621",
+     "a7cr_stock": "1212161c",
+     "a7cr_post_L5": "12121600",
+     "post_L5_equals_design_old": true
+    }
+   ],
+   "guards": [
+    {
+     "name": "header row0 data offsets 8..11 (read modes 10,11 = 0x45)",
+     "va": "0x10fcba0",
+     "file": "0xff4ba0",
+     "len": 4,
+     "bytes": "474b4545"
+    },
+    {
+     "name": "colmap[23..24] = 11,11 (0x880,0x8c0 -> column 11)",
+     "va": "0x10fd4a8",
+     "file": "0xff54a8",
+     "len": 8,
+     "bytes": "0b0000000b000000"
+    },
+    {
+     "name": "read-out row 23 field 7 (post-L5 1641)",
+     "va": "0xedfd28",
+     "file": "0xdd7d28",
+     "len": 2,
+     "bytes": "6906"
+    },
+    {
+     "name": "read-out row 24 field 7 (post-L5 1641)",
+     "va": "0xedfd3a",
+     "file": "0xdd7d3a",
+     "len": 2,
+     "bytes": "6906"
+    },
+    {
+     "name": "register matrix row 2 start word (stream pointer)",
+     "va": "0x10fcbc4",
+     "file": "0xff4bc4",
+     "len": 4,
+     "bytes": "5e6e1f01"
+    },
+    {
+     "name": "register matrix row 3 start word (stream pointer)",
+     "va": "0x10fcbdc",
+     "file": "0xff4bdc",
+     "len": 4,
+     "bytes": "626e1f01"
+    },
+    {
+     "name": "register matrix row 4 start word (stream pointer)",
+     "va": "0x10fcbf4",
+     "file": "0xff4bf4",
+     "len": 4,
+     "bytes": "666e1f01"
+    },
+    {
+     "name": "register matrix row 5 start word (stream pointer)",
+     "va": "0x10fcc0c",
+     "file": "0xff4c0c",
+     "len": 4,
+     "bytes": "6a6e1f01"
+    },
+    {
+     "name": "register matrix row 6 start word (stream pointer)",
+     "va": "0x10fcc24",
+     "file": "0xff4c24",
+     "len": 4,
+     "bytes": "6e6e1f01"
+    },
+    {
+     "name": "register matrix row 7 start word (stream pointer)",
+     "va": "0x10fcc3c",
+     "file": "0xff4c3c",
+     "len": 4,
+     "bytes": "826e1f01"
+    },
+    {
+     "name": "register matrix row 8 start word (stream pointer)",
+     "va": "0x10fcc54",
+     "file": "0xff4c54",
+     "len": 4,
+     "bytes": "8a6e1f01"
+    },
+    {
+     "name": "register matrix row 4 data offsets 8..11 (unchanged by L5)",
+     "va": "0x10fcc00",
+     "file": "0xff4c00",
+     "len": 4,
+     "bytes": "05050400"
+    },
+    {
+     "name": "register matrix row 7 data offsets 8..11 (L5 zeroed the col-11 byte)",
+     "va": "0x10fcc48",
+     "file": "0xff4c48",
+     "len": 4,
+     "bytes": "0f0f0b00"
+    }
+   ],
+   "evidence_level": "A- on R5 (hardware), A- on A7CR: the five words after A7CR\u2019s L5 state are byte-identical to the design old values; guards recomputed from A7CR cpapp"
+  }
+ },
+ "probes": [
+  {
+   "name": "A7CR cpapp identity",
+   "va_note": "read the loaded image build id / a few pages; not a single address"
+  },
+  {
+   "name": "matrix window words (stock)",
+   "reads": [
+    {
+     "va": "0x10fcbd0",
+     "len": 4,
+     "expect": "05050504"
+    },
+    {
+     "va": "0x10fcbe8",
+     "len": 4,
+     "expect": "dddb4547"
+    },
+    {
+     "va": "0x10fcc18",
+     "len": 4,
+     "expect": "4b613d7a"
+    },
+    {
+     "va": "0x10fcc30",
+     "len": 4,
+     "expect": "0201040c"
+    },
+    {
+     "va": "0x10fcc60",
+     "len": 4,
+     "expect": "1212161c"
+    }
+   ]
+  },
+  {
+   "name": "matrix semantic cells (stock)",
+   "reads": [
+    {
+     "va": "0x10fcbd3",
+     "len": 1,
+     "expect": "04"
+    },
+    {
+     "va": "0x10fcc4b",
+     "len": 1,
+     "expect": "05"
+    },
+    {
+     "va": "0x10fcc63",
+     "len": 1,
+     "expect": "1c"
+    }
+   ]
+  },
+  {
+   "name": "driver mode table + column map",
+   "reads": [
+    {
+     "va": "0xdebfa4",
+     "len": 132,
+     "expect": "33 u32 mode ids, idx23=0x880 idx24=0x8c0"
+    },
+    {
+     "va": "0x10fd4a8",
+     "len": 8,
+     "expect": "0b000000 0b000000"
+    }
+   ]
+  },
+  {
+   "name": "read-out table rows 23/24",
+   "reads": [
+    {
+     "va": "0xedfd1a",
+     "len": 18,
+     "expect": "0800 0a00 4200 0c00 e803 0000 0000 7105 7105"
+    },
+    {
+     "va": "0xedfd2c",
+     "len": 18,
+     "expect": "same"
+    }
+   ]
+  },
+  {
+   "name": "geometry rows for 0x880/0x8c0",
+   "reads": [
+    {
+     "va": "0xd9bb4c",
+     "len": 12,
+     "expect": "8008000001010300f901fa00"
+    },
+    {
+     "va": "0xd9bb58",
+     "len": 12,
+     "expect": "c008000001010300f901fa00"
+    }
+   ]
+  },
+  {
+   "name": "picture record L/R heads",
+   "reads": [
+    {
+     "va": "0xd57c18",
+     "len": 16,
+     "expect": "00000000700a900a08000c00680a840a"
+    },
+    {
+     "va": "0xd587d0",
+     "len": 16,
+     "expect": "e0070000f00a900ae0070c00c40a840a"
+    }
+   ]
+  }
+ ],
+ "open_questions": [
+  {
+   "id": "O0",
+   "what": "A7CR drive-parameter record chain constants: IMAGER global (CP RAM), CTRL_DRVPARAM offset, REC size - needed to find the stored RAM records",
+   "known": "A7C II 2.01 IMAGER 0x18aeb8c / CTRL_DRVPARAM 0x684 / REC 0x170; A7R V 4.00 0x1774e9c / 0x690 / 0x160; A7 IV 0x12b9ce0 / 0x684 / 0x15c",
+   "how_to_close": [
+    "function-level masked matching of the A7C II constructor block (0x98bd74-0x98beb8) and IMAGER getter (0x989d4a) against A7CR cpapp; then verify read-only on the camera",
+    "or run the A7CR control-object init in Unicorn and read the chain exactly like readtool/readcheck.c does"
+   ],
+   "evidence_level": "C"
+  },
+  {
+   "id": "O1",
+   "what": "A7CR stored drive-parameter records (0x160/0x170-byte RAM records) and their RAM base: needed for the 27/32 vertical sampling ratio and the other L5 stored-record writes.",
+   "why_it_matters": "without them the Lrc keeps the stock 2/1 ratio and the open gate picture fit is wrong; test0/test5 do not need them",
+   "how_to_close": [
+    "(a) find the A7CR drive-parameter calculator by function-level anchoring from the A7C II 2.01 calculator (VA 0x39c468) and run emu_drvparam.py ported with A7CR CONSTS (init/calc/cfg_off/pobj_off/rec); table map addresses already known: IDS/0xce3fa4, CROP/0xce4028, S0/0xdd6fe2, S1/0xdd74c8, LC/0xdd79ae, RO/0xdd7b7c; record base still unknown",
+    "(b) on the camera, read-only: follow the drive-parameter pointer chain and dump the 352/368-byte records of modes 0x880/0x8c0 (NTSC and PAL); compare with R5 design expected values"
+   ]
+  },
+  {
+   "id": "O2",
+   "what": "does A7CR\u2019s movie mode actually select drive modes 0x880/0x8c0 (indices 23/24)?",
+   "evidence": "IDS and COLMAP of A7CR are R5\u2019s data: 0x880/0x8c0 at indices 23/24, both mapped to column 11, and their sensor tables are byte-identical to the R5 4K FF tables (4752x2672 stage). Strong inference, not emulated.",
+   "how_to_close": "run the A7CR record selector (like emu_record_selector.py, A7CR selector address needed - function anchored from A7C II 0x2731f8) and/or on the camera confirm the picture-record pair at VA 0xd57c18/0xd587d0 is in use in FF 4K"
+  },
+  {
+   "id": "O3",
+   "what": "whether sensor mode 0x45 really delivers 3168 binned rows on an A7CR (same sensor as A7R V where it was shown on hardware).",
+   "how_to_close": "test0_sensor_band (this file) on the camera, in Movie FF XAVC HS/S 4K 24p/25p"
+  },
+  {
+   "id": "O4",
+   "what": "exact nature of the 9 body pointer bytes in the picture-record blocks (0x948..0x952, three 24-bit values: A7CR 0xd71430/0xd715c0/0xd71750 vs R5 0xd2fca8/0xd2fe38/0xd2ffc8)",
+   "how_to_close": "not needed for the patch (design does not touch them); worth decoding if the record is ever rebuilt from scratch"
+  }
+ ],
+ "evidence_levels": {
+  "A": "measured/direct in our files + upstream hardware-verified",
+  "B": "inferred from upstream design + file-verified structures",
+  "C": "inferred only"
+ },
+ "record_chain_constants": {
+  "purpose": "to find the RAM drive-parameter records (stored record writes: readout length in test0, vertical sampling ratio 27/32 and 19 fields in L5)",
+  "known_builds": {
+   "a7iv_602": {
+    "IMAGER": "0x12b9ce0",
+    "CTRL_DRVPARAM": "0x684",
+    "REC": "0x15c"
+   },
+   "a7c2_201": {
+    "IMAGER": "0x18aeb8c",
+    "CTRL_DRVPARAM": "0x684",
+    "REC": "0x170",
+    "getter": "0x989d4a"
+   },
+   "a7r5_400": {
+    "IMAGER": "0x1774e9c",
+    "CTRL_DRVPARAM": "0x690",
+    "REC": "0x160",
+    "getter": "0x95cacc"
+   }
+  },
+  "chain": [
+   "u32 p = *(u32*)IMAGER                  # control object pointer",
+   "u32 obj = *(u32*)(p + CTRL_DRVPARAM)   # drive-parameter object pointer",
+   "count = *(u32*)(obj+4); ids = *(u32*)(obj+8); base = *(u32*)(obj+0x10)",
+   "record(mode) = base + index(mode)*REC   # index = position of the u32 mode id in ids[]"
+  ],
+  "a7cr_status": "NOT determined (O0). The A7CR build is A7C-II-code based, so the A7C II values are the prime candidates, but they must be verified by function-level anchoring or by emulating the A7CR control-object init.",
+  "a7cr_getter_candidates_by_pattern_scan": [
+   {
+    "getter": "0x9d7086",
+    "returns": "0x18ce8bc"
+   },
+   {
+    "getter": "0x9e07a8",
+    "returns": "0x18cea3c"
+   }
+  ],
+  "evidence_level": "C (inferred from the other builds; not verified on A7CR)"
+ }
+}

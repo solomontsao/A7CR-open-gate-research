@@ -38,8 +38,8 @@ def ranges(secs, names):
 def in_ranges(v, rs):
     return any(a <= v < b for a, b in rs)
 
-RS = r"C:/Users/Solomon/WorkBuddy/spaces/2026_12_10_12-30-01/work/fw/mod/a7rv_appFw.so"
-CR = r"C:/Users/Solomon/WorkBuddy/spaces/2026_12_10_12-30-01/work/fw/mod/a7cr_appFw.so"
+RS = r"work/fw/mod/a7rv_appFw.so"
+CR = r"work/fw/mod/a7cr_appFw.so"
 
 rd, rsecs = load_elf(RS)
 cd, csecs = load_elf(CR)

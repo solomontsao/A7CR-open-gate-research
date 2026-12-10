@@ -1,7 +1,7 @@
 {
  "schema": "open-gate/a7cr-g0-variants-expected/v1",
  "generated": "2026-12-10T19:07:47+0800",
- "generator": "open-gate/work/live-g0/variants/scripts/build_patch_suggestions.py",
+ "generator": "the 2026-12-10 research-run script (not published); this file is its frozen output",
  "camera": "Sony A7CR (ILCE-7CR) 2.01",
  "what": "Expected 0x170-byte stored drive-parameter records for G0 (read-only) at CP VA 0x25DDF3C (idx23, mode 0x880) and 0x25DE0AC (idx24, mode 0x8c0). The addresses are static values from the constructor caller; the host must read the records base through the chain and add index*0x170.",
  "record_size": 368,
@@ -187,7 +187,7 @@
    }
   }
  },
- "how_to_run": "python3 open-gate/work/live-g0/variants/scripts/match_g0_records.py --parsed <G0 parsed.json> [--selftest to check the matcher offline]",
+ "how_to_run": "the 2026-12-10 research-run matcher (not published); this file is the frozen expectation set the matcher used",
  "evidence": {
   "variant model": "A-/B (see variants/README.md); whole record bytes are B until the G0 read-back"
  },
@@ -201,5 +201,7 @@
    ],
    "0x8c0": []
   }
- }
+ },
+ "spdx": "GPL-3.0-only",
+ "credit": "Derived from Arcane Lantern open-gate work, Copyright (C) 2026 Arcane Lantern, https://github.com/ArcaneLantern; A7CR derivation in this repository (2026-12-10)."
 }

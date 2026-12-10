@@ -4,7 +4,7 @@
  "build": "a7cr_201",
  "record_size": 368,
  "generated": "2026-12-10T19:07:44+0800",
- "generator": "open-gate/work/live-g0/variants/scripts/build_variants.py",
+ "generator": "the 2026-12-10 research-run script (not published); this file is its frozen output",
  "licence": "SPDX-License-Identifier: GPL-3.0-only; derived from Arcane Lantern's work (Copyright (C) 2026 Arcane Lantern, https://github.com/ArcaneLantern), NOTICE applies",
  "sources": {
   "cpapp-b.bin": {
@@ -13,19 +13,22 @@
    "sha256": "2160603247968bb1e620c06f1448bf56fea6e37cb077c780a99b83082c416d67"
   },
   "fhband_a7cr_candidate_v2": {
-   "path": "open-gate/designs/fhband_a7cr_candidate_v2.json",
-   "bytes": 4082,
-   "sha256": "1ca5f7219078e20f39dc3cc63b9c770e981ed26118ccb03fb57d1c090a3b5c9b"
+   "path": "designs/fhband_a7cr_candidate_v2.json",
+   "bytes": 17952,
+   "sha256": "633c310b3671e436a36333cbda6ec290d4c68ac150bc347667900021b16ad553",
+   "as_of": "2026-12-10 publication"
   },
   "ogbb_a7cr_candidate_v1": {
-   "path": "open-gate/designs/ogbb_a7cr_candidate_v1.json",
-   "bytes": 15347,
-   "sha256": "9afce89e1454f93deb3d76642073431b697bfa61920920117b989d1f99288833"
+   "path": "designs/ogbb_a7cr_candidate_v1.json",
+   "bytes": 40297,
+   "sha256": "88e3480e69530539ed56457ecb2fd3290502e46a078cb1d728800e701296d2f3",
+   "as_of": "2026-12-10 publication"
   },
   "ogsq_a7cr_candidate_v1": {
-   "path": "open-gate/designs/ogsq_a7cr_candidate_v1.json",
-   "bytes": 160682,
-   "sha256": "7679ef7193f47c21a683db0219a14db7c07c8e7645d3496d0faae8449cf71ee5"
+   "path": "designs/ogsq_a7cr_candidate_v1.json",
+   "bytes": 186348,
+   "sha256": "52080fa1769ddd234540af55a280d069edf202e117e66f13f3508d3e3043e62e",
+   "as_of": "2026-12-10 publication"
   }
  },
  "selector": {
@@ -2415,7 +2418,7 @@
  },
  "cross_checks": {
   "ntsc_reproduces_root_record_deltas": {
-   "source": "open-gate/work/root/record_deltas.json",
+   "source": "tools/offline/data/record_deltas.json",
    "checks": {
     "fhband_a7cr_candidate_v2/0x880": {
      "stock_equal": true,
@@ -3060,5 +3063,7 @@
    "any other combination = do not write: report UNKNOWN (another firmware state, a different design, or the emulation is wrong) - the script scripts/match_g0_records.py does this classification"
   ],
   "requires": "G0 parsed evidence: the 0x170-byte blobs for CP VA 0x25DDF3C and 0x25DE0AC (records base read from the chain, not the static value)"
- }
+ },
+ "spdx": "GPL-3.0-only",
+ "credit": "Derived from Arcane Lantern open-gate work, Copyright (C) 2026 Arcane Lantern, https://github.com/ArcaneLantern; A7CR derivation in this repository (2026-12-10)."
 }

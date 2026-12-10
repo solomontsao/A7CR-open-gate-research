@@ -2,7 +2,7 @@
 
 **评估对象**：GitHub 仓库 `ArcaneLantern/a7cii-open-gate-test`（A7C II 固件 2.01 的 open-gate 内存补丁套件）
 **目标机型**：Sony A7CR（ILCE-7CR），固件 Ver. 2.01
-**本地证据**：`C:/Users/Solomon/Downloads/BODYDATA A7CR.DAT`（1,140,252,120 字节）
+**本地证据**：`BODYDATA A7CR 固件（从官方更新包提取；路径因环境而异，本仓库不含固件）`（1,140,252,120 字节）
 **评估日期**：2026-12-10
 **方法**：4 路并行研究（仓库机制 / 固件与接口差异 / 移植障碍 / 风险合规）+ 关键结论交叉验证；对固件容器做本地只读解析
 

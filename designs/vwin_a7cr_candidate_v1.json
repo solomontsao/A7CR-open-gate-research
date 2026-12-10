@@ -7,7 +7,7 @@
  "artifact": "cpapp-b.bin, RAM only",
  "spdx": "GPL-3.0-only",
  "credit": "Ported from ArcaneLantern/a7rv-open-gate-test vwin_a7r5_v2 (GPL-3.0-only, Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>); A7CR addresses derived here.",
- "status": "BLOCKED ON CAMERA VALIDATION: its dependency (an A7CR L5 candidate) now exists as designs/ogsq_a7cr_candidate_v1.json, and the vwin old values are the POST-L5 state (upstream: the from-state is L5's, not stock). Do not apply to a stock A7CR; the L5 state must be established first and verified on the camera.",
+ "status": "OFFLINE-DERIVED CANDIDATE, blocked on its L5 dependency. The A7CR L5 candidate exists as designs/ogsq_a7cr_candidate_v1.json (offline only); apply C16 only after L5 has been confirmed on a camera. Its guards must be recomputed from the post-L5 state. Never written to a camera.",
  "on_top_of": "L5/L6 (A7CR, not derived)",
  "sites": [
   {
@@ -85,5 +85,6 @@
   "readout_guards": "R5 guards 0xea5574 / 0xea5586 map to A7CR read-out rows at file 0xdd7d28 / 0xdd7d3a, VA 0xEDFD28 / 0xEDFD3A (VA = file_off + 0x108000); expected bytes after L5 are 69066906 (verifier/emulator)",
   "evidence": "ArcaneLantern a7rv-open-gate-test vwin_a7r5_v2.json (on_top_of L5), tests/test_vwin_a7rv.py (from-state is L5's, not stock; C16 on stock refused); verifier re-check 2026-12-10"
  },
- "published_as": "offline research candidate; NOT to be applied to a camera before the gates in docs/12"
+ "published_as": "offline research candidate; read docs/10_open_gate_port_status.md section 7 for the write-plan gates and the rollback rule (RAM-only: a cold boot / battery pull discards it) before any camera write",
+ "generated_by": "2026-12-10 A7CR research run: upstream vwin_a7r5_v2 semantics + sensor candidate A7CR_C16_vwin.json; see designs/README.md and tools/offline/data/designs_from_sensor/"
 }

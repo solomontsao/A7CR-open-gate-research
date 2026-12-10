@@ -5965,5 +5965,8 @@
   "fhband_a7cr_candidate_v2": [],
   "ogbb_a7cr_candidate_v1": [],
   "ogsq_a7cr_candidate_v1": []
- }
+ },
+ "spdx": "GPL-3.0-only",
+ "licence": "GPL-3.0-only + NOTICE",
+ "credit": "Derived from Arcane Lantern open-gate work, Copyright (C) 2026 Arcane Lantern, https://github.com/ArcaneLantern; A7CR derivation in this repository (2026-12-10)."
 }

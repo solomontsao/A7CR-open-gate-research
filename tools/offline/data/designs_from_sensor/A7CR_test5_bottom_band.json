@@ -1,0 +1,311 @@
+{
+ "name": "A7CR_test5_bottom_band",
+ "kind": "file_patches",
+ "from_state": "stock",
+ "sites": [
+  {
+   "source_r5_addr": "0xd58490",
+   "source_note": "geometry table (12-byte rows by mode id): band row 250 -> 2 in the rows of 0x880, 0x8c0",
+   "file": "0xc93b4c",
+   "va": "0xd9bb4c",
+   "len": 24,
+   "old": "8008000001010300f901fa00c008000001010300f901fa00",
+   "new": "8008000001010300f9010200c008000001010300f9010200",
+   "byte_sites": [
+    {
+     "file": "0xc93b56",
+     "va": "0xd9bb56",
+     "old": "fa",
+     "new": "02"
+    },
+    {
+     "file": "0xc93b62",
+     "va": "0xd9bb62",
+     "old": "fa",
+     "new": "02"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0xdb393c",
+   "source_note": "crop table 0xdb3770, rows of indices 23-24 (0x880, 0x8c0): field 3 248 -> 0, field 9 5 -> 4",
+   "file": "0xce41f4",
+   "va": "0xdec1f4",
+   "len": 40,
+   "old": "040000000a00f800000000000000000031000500040000000a00f800000000000000000031000500",
+   "new": "040000000a000000000000000000000031000400040000000a000000000000000000000031000400",
+   "byte_sites": [
+    {
+     "file": "0xce41fa",
+     "va": "0xdec1fa",
+     "old": "f8",
+     "new": "00"
+    },
+    {
+     "file": "0xce4206",
+     "va": "0xdec206",
+     "old": "05",
+     "new": "04"
+    },
+    {
+     "file": "0xce420e",
+     "va": "0xdec20e",
+     "old": "f8",
+     "new": "00"
+    },
+    {
+     "file": "0xce421a",
+     "va": "0xdec21a",
+     "old": "05",
+     "new": "04"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0xea4a30",
+   "source_note": "stream-0 window table 0xea46c6, rows of indices 23-24 (0x880, 0x8c0): field 13 2672 -> 3168",
+   "file": "0xdd734c",
+   "va": "0xedf34c",
+   "len": 76,
+   "old": "0000080010000600901206000c000000000006000a0002000a00700a0a0000000000000000000000080010000600901206000c000000000006000a0002000a00700a0a000000000000000000",
+   "new": "0000080010000600901206000c000000000006000a0002000a00600c0a0000000000000000000000080010000600901206000c000000000006000a0002000a00600c0a000000000000000000",
+   "byte_sites": [
+    {
+     "file": "0xdd7366",
+     "va": "0xedf366",
+     "old": "70",
+     "new": "60"
+    },
+    {
+     "file": "0xdd7367",
+     "va": "0xedf367",
+     "old": "0a",
+     "new": "0c"
+    },
+    {
+     "file": "0xdd738c",
+     "va": "0xedf38c",
+     "old": "70",
+     "new": "60"
+    },
+    {
+     "file": "0xdd738d",
+     "va": "0xedf38d",
+     "old": "0a",
+     "new": "0c"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0xea4fae",
+   "source_note": "stream-1 (phase detect) table 0xea4c44, rows of indices 23-24 (0x880, 0x8c0): field 13 55 -> 57, field 15 77 -> 75",
+   "file": "0xdd7832",
+   "va": "0xedf832",
+   "len": 76,
+   "old": "0000080068000000ec1104006000000000001a00040000000000370000004d000000000000000000080068000000ec1104006000000000001a00040000000000370000004d00000000000000",
+   "new": "0000080068000000ec1104006000000000001a00040000000000390000004b000000000000000000080068000000ec1104006000000000001a00040000000000390000004b00000000000000",
+   "byte_sites": [
+    {
+     "file": "0xdd784c",
+     "va": "0xedf84c",
+     "old": "37",
+     "new": "39"
+    },
+    {
+     "file": "0xdd7850",
+     "va": "0xedf850",
+     "old": "4d",
+     "new": "4b"
+    },
+    {
+     "file": "0xdd7872",
+     "va": "0xedf872",
+     "old": "37",
+     "new": "39"
+    },
+    {
+     "file": "0xdd7876",
+     "va": "0xedf876",
+     "old": "4d",
+     "new": "4b"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0xea5304",
+   "source_note": "LC table 0xea51c2, rows of indices 23-24 (0x880, 0x8c0): field 4 574 -> 78, field 6 626 -> 536",
+   "file": "0xdd7af0",
+   "va": "0xedfaf0",
+   "len": 28,
+   "old": "08000202ffff32003e02e200720208000202ffff32003e02e2007202",
+   "new": "08000202ffff32004e00e200180208000202ffff32004e00e2001802",
+   "byte_sites": [
+    {
+     "file": "0xdd7af8",
+     "va": "0xedfaf8",
+     "old": "3e",
+     "new": "4e"
+    },
+    {
+     "file": "0xdd7af9",
+     "va": "0xedfaf9",
+     "old": "02",
+     "new": "00"
+    },
+    {
+     "file": "0xdd7afc",
+     "va": "0xedfafc",
+     "old": "72",
+     "new": "18"
+    },
+    {
+     "file": "0xdd7b06",
+     "va": "0xedfb06",
+     "old": "3e",
+     "new": "4e"
+    },
+    {
+     "file": "0xdd7b07",
+     "va": "0xedfb07",
+     "old": "02",
+     "new": "00"
+    },
+    {
+     "file": "0xdd7b0a",
+     "va": "0xedfb0a",
+     "old": "72",
+     "new": "18"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0xea5566",
+   "source_note": "read-out table 0xea53c8, rows of indices 23-24 (0x880, 0x8c0): field 7 1393 -> 1641, field 8 1393 -> 1641",
+   "file": "0xdd7d1a",
+   "va": "0xedfd1a",
+   "len": 36,
+   "old": "08000a0042000c00e803000000007105710508000a0042000c00e8030000000071057105",
+   "new": "08000a0042000c00e803000000006906690608000a0042000c00e8030000000069066906",
+   "byte_sites": [
+    {
+     "file": "0xdd7d28",
+     "va": "0xedfd28",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "file": "0xdd7d29",
+     "va": "0xedfd29",
+     "old": "05",
+     "new": "06"
+    },
+    {
+     "file": "0xdd7d2a",
+     "va": "0xedfd2a",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "file": "0xdd7d2b",
+     "va": "0xedfd2b",
+     "old": "05",
+     "new": "06"
+    },
+    {
+     "file": "0xdd7d3a",
+     "va": "0xedfd3a",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "file": "0xdd7d3b",
+     "va": "0xedfd3b",
+     "old": "05",
+     "new": "06"
+    },
+    {
+     "file": "0xdd7d3c",
+     "va": "0xedfd3c",
+     "old": "71",
+     "new": "69"
+    },
+    {
+     "file": "0xdd7d3d",
+     "va": "0xedfd3d",
+     "old": "05",
+     "new": "06"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0x11024f3",
+   "source_note": "register matrix row 2 (shadow +0x10), column 11 (sensor mode 0x45, used by the two FF 4K modes only): 4 -> 0 (window flags (bit 2 = block window in use); 0 in every stock column that reads the full height)",
+   "file": "0xff4bd3",
+   "va": "0x10fcbd3",
+   "len": 1,
+   "old": "04",
+   "new": "00",
+   "byte_sites": [
+    {
+     "file": "0xff4bd3",
+     "va": "0x10fcbd3",
+     "old": "04",
+     "new": "00"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0x110256b",
+   "source_note": "register matrix row 7 (shadow +0x34), column 11 (sensor mode 0x45, used by the two FF 4K modes only): 5 -> 0 (window start block; 0 in every stock column that reads the full height)",
+   "file": "0xff4c4b",
+   "va": "0x10fcc4b",
+   "len": 1,
+   "old": "05",
+   "new": "00",
+   "byte_sites": [
+    {
+     "file": "0xff4c4b",
+     "va": "0x10fcc4b",
+     "old": "05",
+     "new": "00"
+    }
+   ],
+   "old_verified": true
+  },
+  {
+   "source_r5_addr": "0x1102583",
+   "source_note": "register matrix row 8 (shadow +0x3c), column 11 (sensor mode 0x45, used by the two FF 4K modes only): 28 -> 0 (window half-height n; 0 in every stock column that reads the full height)",
+   "file": "0xff4c63",
+   "va": "0x10fcc63",
+   "len": 1,
+   "old": "1c",
+   "new": "00",
+   "byte_sites": [
+    {
+     "file": "0xff4c63",
+     "va": "0x10fcc63",
+     "old": "1c",
+     "new": "00"
+    }
+   ],
+   "old_verified": true
+  }
+ ],
+ "extra": {
+  "record_delta_from_design": "ogbb_a7r5_v1",
+  "purpose": "diagnostic: full-height sensor + tables, stock-size (2692-row) first stage taken from active row 496 of the full-height frame; everything after stock.",
+  "expected_on_camera": {
+   "rows_arrive": "A) normal 16:9 picture framed ~9% lower than stock, no band, no restart",
+   "rows_do_not_arrive": "B) purple/black band at the bottom (~18% of height) and/or restart (what A1/A1 II did)"
+  },
+  "evidence_level": "B+: 9 table spans verified byte-exact in A7CR (same old bytes as R5); the 2 picture-record blocks differ from R5 only in 9 pointer bytes, and the design changes 12 bytes elsewhere -> delta port is byte-exact by construction; the record semantics itself (stage 2692 rows from active row 496) is A7CR-inferred, not emulated",
+  "source_design": "Arcane Lantern ogbb_a7r5_v1 (A7R V 4.00)"
+ }
+}

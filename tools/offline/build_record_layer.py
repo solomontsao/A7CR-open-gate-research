@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-only
+# Derived work: GPL-3.0-only + NOTICE; credit Arcane Lantern <https://github.com/ArcaneLantern> and the NOTICE contributors.
 # Build the A7CR sensor-layer candidate designs (test0/test5/L5) from
-#  - the sensor candidates (open-gate/work/sensor/candidates.json, ported from Arcane Lantern designs)
+#  - the sensor candidates (tools/offline/data/sensor_candidates.json, ported from Arcane Lantern designs)
 #  - the picture-record deltas (R5 -> A7CR applied in this session)
 #  - the stored drive-parameter record deltas computed with the adapted emu_drvparam (A7CR constants derived this session)
 # Offline only; nothing here is written to a camera.
 import importlib.util
 import json
+import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 BASE = 0x108000
-IMG = (ROOT / "analysis/a7cr_tar/cpapp-b.bin").read_bytes()
+IMG = Path(os.environ.get("A7CR_CPAPP", ROOT / "analysis/a7cr_tar/cpapp-b.bin")).read_bytes()
 REC_BASE = 0x25DBE2C      # records array base (from the A7CR constructor caller: movt r3,#0x25d / movw r3,#0xbe2c)
 REC = 0x170
 IDX = {0x880: 23, 0x8C0: 24}
@@ -23,7 +25,7 @@ spec.loader.exec_module(emu)
 
 
 def design_sites(name):
-    d = json.loads((HERE / "designs_from_sensor" / (name + ".json")).read_text())
+    d = json.loads((HERE / "data/designs_from_sensor" / (name + ".json")).read_text())
     out = []
     for p in d.get("sites") or d.get("patches") or []:
         if not (p.get("old") and p.get("new")):
@@ -36,7 +38,7 @@ def design_sites(name):
 
 def picture_record_patches(name):
     """Apply a picture-record delta (R5 offsets/values) to the A7CR stock record bytes; return per-byte patches."""
-    d = json.loads((HERE / "designs_from_sensor" / (name + ".json")).read_text())
+    d = json.loads((HERE / "data/designs_from_sensor" / (name + ".json")).read_text())
     patches, mism = [], []
     for site in d["sites"]:
         base_va = int(site["va"], 16)
@@ -98,7 +100,7 @@ def main():
                                     "stored_records": recs, "stored_record_extra": extra}
         out["picture_record_mismatches"][out_name] = mism
 
-    p = ROOT / "open-gate/work/root/record_deltas.json"
+    p = HERE / "data/record_deltas.json"
     p.write_text(json.dumps(out, indent=1))
     print("wrote", p)
     for name, d in out["designs"].items():

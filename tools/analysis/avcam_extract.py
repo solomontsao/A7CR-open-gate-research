@@ -1,13 +1,13 @@
 import sys, struct, mmap, hashlib, os
-sys.path.insert(0, r"C:/Users/Solomon/WorkBuddy/spaces/2026_12_10_12-30-01/work/fw")
+sys.path.insert(0, r"work/fw")
 from fat12 import Fat12
 FO = 1253888
 PACKS = {
- 'a7cr': (r"C:/Users/Solomon/WorkBuddy/spaces/2026_12_10_12-30-01/work/fw/a7cr_2.01.FDAT.plain", 799454720, 32755712),
- 'a7c2': (r"C:/Users/Solomon/WorkBuddy/spaces/2026_12_10_12-30-01/work/fw/a7c2.FDAT.plain", 799411712, 32752640),
- 'a7rv': (r"C:/Users/Solomon/WorkBuddy/spaces/2026_12_10_12-30-01/work/fw/a7rv_4.00.FDAT.plain", 440411136, 31803392),
+ 'a7cr': (r"work/fw/a7cr_2.01.FDAT.plain", 799454720, 32755712),
+ 'a7c2': (r"work/fw/a7c2.FDAT.plain", 799411712, 32752640),
+ 'a7rv': (r"work/fw/a7rv_4.00.FDAT.plain", 440411136, 31803392),
 }
-OUT = r"C:/Users/Solomon/WorkBuddy/spaces/2026_12_10_12-30-01/work/fw/mod"
+OUT = r"work/fw/mod"
 for tag,(p,off,sz) in PACKS.items():
     f=open(p,'rb'); mm=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
     fs=Fat12(mm, FO+off, sz)

@@ -13,9 +13,25 @@ official Sony update packages as described in docs/01):
 - optionally the extracted av-cam.bin / libmpr.so for the encoder/container
   side computations
 
-The scripts in this snapshot use the workspace paths of the research run
-(analysis/a7cr_tar/cpapp-b.bin etc. and open-gate/work/root/...). Adjust the
-paths at the top of each script to your layout.
+Published layout: the input JSONs used by the builders are in data/ (the
+record deltas, the NTSC/PAL variant model, the sensor-layer candidate inputs in
+data/designs_from_sensor/ and the sensor candidate table in
+data/sensor_candidates.json). The firmware image is not included: point the
+scripts at your own cpapp-b.bin with
+
+    export A7CR_CPAPP=/path/to/cpapp-b.bin
+    export A7C2_CPAPP=/path/to/a7c2/cpapp-b.bin   (optional, cross-checks)
+
+The builders write their candidate design JSONs to designs/; if you run them on
+the published tree, back up designs/ first (the published files also carry the
+publication metadata fields). build_designs.py reads data/record_deltas.json and
+data/designs_from_sensor/; build_record_layer.py needs the firmware image for
+the stock-record verification.
+
+The scripts were written for the 2026-12-10 research run; a few of them take
+paths from the workspace era, so the ones documented below as reproducible
+(gen_outsz2560_a7cr.py, verify_file_design.py, build_designs.py,
+build_record_layer.py) are the ones updated for the published layout.
 
 | Script | Purpose |
 |---|---|

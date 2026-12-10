@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-only
+# Derived work: GPL-3.0-only + NOTICE; credit Arcane Lantern <https://github.com/ArcaneLantern> and the NOTICE contributors.
 # Compare drive-parameter records: stock vs a design's file patches (adapted emu_drvparam;
 # upstream tool by Arcane Lantern GPL-3.0-only, A7CR constants derived this session). Offline only.
 import importlib.util

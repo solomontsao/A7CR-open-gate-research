@@ -19,3 +19,10 @@ __pycache__/
 evidence/
 g0_evidence/
 *.command
+
+# firmware / key material and local analysis artefacts
+*.FDAT
+*.key
+*.pem
+.DS_Store
+analysis/

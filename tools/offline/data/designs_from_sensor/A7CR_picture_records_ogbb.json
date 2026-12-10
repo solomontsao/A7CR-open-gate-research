@@ -1,0 +1,287 @@
+{
+ "name": "A7CR_picture_records_ogbb",
+ "kind": "file_record_delta",
+ "from_state": "stock",
+ "source_design": "",
+ "note": "R5 old->new delta applied to the A7CR record block; the 9 bytes where A7CR differs from R5 are body RAM pointers (0x948..0x952, three 24-bit pointers) and none of them is changed by the design, so they are preserved.",
+ "sites": [
+  {
+   "record": "L",
+   "file": "0xc4fc18",
+   "va": "0xd57c18",
+   "len": 3000,
+   "a7cr_pointer_bytes": [
+    {
+     "off": "0x948",
+     "a7cr": "30",
+     "r5": "a8"
+    },
+    {
+     "off": "0x949",
+     "a7cr": "14",
+     "r5": "fc"
+    },
+    {
+     "off": "0x94a",
+     "a7cr": "d7",
+     "r5": "d2"
+    },
+    {
+     "off": "0x94c",
+     "a7cr": "c0",
+     "r5": "38"
+    },
+    {
+     "off": "0x94d",
+     "a7cr": "15",
+     "r5": "fe"
+    },
+    {
+     "off": "0x94e",
+     "a7cr": "d7",
+     "r5": "d2"
+    },
+    {
+     "off": "0x950",
+     "a7cr": "50",
+     "r5": "c8"
+    },
+    {
+     "off": "0x951",
+     "a7cr": "17",
+     "r5": "ff"
+    },
+    {
+     "off": "0x952",
+     "a7cr": "d7",
+     "r5": "d2"
+    }
+   ],
+   "delta": [
+    {
+     "off": "0x12",
+     "file": "0xc4fc2a",
+     "va": "0xd57c2a",
+     "old_r5": "16",
+     "new": "06"
+    },
+    {
+     "off": "0x13",
+     "file": "0xc4fc2b",
+     "va": "0xd57c2b",
+     "old_r5": "00",
+     "new": "02"
+    },
+    {
+     "off": "0x96",
+     "file": "0xc4fcae",
+     "va": "0xd57cae",
+     "old_r5": "16",
+     "new": "06"
+    },
+    {
+     "off": "0x97",
+     "file": "0xc4fcaf",
+     "va": "0xd57caf",
+     "old_r5": "00",
+     "new": "02"
+    },
+    {
+     "off": "0x1de",
+     "file": "0xc4fdf6",
+     "va": "0xd57df6",
+     "old_r5": "3b",
+     "new": "3d"
+    },
+    {
+     "off": "0x1e6",
+     "file": "0xc4fdfe",
+     "va": "0xd57dfe",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x1ee",
+     "file": "0xc4fe06",
+     "va": "0xd57e06",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x208",
+     "file": "0xc4fe20",
+     "va": "0xd57e20",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x210",
+     "file": "0xc4fe28",
+     "va": "0xd57e28",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x218",
+     "file": "0xc4fe30",
+     "va": "0xd57e30",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x95e",
+     "file": "0xc50576",
+     "va": "0xd58576",
+     "old_r5": "fa",
+     "new": "f2"
+    },
+    {
+     "off": "0x95f",
+     "file": "0xc50577",
+     "va": "0xd58577",
+     "old_r5": "00",
+     "new": "01"
+    }
+   ]
+  },
+  {
+   "record": "R",
+   "file": "0xc507d0",
+   "va": "0xd587d0",
+   "len": 3000,
+   "a7cr_pointer_bytes": [
+    {
+     "off": "0x948",
+     "a7cr": "30",
+     "r5": "a8"
+    },
+    {
+     "off": "0x949",
+     "a7cr": "14",
+     "r5": "fc"
+    },
+    {
+     "off": "0x94a",
+     "a7cr": "d7",
+     "r5": "d2"
+    },
+    {
+     "off": "0x94c",
+     "a7cr": "c0",
+     "r5": "38"
+    },
+    {
+     "off": "0x94d",
+     "a7cr": "15",
+     "r5": "fe"
+    },
+    {
+     "off": "0x94e",
+     "a7cr": "d7",
+     "r5": "d2"
+    },
+    {
+     "off": "0x950",
+     "a7cr": "50",
+     "r5": "c8"
+    },
+    {
+     "off": "0x951",
+     "a7cr": "17",
+     "r5": "ff"
+    },
+    {
+     "off": "0x952",
+     "a7cr": "d7",
+     "r5": "d2"
+    }
+   ],
+   "delta": [
+    {
+     "off": "0x12",
+     "file": "0xc507e2",
+     "va": "0xd587e2",
+     "old_r5": "16",
+     "new": "06"
+    },
+    {
+     "off": "0x13",
+     "file": "0xc507e3",
+     "va": "0xd587e3",
+     "old_r5": "00",
+     "new": "02"
+    },
+    {
+     "off": "0x96",
+     "file": "0xc50866",
+     "va": "0xd58866",
+     "old_r5": "16",
+     "new": "06"
+    },
+    {
+     "off": "0x97",
+     "file": "0xc50867",
+     "va": "0xd58867",
+     "old_r5": "00",
+     "new": "02"
+    },
+    {
+     "off": "0x1de",
+     "file": "0xc509ae",
+     "va": "0xd589ae",
+     "old_r5": "3b",
+     "new": "3d"
+    },
+    {
+     "off": "0x1e6",
+     "file": "0xc509b6",
+     "va": "0xd589b6",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x1ee",
+     "file": "0xc509be",
+     "va": "0xd589be",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x208",
+     "file": "0xc509d8",
+     "va": "0xd589d8",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x210",
+     "file": "0xc509e0",
+     "va": "0xd589e0",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x218",
+     "file": "0xc509e8",
+     "va": "0xd589e8",
+     "old_r5": "37",
+     "new": "39"
+    },
+    {
+     "off": "0x95e",
+     "file": "0xc5112e",
+     "va": "0xd5912e",
+     "old_r5": "fa",
+     "new": "f2"
+    },
+    {
+     "off": "0x95f",
+     "file": "0xc5112f",
+     "va": "0xd5912f",
+     "old_r5": "00",
+     "new": "01"
+    }
+   ]
+  }
+ ]
+}

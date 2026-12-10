@@ -1,33 +1,44 @@
 A7CR open-gate research
-Copyright (C) 2026 the repository owner (docs 01-09 and the original analysis)
+Copyright (C) 2026 the repository owner (original prose and original analysis in
+docs/01-09, and the A7CR port work in docs/10-12, designs/ and tools/offline/)
 
 Licence
 -------
 This repository is released under the GNU General Public License, version 3
 only (SPDX: GPL-3.0-only). The full licence text is in LICENSE. Part of the
 material is derived from Arcane Lantern's work and keeps the additional terms
-required by that work (see below).
+required by that work (reproduced verbatim at the end of this file).
 
 Derived material and required credit
 ------------------------------------
-docs/10_open_gate_port_status.md, docs/11_corrections.md,
-docs/12_live_g0_readonly_results.md, designs/ and tools/offline/ are based on
-the work of Arcane Lantern:
+The new material in this repository - docs/10_open_gate_port_status.md,
+docs/11_corrections.md, docs/12_live_g0_readonly_results.md, designs/ and
+tools/offline/ - is based on the work of Arcane Lantern:
 
   Arcane Lantern, https://github.com/ArcaneLantern
   A7C II open gate test kit and A7R V open gate test kit
   Copyright (C) 2026 Arcane Lantern, GPL-3.0-only with additional terms
-  under section 7 of the licence (the upstream NOTICE terms 1-4).
+  under section 7 of the licence.
 
-They are derived works: they stay GPL-3.0-only, keep this credit, mark what
-changed (A7CR port, independent analysis, new candidate designs, read-only
-live results), and do not present the derived parts as original work.
+It is derived work: it stays GPL-3.0-only, keeps this credit, marks what
+changed (A7CR port, independent analysis, new candidate designs, read-only live
+results), and does not present the derived parts as original work.
 
-The upstream terms also require credit to the upstream contributors and
-third-party projects:
+Parts of the earlier documents (docs/01-09) also incorporate Arcane Lantern's
+material - the published design files, patch sites, values and findings they
+analyse, quote and compare against - and those parts are used here under the
+same GPL-3.0-only terms with the same required credit. The prose and the
+independent analysis around that material are the repository owner's original
+work, also released here under GPL-3.0-only.
+
+The upstream NOTICE credits the following contributors and third-party projects;
+they are credited here as well:
 
   gsaintmartin   Linux port and field runs (upstream A7C II kit)
   Maximapple     dead/hot-pixel fix, IBIS roll lock, macOS takeover checks
+  lynchseattle   De-Squeeze Display for the A7R V and the full-height fine
+                 sensor window (vwin_a7r5_v2, C16/C17) on which the A7CR
+                 C16 fine-window candidate in designs/ is based
   leogenot       macOS launchers and macOS USB takeover
   Sony-PMCA-RE   MIT, Copyright (c) 2015 ma1co
   pyusb (BSD-3-Clause), pycryptodomex (BSD-2-Clause/public domain),
@@ -46,7 +57,61 @@ every right in its own firmware and data.
 
 Scope
 -----
-No Sony firmware, decryption key material or extracted Sony binaries are
+No Sony firmware images, decryption key material or derived Sony binaries are
 included. No camera I/O code is included. The live results in docs/12 were
-obtained with read-only methods; no camera memory was written during this
-research.
+obtained with read-only methods: no persistent camera state was changed, and
+the read-only probe's report file was placed on the camera's service RAM disk
+and deleted (and its absence verified) in the same session.
+
+Additional terms (GNU GPL version 3, section 7)
+-----------------------------------------------
+
+These terms apply to all material in this repository that Arcane Lantern
+holds the copyright in, and to every copy, modified version and work based
+on it. They are additional terms permitted by section 7 of the licence.
+
+1. Credit (section 7(b)).
+   Every copy, modified version and work based on this material must keep
+   intact the line "Copyright (C) 2026 Arcane Lantern" together with the
+   link https://github.com/ArcaneLantern, both:
+     a. in the source: in LICENSE and NOTICE, and in the copyright header
+        of each file that carries one; and
+     b. where the program shows Appropriate Legal Notices (in this kit:
+        the banner the launchers and scripts print when they start, the
+        desktop window's About box and the Android app's About section),
+        or, for a work without such a place, in its documentation.
+   A work based on this material that is distributed in any form must also
+   say, in its README or other documentation, that it is based on Arcane
+   Lantern's work, with the link.
+   This applies equally to designs, patch sites and values, build ids,
+   helper libraries, file formats, findings and documentation taken from
+   this repository, whether copied, ported to another camera, translated
+   into another language, or rewritten.
+
+2. No false origin (section 7(c)).
+   No one may misrepresent the origin of this material. In particular, no
+   one may present this material, or a work based on it, as their own
+   original work, or state or imply that they hold the copyright in the
+   parts that come from Arcane Lantern. A modified version must be marked
+   in reasonable ways as different from the Arcane Lantern original, and
+   must say that it is based on Arcane Lantern's work.
+
+3. Names and marks (section 7(e)).
+   This licence grants no right to use the name "Arcane Lantern" as a
+   trade name, trademark or service mark, except as needed to give the
+   credit required by term 1 and to describe the origin of the work
+   truthfully.
+
+4. Names in publicity (section 7(d)).
+   No one may use the name "Arcane Lantern", or the name of any author or
+   contributor named in this file, for publicity purposes: to advertise,
+   promote or endorse a work based on this material, or to state or imply
+   that Arcane Lantern or any of them made, approved, endorses or supports
+   it. In particular, a work based on this material may not use "Arcane
+   Lantern" in its product, app, project or repository name. The truthful
+   statement of origin that terms 1 and 2 require (for example "based on
+   Arcane Lantern's work, https://github.com/ArcaneLantern") is not
+   publicity: it is required.
+
+Removing these terms from a copy is not permitted (section 7, fourth
+paragraph): they travel with the material.

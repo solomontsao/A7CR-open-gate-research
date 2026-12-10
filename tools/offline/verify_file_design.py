@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
+# Derived work: GPL-3.0-only + NOTICE; credit Arcane Lantern <https://github.com/ArcaneLantern> and the NOTICE contributors.
 """Verify a design JSON whose patches are in-image ('where': 'file') against the A7CR cpapp-b.bin.
 
 Offline only. For each patch: check the old bytes at file offset, report new bytes.
 GPL-3.0-only + NOTICE; design structures credited to Arcane Lantern where derived from their work.
 """
 import json
+import os
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-IMG = ROOT / "analysis/a7cr_tar/cpapp-b.bin"
+IMG = Path(os.environ.get("A7CR_CPAPP", ROOT / "analysis/a7cr_tar/cpapp-b.bin"))
 
 
 def main(paths):

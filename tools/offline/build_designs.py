@@ -6,10 +6,10 @@
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-src = json.loads((HERE / "record_deltas.json").read_text())
-OUT = ROOT / "open-gate/designs"
+src = json.loads((HERE / "data/record_deltas.json").read_text())
+OUT = ROOT / "designs"
 
 CREDIT = ("Ported from ArcaneLantern/a7rv-open-gate-test design ogsq_a7r5_v1 / ogbb_a7r5_v1 / fhband_a7r5_v1 "
           "(GPL-3.0-only, Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>); "
@@ -30,7 +30,7 @@ def rec_section(d):
             "record_address": r["address"],
             "offsets_that_differ": r["offsets_that_differ"],
             "changed_bytes": r["changed_bytes"],
-            "stock_record_sha256_note": "full stock/design record hex is in open-gate/work/root/record_deltas.json",
+            "stock_record_sha256_note": "full stock/design record hex is in tools/offline/data/record_deltas.json",
         }
     return recs
 
@@ -56,7 +56,7 @@ def make(name, title, sensor_d, pic_d, extra):
         "design": name, "build": "a7cr_201", "camera": "Sony A7CR (ILCE-7CR), firmware 2.01",
         "title": title, "kind": "file+ram_bytes", "artifact": "cpapp-b.bin (in-image data) + coprocessor RAM records",
         "spdx": "GPL-3.0-only", "credit": CREDIT,
-        "generated_by": "open-gate/work/root/build_record_layer.py (this session)",
+        "generated_by": "tools/offline/build_record_layer.py (this repository)",
         "ported_from": {"sensor": sensor_d, "upstream": ["ogsq_a7r5_v1", "ogbb_a7r5_v1", "fhband_a7r5_v1"]},
         "status": "OFFLINE-DERIVED CANDIDATE. Never written to a camera. Needs G0 read-back and G1 diagnostic before any write.",
         "drive_parameter_chain": CHAIN,

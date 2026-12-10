@@ -38,9 +38,9 @@ touch a camera and the firmware files they operate on are not distributed here.
 | `cpapp-b.bin` load base | `0x00108000` (proved from the entry trampoline, all three bodies) |
 | Sensor register matrix | 92 records (1 header + 91); A7CR has **19 columns** vs R5's 20 — the removed one is the middle of three `B` slots, a near-duplicate variant |
 | Window column | column **11** (row byte offset 15); A7CR cells `0xff4bd3` / `0xff4c4b` / `0xff4c63`; whole matrix is R5 minus `0x5920` |
-| Movie size table | fixed global **`0x01A51EE0`** (26 items, 8 B each); UHD entry `+0x98`; **no 5760/4752 entry exists** |
-| Encoder `av-cam.bin` | A7C II's 304 design sites hit **304/304** at identical offsets on A7CR |
-| Container `libmpr.so` | **4/4** sites; 99.94% identical to A7C II; `mp_lm` guard still reads 2160 |
+| Movie size table | fixed global **`0x01A51EE0`** (28 items: the +0x50 pair plus the static 26, 8 B each); UHD entry `+0x98`; **no 5760/4752 entry exists** |
+| Encoder `av-cam.bin` | A7C II's av-cam design sites hit **3016/3016** at identical offsets on A7CR |
+| Container `libmpr.so` | **126/126** sites; 99.9985% identical to A7C II; `mp_lm` guard still reads 2160 |
 | `model_id` | not a code immediate — inferred `0x344a`, **unconfirmed** |
 
 Feasible envelope: **3840×2560 (3:2) at 23.98 / 25p**; 60p is physically impossible (row-rate margin), 5.7K would need a new table slot.
@@ -60,6 +60,11 @@ Feasible envelope: **3840×2560 (3:2) at 23.98 / 25p**; 60p is physically imposs
 | `docs/07_consumer_hunt.md` | How the size-table reader/constructor was located |
 | `docs/08_watch.md` | Write-ledger design: five states, phantom/real split, guard rules |
 | `docs/09_emulation_report.md` | Unicorn harness log and results |
+| `docs/10_open_gate_port_status.md` | A7CR port status: layer status, candidate records, chain constants, variant model, live validation |
+| `docs/11_corrections.md` | Corrections to docs/01-09 with evidence |
+| `docs/12_live_g0_readonly_results.md` | Live read-only validation on a real A7CR (U1-U4, values, limits) |
+| `designs/` | Candidate patch records (offline research; see designs/README.md) |
+| `tools/offline/` | Offline reproduction tools and their data (drive-parameter calculator port, record builder, verifiers) |
 
 Tools: `tools/analysis/` (static scanning, table discovery, cross-body alignment) and `tools/emu/` (Unicorn harness, write ledger, stub triage).
 
@@ -83,14 +88,11 @@ Tools: `tools/analysis/` (static scanning, table discovery, cross-body alignment
 
 ---
 
-
----
-
 ## Licence
 
 This repository is released under the GNU General Public License, version 3 only
-(SPDX: GPL-3.0-only); see LICENSE. The derived material (docs/10-12, designs/,
-tools/offline/) is based on Arcane Lantern's open-gate work
+(SPDX: GPL-3.0-only); see LICENSE. Parts of docs/01-09, and the new material (docs/10-12, designs/, tools/offline/),
+are based on Arcane Lantern's open-gate work
 (https://github.com/ArcaneLantern) and keeps the credit and additional terms
 required by that work; the full list of required credits is in NOTICE. No Sony
 firmware, decryption key material or extracted Sony binaries are included, and

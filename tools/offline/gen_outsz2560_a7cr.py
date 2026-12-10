@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+# Derived work: GPL-3.0-only + NOTICE; credit Arcane Lantern <https://github.com/ArcaneLantern> and the NOTICE contributors.
 """Generate / verify the A7CR outsz2560 candidate design from the local firmware image.
 
 Offline only: reads analysis/a7cr_tar/cpapp-b.bin, emulates the constructor 0x4B7570 in Unicorn and
@@ -9,6 +11,7 @@ Design structure and the semantic slot follow ArcaneLantern/a7cii-open-gate-test
 addresses and values are derived here (this repo's work, GPL-3.0-only + NOTICE).
 """
 import json
+import os
 import struct
 import sys
 from pathlib import Path
@@ -17,8 +20,8 @@ from unicorn import Uc, UC_ARCH_ARM, UC_MODE_THUMB, UC_HOOK_CODE
 from unicorn import arm_const as A
 
 ROOT = Path(__file__).resolve().parents[2]
-IMG = ROOT / "analysis/a7cr_tar/cpapp-b.bin"
-DESIGN = ROOT / "open-gate/designs/outsz2560_a7cr_candidate_v1.json"
+IMG = Path(os.environ.get("A7CR_CPAPP", ROOT / "analysis/a7cr_tar/cpapp-b.bin"))
+DESIGN = ROOT / "designs/outsz2560_a7cr_candidate_v1.json"
 BASE, RET = 0x00108000, 0x02400000
 FN, SIZE = 0x004B7570, 0x600
 IMAGE_END = 0x012474A0

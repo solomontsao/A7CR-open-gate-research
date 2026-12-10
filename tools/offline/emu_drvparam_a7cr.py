@@ -20,6 +20,7 @@ Limits: the same as the original (finding F364 of the earlier work): the record 
 tables and the configuration block; fields the running camera fills later are not modelled.
 """
 import json
+import os
 import struct
 import sys
 from pathlib import Path
@@ -146,15 +147,18 @@ CONSTS = {
 }
 
 
-WS = Path(__file__).resolve().parents[3]
+WS = Path(__file__).resolve().parents[2]
 IMAGES = {
-    "a7cr_201": WS / "analysis/a7cr_tar/cpapp-b.bin",
-    "a7c2_201": WS / "analysis/a7c2/cpapp-b.bin",
+    "a7cr_201": Path(os.environ.get("A7CR_CPAPP", WS / "analysis/a7cr_tar/cpapp-b.bin")),
+    "a7c2_201": Path(os.environ.get("A7C2_CPAPP", WS / "analysis/a7c2/cpapp-b.bin")),
 }
 
 
 def image(build):
-    return IMAGES[build].read_bytes()
+    path = IMAGES[build]
+    if not path.exists():
+        raise SystemExit("firmware image not found: %s (set A7CR_CPAPP / A7C2_CPAPP)" % path)
+    return path.read_bytes()
 
 
 def records(build, patches=()):

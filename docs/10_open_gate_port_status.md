@@ -15,7 +15,7 @@ NOTICE).
 
 | Layer | Upstream design family | A7CR status | Evidence |
 |---|---|---|---|
-| movie size table (copressor RAM) | outsz2560_* | **settled**: one 4-byte word; guards | A (static + controlled emulation + live) |
+| movie size table (coprocessor RAM) | outsz2560_* | **candidate settled statically**: one 4-byte word; guards; runtime size-class selection not read live | A- (static + controlled emulation + live read of the stock values) |
 | encoder av-cam.bin | ogfile2560_hs_s_* | file sites hit 3016/3016; live write path not tested | B+ |
 | container libmpr.so | (same) | hits 126/126; guard rows still 2160; mapping base read live | B+ |
 | sensor window / first stage | ogsq (A7R V family) | candidate complete incl. stored records | B (offline), live records matched |
@@ -27,11 +27,13 @@ NOTICE).
 Evidence levels: A = static analysis plus controlled emulation and/or live
 read-back; B = byte-exact offline model, not yet written to a camera.
 
-## 2. Movie size table (A level)
+## 2. Movie size table (A- level: static + controlled emulation; runtime class selection open)
 
 - Reader at CP VA 0x004D44B4 (Thumb): reads the size class from [r6+0x94], then a
-  13-entry tbh at 0x004D4588; **case 3 (stock 4K) loads [0x01A51EE0+0x98]** at
-  0x004D45CC (ldr.w r0,[r0,#0x98]).
+  13-entry tbh at 0x004D4588; **the case-3 branch loads [0x01A51EE0+0x98]** (ldr.w r0,[r0,#0x98] at
+  0x004D45D4). That branch corresponds to the stock 4K entry, but the live session
+  did not read the runtime size class at [r6+0x94], so "the camera runs class 3"
+  remains an inference, not a live-observed fact.
 - Constructor 0x004B7570 (Thumb): struct +0x90 = 3840x2160, id 0x43e;
   +0x98 = 3840x2160, id 0x2d9; +0x9c = 0x2d9.
 - Candidate: RAM word at **0x01A51F78**, old 000f7008 -> new 000f000a
@@ -42,9 +44,13 @@ read-back; B = byte-exact offline model, not yet written to a camera.
   published outsz2560_c2_v1 site; the A7C II constructor table is item-by-item the
   same as the A7CR's.
 - Live G0 read-back confirmed the stock values in the camera (see docs/12).
+- Open item: the runtime size class ([r6+0x94]) was not read live; the candidate
+  is consistent with the A7C II reader path and with the live stock values, but
+  the class-selection question stays on the write-plan gate list (G2).
 - The design file is designs/outsz2560_a7cr_candidate_v1.json; it reproduces with
   tools/offline/gen_outsz2560_a7cr.py (controlled call of the constructor plus
-  guard check).
+  guard check; set A7CR_CPAPP to your cpapp-b.bin - the firmware image is not
+  distributed here).
 
 ## 3. Sensor layer: candidate records (B level, offline)
 

@@ -2,10 +2,10 @@
 
 This page summarises a read-only session on a real A7CR (ILCE-7CR, firmware
 2.01) that was used to check the offline model in docs/10 and to answer the
-four open questions of the port plan. No camera memory was written; the only
-files placed on the camera were two temporary files in its RAM disk (a
-read-only probe and its result file), both deleted and verified absent in the
-same session.
+four open questions of the port plan. No persistent camera state was written; the session placed three temporary
+files on the camera's service RAM disk (a staged preview copy of the probe, the
+loaded probe library and its result file), all deleted and verified absent in
+the same session.
 
 ## 1. Question and answers
 
@@ -61,8 +61,9 @@ index 24 = 0x8c0. The 368-byte records were read from base + index*0x170.
   the camera after start-up and are not modelled by the offline calculator;
   neither is changed by any candidate design, and the variant guards still
   select NTSC.
-- variant guards at record offsets +0x28 / +0x2C / +0xB0 / +0x120 held the NTSC
-  values (ec / 88 / 31 / ad), not the PAL ones (ed / 68 / 44 / b3).
+- variant guards at record offsets +0x28 / +0x2C / +0xB0 / +0x120 held NTSC values for
+  both modes: 0x880 = ec / 88 / 31 / ad, 0x8c0 = ec / ea / 31 / ad (PAL would be
+  ed / 68 / 44 / b3), so the camera held NTSC records.
 Conclusion: the camera held **NTSC stock records**, and the offline record model
 is validated on the read side (one mode exactly, the other up to the two
 camera-filled bytes).
@@ -71,8 +72,9 @@ camera-filled bytes).
 
 The session read the full-file hashes of the running application and
 coprocessor programs: AP 10eee311fd2561c8..., CP 7ae3e7105cd6c641... . This is
-the Studio 2.11 baseline (a patched derivative of the factory 2.01 build), one
-of the two build pairs the port plan allows. The addresses in docs/10 are valid
+the Studio 2.11 build pair the Studio tool reports; how that build relates to the
+factory 2.01 build is not established here. It is one of the two build pairs the
+port plan allows. The addresses in docs/10 are valid
 for this baseline; a factory 2.01 body must re-check the same guards before any
 write.
 

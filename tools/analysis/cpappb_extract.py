@@ -1,5 +1,5 @@
 import sys, struct, mmap, hashlib, os
-sys.path.insert(0, r"C:/Users/Solomon/WorkBuddy/spaces/2026_12_10_12-30-01/work/fw")
+sys.path.insert(0, r"work/fw")
 from fat12 import Fat12
 # nflasha8 (CP partition) locations from nf8fat.py PKGS
 PKGS = {
@@ -7,7 +7,7 @@ PKGS = {
  'a7c2': ('a7c2.FDAT.plain',     1105814016, 25102336),
  'a7rv': ('a7rv_4.00.FDAT.plain', 722481664, 24531968),
 }
-D = r"C:/Users/Solomon/WorkBuddy/spaces/2026_12_10_12-30-01/work/fw"
+D = r"work/fw"
 OUT = os.path.join(D, 'mod')
 for tag,(p,off,sz) in PKGS.items():
     f=open(os.path.join(D,p),'rb'); mm=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
