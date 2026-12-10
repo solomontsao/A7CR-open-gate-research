@@ -2,12 +2,12 @@
  "design": "vwin_a7cr_candidate_v1",
  "build": "a7cr_201",
  "camera": "Sony A7CR (ILCE-7CR), firmware 2.01",
- "title": "A7CR C16 candidate: column 11 fine window on, start 73, size 1595 — applied on top of an A7CR L5/L6 sensor design that does not exist yet",
+ "title": "A7CR C16 candidate: column 11 fine window on, start 73, size 1595 — applied on top of the A7CR L5/L6 sensor candidate (designs/ogsq_a7cr_candidate_v1.json)",
  "kind": "ram_words",
  "artifact": "cpapp-b.bin, RAM only",
  "spdx": "GPL-3.0-only",
  "credit": "Ported from ArcaneLantern/a7rv-open-gate-test vwin_a7r5_v2 (GPL-3.0-only, Copyright (C) 2026 Arcane Lantern <https://github.com/ArcaneLantern>); A7CR addresses derived here.",
- "status": "OFFLINE-DERIVED CANDIDATE, blocked on its L5 dependency. The A7CR L5 candidate exists as designs/ogsq_a7cr_candidate_v1.json (offline only); apply C16 only after L5 has been confirmed on a camera. Its guards must be recomputed from the post-L5 state. Never written to a camera.",
+ "status": "OFFLINE-DERIVED CANDIDATE, blocked on its L5 dependency: the A7CR L5 candidate exists as designs/ogsq_a7cr_candidate_v1.json (offline only). Apply C16 only after L5 has been confirmed on a camera; its guards must be recomputed from the post-L5 state. Never written to a camera.",
  "on_top_of": "L5/L6 (A7CR, not derived)",
  "sites": [
   {
@@ -86,5 +86,11 @@
   "evidence": "ArcaneLantern a7rv-open-gate-test vwin_a7r5_v2.json (on_top_of L5), tests/test_vwin_a7rv.py (from-state is L5's, not stock; C16 on stock refused); verifier re-check 2026-12-10"
  },
  "published_as": "offline research candidate; read docs/10_open_gate_port_status.md section 7 for the write-plan gates and the rollback rule (RAM-only: a cold boot / battery pull discards it) before any camera write",
- "generated_by": "2026-12-10 A7CR research run: upstream vwin_a7r5_v2 semantics + sensor candidate A7CR_C16_vwin.json; see designs/README.md and tools/offline/data/designs_from_sensor/"
+ "generated_by": "2026-12-10 A7CR research run: upstream vwin_a7r5_v2 semantics + sensor candidate A7CR_C16_vwin.json; see designs/README.md and tools/offline/data/designs_from_sensor/",
+ "stored_record_variants": {
+  "file": "tools/offline/data/record_variants_ntsc_pal.json",
+  "sha256": "175dbb79a262ab3a291bc22f7c2fd0d5d20c61116f9ee800386ba9a943fae379",
+  "bytes": 90718,
+  "as_of": "the publication tree of 2026-12-10"
+ }
 }

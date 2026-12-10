@@ -5001,5 +5001,7 @@
     }
    ]
   }
- ]
+ ],
+ "_licence": "GPL-3.0-only + NOTICE",
+ "_credit": "Derived from Arcane Lantern open-gate designs (https://github.com/ArcaneLantern); A7CR derivation in this repository (2026-12-10)."
 }

@@ -108,4 +108,5 @@ their results and the checks that constrain them.
 ## 5. Licence
 
 This document is part of the repository's derived work: GPL-3.0-only with the
-upstream NOTICE terms, keeping the Arcane Lantern credit (see NOTICE).
+upstream NOTICE terms, keeping the Arcane Lantern credit (see NOTICE; upstream
+project: https://github.com/ArcaneLantern).

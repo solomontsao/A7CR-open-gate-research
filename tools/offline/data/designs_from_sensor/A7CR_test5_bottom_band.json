@@ -307,5 +307,7 @@
   },
   "evidence_level": "B+: 9 table spans verified byte-exact in A7CR (same old bytes as R5); the 2 picture-record blocks differ from R5 only in 9 pointer bytes, and the design changes 12 bytes elsewhere -> delta port is byte-exact by construction; the record semantics itself (stage 2692 rows from active row 496) is A7CR-inferred, not emulated",
   "source_design": "Arcane Lantern ogbb_a7r5_v1 (A7R V 4.00)"
- }
+ },
+ "_licence": "GPL-3.0-only + NOTICE",
+ "_credit": "Derived from Arcane Lantern open-gate designs (https://github.com/ArcaneLantern); A7CR derivation in this repository (2026-12-10)."
 }

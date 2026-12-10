@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 # Derived work: GPL-3.0-only + NOTICE; credit Arcane Lantern <https://github.com/ArcaneLantern> and the NOTICE contributors.
 """Verify a design JSON whose patches are in-image ('where': 'file') against the A7CR cpapp-b.bin.
 

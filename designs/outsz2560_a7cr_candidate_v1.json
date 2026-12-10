@@ -63,5 +63,11 @@
   "The A7CR research repo (docs/01_full_report.md section 22.9) states the target as 0x01A51F72. That address is struct+0x92, the height of the +0x90 (memory id 0x43e, first/scaler) entry; the stock 4K reader path does not load it. Patching it would not change the 4K output size. The correct site is 0x01A51F78 (w) / 0x01A51F7A (h).",
   "The same section's reading of reader 0x4D44B4 as 'reads +0x58 only, so not the encoder consumer' is incomplete: +0x58 is one branch ([r6+0x1c] in {1,2}); the tbh switch below it selects the movie size class entry."
  ],
- "published_as": "offline research candidate; read docs/10_open_gate_port_status.md section 7 for the write-plan gates and the rollback rule (RAM-only: a cold boot / battery pull discards it) before any camera write"
+ "published_as": "offline research candidate; read docs/10_open_gate_port_status.md section 7 for the write-plan gates and the rollback rule (RAM-only: a cold boot / battery pull discards it) before any camera write",
+ "stored_record_variants": {
+  "file": "tools/offline/data/record_variants_ntsc_pal.json",
+  "sha256": "175dbb79a262ab3a291bc22f7c2fd0d5d20c61116f9ee800386ba9a943fae379",
+  "bytes": 90718,
+  "as_of": "the publication tree of 2026-12-10"
+ }
 }

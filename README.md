@@ -2,7 +2,7 @@
 
 Independent, **read-only** firmware analysis of the Sony A7CR (ILCE-7CR, fw 2.01), compared against A7C II 2.01 and A7R V 4.00, to assess whether the "open gate" movie mode (a taller-than-16:9 sensor readout) is feasible on this body.
 
-This repository contains **analysis, method and evidence** — it does not contain Sony firmware, decryption keys, or camera I/O code.
+This repository contains **analysis, method and evidence** — it does not contain Sony firmware images or derived Sony binaries, decryption keys, or camera I/O code.
 
 ---
 
@@ -16,7 +16,9 @@ The A7CR port work of 2026-12-10 added four things to the study:
   records (test0/test5/L5), the drive-parameter chain constants, the NTSC/PAL
   record variant model, and the live read-only validation summary.
 - **docs/11_corrections.md** - corrections to docs/01-09 with evidence: the 4K
-  size-table slot is 0x01A51F78, not 0x01A51F72; the vwin from-values are the
+  size-table slot is 0x01A51F78, not 0x01A51F72; the reader 0x004D44B4 does read
+  the size class after its +0x58 branch, so the "+0x58 only" conclusion does not
+  hold; the vwin from-values are the
   post-L5 state; the constructor write ledger and instruction counts; the sensor
   matrix semantics; the 28-item size struct; the encoder/container change
   statistics; and test0's two stored-record bytes.
@@ -74,7 +76,10 @@ Tools: `tools/analysis/` (static scanning, table discovery, cross-body alignment
 
 - **Sony firmware**, in any form: the `BODYDATA.DAT` packages, decrypted `*.FDAT.plain` images, `appFw.so`, `libmpr.so`, `cpapp-b.bin`, `av-cam.bin`. These are Sony's copyrighted binaries; you must obtain them yourself from official update packages.
 - **Decryption key material.** The scripts here assume you already have a working DAT extraction path (e.g. the public `fwtool` / CXD90057 tooling). Our decrypt wrappers are excluded because they embed key bytes.
-- **Any camera I/O code.** The live read-only probe and session driver used for docs/12 are not published; docs/12 reports their results and constraints only. The candidate design records under designs/ are offline research data and are not applicable to a camera as-is (see designs/README.md).
+- **Any camera I/O code.** The live read-only probe and session driver used for docs/12 are not published; docs/12 reports their results and constraints only.
+- **Clean history.** Earlier commits contain local user paths from the research
+  machine (docs/01 and tools/analysis). The current tree has them cleaned; they
+  are kept in history rather than rewritten. The candidate design records under designs/ are offline research data and are not applicable to a camera as-is (see designs/README.md).
 
 ---
 

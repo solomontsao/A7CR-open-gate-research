@@ -3,7 +3,7 @@
  "kind": "ram_words",
  "from_state": "L5 (A7CR_L5_sensor_open_gate applied)",
  "source_design": "Arcane Lantern vwin_a7r5_v2 (C16/C17) - tested on an A7R V 4.00 body 2026-12-08",
- "purpose": "full-height fine vertical window: column 11 flags 5, start 73, size 1595, block start 0, half height 33 - places the sensor read exactly on L5\u2019s tables (band row 0, 3188-row stage), no phase-detect fixed-row pattern, no bad bottom rows",
+ "purpose": "full-height fine vertical window: column 11 flags 5, start 73, size 1595, block start 0, half height 33 - places the sensor read exactly on L5’s tables (band row 0, 3188-row stage), no phase-detect fixed-row pattern, no bad bottom rows",
  "cells_col11_from": {},
  "sites": [
   {
@@ -145,5 +145,7 @@
    "bytes": "0f0f0b00"
   }
  ],
- "evidence_level": "A- on R5 (hardware), A- on A7CR: the five words after A7CR\u2019s L5 state are byte-identical to the design old values; guards recomputed from A7CR cpapp"
+ "evidence_level": "A- on R5 (hardware), A- on A7CR: the five words after A7CR’s L5 state are byte-identical to the design old values; guards recomputed from A7CR cpapp",
+ "_licence": "GPL-3.0-only + NOTICE",
+ "_credit": "Derived from Arcane Lantern open-gate designs (https://github.com/ArcaneLantern); A7CR derivation in this repository (2026-12-10)."
 }

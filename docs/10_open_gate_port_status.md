@@ -27,6 +27,11 @@ NOTICE).
 Evidence levels: A = static analysis plus controlled emulation and/or live
 read-back; B = byte-exact offline model, not yet written to a camera.
 
+Site-count provenance: the 3016/3016 (av-cam) and 126/126 (libmpr) figures count
+old-byte matches of every in-image site listed by the upstream kits (16 av-cam
+design files and 2 libmpr design files from the A7C II / A7R V kits) against the
+A7CR image; the site lists live in those kits, not in this repository.
+
 ## 2. Movie size table (A- level: static + controlled emulation; runtime class selection open)
 
 - Reader at CP VA 0x004D44B4 (Thumb): reads the size class from [r6+0x94], then a
@@ -147,4 +152,5 @@ drive-parameter chain and records). Details in docs/12.
 
 The derived parts of this document and the candidate designs are based on
 Arcane Lantern's work, are GPL-3.0-only with the upstream NOTICE terms and keep
-that credit; see NOTICE. No Sony firmware, keys or camera I/O code are included.
+that credit; see NOTICE (upstream project: https://github.com/ArcaneLantern). No
+Sony firmware, keys or camera I/O code are included.

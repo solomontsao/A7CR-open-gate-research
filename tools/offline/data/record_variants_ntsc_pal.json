@@ -15,20 +15,20 @@
   "fhband_a7cr_candidate_v2": {
    "path": "designs/fhband_a7cr_candidate_v2.json",
    "bytes": 17952,
-   "sha256": "633c310b3671e436a36333cbda6ec290d4c68ac150bc347667900021b16ad553",
-   "as_of": "2026-12-10 publication"
+   "as_of": "2026-12-10 publication",
+   "sha256_note": "hash not embedded: the design JSON changes whenever its publication metadata changes; the published tree records the exact bytes (see the publication commit)"
   },
   "ogbb_a7cr_candidate_v1": {
    "path": "designs/ogbb_a7cr_candidate_v1.json",
    "bytes": 40297,
-   "sha256": "88e3480e69530539ed56457ecb2fd3290502e46a078cb1d728800e701296d2f3",
-   "as_of": "2026-12-10 publication"
+   "as_of": "2026-12-10 publication",
+   "sha256_note": "hash not embedded: the design JSON changes whenever its publication metadata changes; the published tree records the exact bytes (see the publication commit)"
   },
   "ogsq_a7cr_candidate_v1": {
    "path": "designs/ogsq_a7cr_candidate_v1.json",
    "bytes": 186348,
-   "sha256": "52080fa1769ddd234540af55a280d069edf202e117e66f13f3508d3e3043e62e",
-   "as_of": "2026-12-10 publication"
+   "as_of": "2026-12-10 publication",
+   "sha256_note": "hash not embedded: the design JSON changes whenever its publication metadata changes; the published tree records the exact bytes (see the publication commit)"
   }
  },
  "selector": {
@@ -92,7 +92,7 @@
  },
  "designs": {
   "fhband_a7cr_candidate_v2": {
-   "source_design": "open-gate/designs/fhband_a7cr_candidate_v2.json",
+   "source_design": "designs/fhband_a7cr_candidate_v2.json",
    "sensor_patches": 4,
    "patches_sha256": "3e7bd8c4d133db626fe48e2a038b9b33b79875839a4d8d2bdf70746be708098c",
    "stored_record_extra": null,
@@ -252,7 +252,7 @@
    }
   },
   "ogbb_a7cr_candidate_v1": {
-   "source_design": "open-gate/designs/ogbb_a7cr_candidate_v1.json",
+   "source_design": "designs/ogbb_a7cr_candidate_v1.json",
    "sensor_patches": 9,
    "patches_sha256": "271cfae90f6e02914b829ef2b7e7c680afed2761223d3dbeb71692a3545078fd",
    "stored_record_extra": null,
@@ -1012,7 +1012,7 @@
    }
   },
   "ogsq_a7cr_candidate_v1": {
-   "source_design": "open-gate/designs/ogsq_a7cr_candidate_v1.json",
+   "source_design": "designs/ogsq_a7cr_candidate_v1.json",
    "sensor_patches": 9,
    "patches_sha256": "271cfae90f6e02914b829ef2b7e7c680afed2761223d3dbeb71692a3545078fd",
    "stored_record_extra": [

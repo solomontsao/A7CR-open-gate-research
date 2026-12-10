@@ -302,7 +302,9 @@
   "purpose": "sensor side of the open gate: window full height (4752x3168), first stage 4764x3188, Lrc squeeze into stock 4336x2438 front end (27/32), file 3840x2560 after the output-size step (not part of this design)",
   "source_design": "Arcane Lantern ogsq_a7r5_v1 (A7R V 4.00)",
   "record_blocks": "see designs.A7CR_picture_records_ogsq / _ogbb",
-  "stored_records": "NOT included; the vertical sampling ratio 27/32 and the other stored drive-parameter record writes need A7CR\u2019s own drive-parameter object in RAM (see open_questions.O1)",
+  "stored_records": "NOT included; the vertical sampling ratio 27/32 and the other stored drive-parameter record writes need A7CR’s own drive-parameter object in RAM (see open_questions.O1)",
   "evidence_level": "B+/A-: tables and matrix old bytes A (byte-exact); picture-record delta A- (record blocks differ from R5 only in 9 body pointer bytes, no overlap with the changed offsets); stored-record RAM writes open"
- }
+ },
+ "_licence": "GPL-3.0-only + NOTICE",
+ "_credit": "Derived from Arcane Lantern open-gate designs (https://github.com/ArcaneLantern); A7CR derivation in this repository (2026-12-10)."
 }

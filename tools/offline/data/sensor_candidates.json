@@ -1213,7 +1213,7 @@
     "failure": "camera core restart / band"
    },
    "source_design": "Arcane Lantern fhband_a7r5_v1 (A7R V 4.00)",
-   "evidence_level": "A-: read-out table + matrix old bytes verified byte-exact in A7CR cpapp; values are R5\u2019s own; test itself never run on an A7CR",
+   "evidence_level": "A-: read-out table + matrix old bytes verified byte-exact in A7CR cpapp; values are R5’s own; test itself never run on an A7CR",
    "note": "R5 file addresses of the read-out row 23/24 are at VA 0xea5566/0xea5578; the A7CR rows sit at VA 0xedfd1a/0xedfd2c (A7CR = C2-like layout + R5 sensor data, so no single constant shift).",
    "stored_record_writes": {
     "required_by": "the R5 kit writes these in the band diagnostic (expected_sites_fhband header: MULTI_REC, 6 record bytes per mode)",
@@ -1868,7 +1868,7 @@
     "purpose": "sensor side of the open gate: window full height (4752x3168), first stage 4764x3188, Lrc squeeze into stock 4336x2438 front end (27/32), file 3840x2560 after the output-size step (not part of this design)",
     "source_design": "Arcane Lantern ogsq_a7r5_v1 (A7R V 4.00)",
     "record_blocks": "see designs.A7CR_picture_records_ogsq / _ogbb",
-    "stored_records": "NOT included; the vertical sampling ratio 27/32 and the other stored drive-parameter record writes need A7CR\u2019s own drive-parameter object in RAM (see open_questions.O1)",
+    "stored_records": "NOT included; the vertical sampling ratio 27/32 and the other stored drive-parameter record writes need A7CR’s own drive-parameter object in RAM (see open_questions.O1)",
     "evidence_level": "B+/A-: tables and matrix old bytes A (byte-exact); picture-record delta A- (record blocks differ from R5 only in 9 body pointer bytes, no overlap with the changed offsets); stored-record RAM writes open"
    }
   },
@@ -7169,7 +7169,7 @@
    "kind": "ram_words",
    "from_state": "L5 (A7CR_L5_sensor_open_gate applied)",
    "source_design": "Arcane Lantern vwin_a7r5_v2 (C16/C17) - tested on an A7R V 4.00 body 2026-12-08",
-   "purpose": "full-height fine vertical window: column 11 flags 5, start 73, size 1595, block start 0, half height 33 - places the sensor read exactly on L5\u2019s tables (band row 0, 3188-row stage), no phase-detect fixed-row pattern, no bad bottom rows",
+   "purpose": "full-height fine vertical window: column 11 flags 5, start 73, size 1595, block start 0, half height 33 - places the sensor read exactly on L5’s tables (band row 0, 3188-row stage), no phase-detect fixed-row pattern, no bad bottom rows",
    "cells_col11_from": {},
    "sites": [
     {
@@ -7311,7 +7311,7 @@
      "bytes": "0f0f0b00"
     }
    ],
-   "evidence_level": "A- on R5 (hardware), A- on A7CR: the five words after A7CR\u2019s L5 state are byte-identical to the design old values; guards recomputed from A7CR cpapp"
+   "evidence_level": "A- on R5 (hardware), A- on A7CR: the five words after A7CR’s L5 state are byte-identical to the design old values; guards recomputed from A7CR cpapp"
   }
  },
  "probes": [
@@ -7452,8 +7452,8 @@
   },
   {
    "id": "O2",
-   "what": "does A7CR\u2019s movie mode actually select drive modes 0x880/0x8c0 (indices 23/24)?",
-   "evidence": "IDS and COLMAP of A7CR are R5\u2019s data: 0x880/0x8c0 at indices 23/24, both mapped to column 11, and their sensor tables are byte-identical to the R5 4K FF tables (4752x2672 stage). Strong inference, not emulated.",
+   "what": "does A7CR’s movie mode actually select drive modes 0x880/0x8c0 (indices 23/24)?",
+   "evidence": "IDS and COLMAP of A7CR are R5’s data: 0x880/0x8c0 at indices 23/24, both mapped to column 11, and their sensor tables are byte-identical to the R5 4K FF tables (4752x2672 stage). Strong inference, not emulated.",
    "how_to_close": "run the A7CR record selector (like emu_record_selector.py, A7CR selector address needed - function anchored from A7C II 0x2731f8) and/or on the camera confirm the picture-record pair at VA 0xd57c18/0xd587d0 is in use in FF 4K"
   },
   {
@@ -7511,5 +7511,7 @@
    }
   ],
   "evidence_level": "C (inferred from the other builds; not verified on A7CR)"
- }
+ },
+ "licence": "GPL-3.0-only + NOTICE",
+ "credit": "Derived from Arcane Lantern open-gate designs (Copyright (C) 2026 Arcane Lantern, https://github.com/ArcaneLantern); A7CR derivation in this repository (2026-12-10)."
 }

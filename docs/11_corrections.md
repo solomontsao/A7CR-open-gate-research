@@ -13,7 +13,8 @@ docs/01 section 22.8/22.9 gives the A7CR target as CP VA 0x01A51F72 (the height
 halfword of the first 3840x2160 entry). That is the wrong slot:
 
 - the reader 0x004D44B4 reads the size class at [r6+0x94] and uses a 13-entry
-  tbh at 0x004D4588; case 3 (stock 4K) is at 0x004D45CC and executes
+  tbh at 0x004D4588; case 3 (the branch matching the stock 4K entry; the
+  runtime class number itself was not read live) is at 0x004D45D4 and executes
   ldr.w r0,[0x01A51EE0+0x98], then stores the low and high halfwords as the
   output width and height (strh at 0x004D4648 / 0x004D464E);
 - 0x01A51F72 = struct+0x92 is the height of the +0x90 entry (memory id 0x43e,
@@ -47,8 +48,9 @@ class 3 loading +0x98. The conclusion based on "+0x58 only" does not hold.
 - "89 writes / 85 non-zero / PCs 0x4B75D2..0x4B781A": with the function
   boundary correct, the +0x40..+0x130 block has **90 writes / 85 non-zero**
   (105 writes in the whole block).
-The table values are unaffected: every table store happens before the first
-out-of-function call, at 0x004B7590 in this listing.
+The table values are unaffected: the table stores (0x004B75D2..0x004B781A) all
+happen before the fourth out-of-function call at 0x004B7822; the first such call
+is at 0x004B7590, and the stores follow it.
 
 ## 4. The vwin design's "old" values are not stale
 
@@ -66,7 +68,7 @@ The A7CR matrix (92 rows x 24 bytes at file 0xff4b94) has 19 columns against the
 A7R V's 20: it is the A7R V reference matrix with the middle of the three near-
 duplicate "B" columns removed, i.e. every row is the R5 row minus its 13th
 column plus a trailing 0x00. Re-checked against the R5 reference, all 92 rows
-match that construction byte for byte (row 0 starts 4c4c494d.. in both; the
+match that construction byte for byte (row 0 starts 4c494d4c.. in both; the
 row-0 first byte is therefore 0x4C on both bodies). The row pointers are not
 word-aligned VAs. What the port re-uses is the column semantics (column 11 =
 sensor mode 0x45; rows 2..8 = flags / fine start / fine size / block start /
@@ -121,4 +123,4 @@ still read the stock 1393 line periods and the diagnostic shows the stock band.
 
 The corrections above are part of this repository's derived work; they are
 GPL-3.0-only with the upstream NOTICE terms and keep the Arcane Lantern credit
-(see NOTICE).
+(see NOTICE; upstream project: https://github.com/ArcaneLantern).
