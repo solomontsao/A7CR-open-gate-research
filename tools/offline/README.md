@@ -24,7 +24,8 @@ scripts at your own cpapp-b.bin with
 
 The builders write their candidate design JSONs to designs/; if you run them on
 the published tree, back up designs/ first (the published files also carry the
-publication metadata fields). build_designs.py reads data/record_deltas.json and
+publication metadata fields and the stored-record variant fields, which
+build_designs.py does not emit). build_designs.py reads data/record_deltas.json and
 data/designs_from_sensor/; build_record_layer.py needs the firmware image for
 the stock-record verification.
 

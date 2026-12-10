@@ -60,8 +60,9 @@ Scope
 No Sony firmware images, decryption key material or derived Sony binaries are
 included. No camera I/O code is included. The live results in docs/12 were
 obtained with read-only methods: no persistent camera state was changed, and
-the read-only probe's report file was placed on the camera's service RAM disk
-and deleted (and its absence verified) in the same session.
+the read-only probe's temporary files (staged copy, loaded library, report file)
+were placed on the camera's service RAM disk and deleted (and their absence verified)
+in the same session.
 
 Additional terms (GNU GPL version 3, section 7)
 -----------------------------------------------
